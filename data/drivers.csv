@@ -1,0 +1,2954 @@
+driver_id,vehicle_type,home_zone,signup_date,primary_station,churn_date
+D00000,2W delivery,Noida,2026-05-25,S18,
+D00001,e-rickshaw,Gurugram,2026-04-12,S21,
+D00002,e-rickshaw,Noida,2026-04-21,S18,2026-07-08
+D00003,e-rickshaw,West Delhi,2026-04-14,S08,
+D00004,2W delivery,South Delhi,2026-04-14,S15,
+D00005,e-rickshaw,Gurugram,2026-06-21,S21,2026-08-05
+D00006,2W delivery,North Delhi,2026-05-29,S10,
+D00007,e-rickshaw,Noida,2026-05-23,S18,2026-07-13
+D00008,e-rickshaw,South Delhi,2026-04-03,S13,2026-09-03
+D00009,e-rickshaw,South Delhi,2026-04-06,S16,
+D00010,e-rickshaw,Noida,2026-05-14,S17,2026-07-11
+D00011,e-rickshaw,Gurugram,2026-05-29,S21,2026-08-24
+D00012,2W delivery,East Delhi,2026-04-09,S01,
+D00013,e-rickshaw,Noida,2026-04-16,S17,
+D00014,e-rickshaw,North Delhi,2026-06-20,S09,2026-07-23
+D00015,2W delivery,East Delhi,2026-05-01,S04,2026-08-27
+D00016,2W delivery,South Delhi,2026-04-22,S13,2026-07-11
+D00017,2W delivery,North Delhi,2026-05-18,S09,
+D00018,2W delivery,South Delhi,2026-04-02,S13,
+D00019,e-rickshaw,Noida,2026-06-29,S18,
+D00020,2W delivery,Gurugram,2026-06-04,S21,
+D00021,e-rickshaw,North Delhi,2026-06-18,S10,
+D00022,e-rickshaw,Gurugram,2026-05-24,S21,2026-09-01
+D00023,e-rickshaw,Noida,2026-04-04,S17,2026-08-01
+D00024,2W delivery,East Delhi,2026-05-30,S01,
+D00025,e-rickshaw,Gurugram,2026-05-08,S21,2026-07-25
+D00026,e-rickshaw,Noida,2026-06-18,S17,2026-09-10
+D00027,2W delivery,West Delhi,2026-04-25,S05,
+D00028,2W delivery,Noida,2026-05-24,S17,2026-07-13
+D00029,2W delivery,Noida,2026-05-02,S17,2026-07-13
+D00030,e-rickshaw,North Delhi,2026-06-23,S10,
+D00031,e-rickshaw,South Delhi,2026-04-22,S14,
+D00032,e-rickshaw,Gurugram,2026-05-06,S21,2026-07-08
+D00033,e-rickshaw,South Delhi,2026-06-07,S16,2026-08-15
+D00034,e-rickshaw,South Delhi,2026-06-09,S14,
+D00035,2W delivery,West Delhi,2026-06-25,S08,2026-08-28
+D00036,e-rickshaw,South Delhi,2026-04-30,S16,
+D00037,e-rickshaw,East Delhi,2026-05-02,S01,2026-07-25
+D00038,2W delivery,Noida,2026-05-06,S17,2026-09-03
+D00039,2W delivery,Gurugram,2026-06-16,S21,2026-07-29
+D00040,2W delivery,Noida,2026-04-26,S18,
+D00041,2W delivery,Noida,2026-06-27,S17,
+D00042,2W delivery,East Delhi,2026-05-12,S01,
+D00043,2W delivery,Noida,2026-06-14,S17,2026-08-05
+D00044,2W delivery,North Delhi,2026-06-16,S09,
+D00045,e-rickshaw,Noida,2026-06-12,S17,2026-07-03
+D00046,2W delivery,Gurugram,2026-05-05,S22,
+D00047,e-rickshaw,East Delhi,2026-05-08,S04,
+D00048,e-rickshaw,Gurugram,2026-06-14,S22,2026-09-28
+D00049,e-rickshaw,Noida,2026-05-29,S17,2026-07-30
+D00050,e-rickshaw,Noida,2026-06-21,S17,
+D00051,e-rickshaw,North Delhi,2026-04-26,S09,
+D00052,2W delivery,Gurugram,2026-05-03,S21,2026-07-09
+D00053,2W delivery,West Delhi,2026-05-14,S08,
+D00054,e-rickshaw,West Delhi,2026-04-29,S05,
+D00055,2W delivery,Noida,2026-05-04,S17,
+D00056,e-rickshaw,Noida,2026-04-14,S17,2026-07-17
+D00057,e-rickshaw,Noida,2026-04-29,S17,
+D00058,e-rickshaw,Gurugram,2026-05-19,S21,2026-08-02
+D00059,e-rickshaw,Noida,2026-05-19,S18,2026-07-27
+D00060,e-rickshaw,Gurugram,2026-05-25,S22,2026-07-28
+D00061,2W delivery,West Delhi,2026-04-26,S06,
+D00062,e-rickshaw,Noida,2026-05-25,S17,2026-08-22
+D00063,e-rickshaw,East Delhi,2026-06-10,S03,
+D00064,e-rickshaw,South Delhi,2026-06-08,S14,2026-09-07
+D00065,e-rickshaw,Gurugram,2026-05-04,S22,
+D00066,2W delivery,North Delhi,2026-06-25,S09,2026-09-25
+D00067,2W delivery,East Delhi,2026-04-11,S02,
+D00068,2W delivery,East Delhi,2026-06-06,S02,
+D00069,2W delivery,West Delhi,2026-05-12,S08,
+D00070,e-rickshaw,Noida,2026-05-01,S17,2026-07-04
+D00071,2W delivery,North Delhi,2026-05-18,S09,
+D00072,e-rickshaw,West Delhi,2026-05-14,S05,
+D00073,e-rickshaw,Gurugram,2026-04-17,S22,
+D00074,e-rickshaw,Gurugram,2026-06-28,S22,2026-07-23
+D00075,e-rickshaw,South Delhi,2026-05-24,S14,2026-07-03
+D00076,2W delivery,South Delhi,2026-05-06,S14,2026-08-29
+D00077,e-rickshaw,East Delhi,2026-06-26,S01,
+D00078,2W delivery,North Delhi,2026-05-03,S09,
+D00079,2W delivery,Noida,2026-06-03,S18,
+D00080,e-rickshaw,Gurugram,2026-05-28,S22,2026-07-14
+D00081,2W delivery,East Delhi,2026-04-18,S02,
+D00082,2W delivery,North Delhi,2026-06-02,S10,
+D00083,2W delivery,South Delhi,2026-06-25,S14,
+D00084,e-rickshaw,Noida,2026-05-18,S18,2026-07-21
+D00085,e-rickshaw,East Delhi,2026-06-19,S01,2026-08-13
+D00086,e-rickshaw,Gurugram,2026-06-20,S21,2026-07-31
+D00087,e-rickshaw,Noida,2026-04-07,S18,
+D00088,2W delivery,Noida,2026-04-30,S17,2026-08-09
+D00089,e-rickshaw,North Delhi,2026-04-08,S10,
+D00090,e-rickshaw,Gurugram,2026-04-18,S22,
+D00091,e-rickshaw,North Delhi,2026-05-21,S11,
+D00092,2W delivery,North Delhi,2026-04-24,S09,
+D00093,e-rickshaw,East Delhi,2026-05-12,S01,2026-07-10
+D00094,e-rickshaw,Gurugram,2026-04-26,S21,2026-08-16
+D00095,2W delivery,East Delhi,2026-04-12,S02,
+D00096,2W delivery,North Delhi,2026-04-19,S12,2026-09-15
+D00097,e-rickshaw,South Delhi,2026-06-27,S16,2026-08-04
+D00098,2W delivery,Noida,2026-06-04,S18,
+D00099,2W delivery,East Delhi,2026-06-13,S01,2026-07-11
+D00100,2W delivery,East Delhi,2026-06-18,S03,
+D00101,e-rickshaw,North Delhi,2026-06-12,S10,
+D00102,2W delivery,Gurugram,2026-04-25,S21,
+D00103,2W delivery,West Delhi,2026-04-11,S06,
+D00104,2W delivery,Gurugram,2026-06-07,S21,2026-08-04
+D00105,2W delivery,South Delhi,2026-04-30,S14,
+D00106,e-rickshaw,Noida,2026-06-04,S18,
+D00107,2W delivery,Noida,2026-04-03,S17,2026-08-31
+D00108,e-rickshaw,Noida,2026-05-24,S18,2026-07-20
+D00109,e-rickshaw,South Delhi,2026-06-14,S13,
+D00110,e-rickshaw,West Delhi,2026-05-06,S05,
+D00111,2W delivery,North Delhi,2026-06-28,S10,2026-09-23
+D00112,e-rickshaw,Gurugram,2026-06-25,S22,2026-07-18
+D00113,2W delivery,Noida,2026-05-26,S17,2026-08-30
+D00114,e-rickshaw,Gurugram,2026-04-14,S22,
+D00115,2W delivery,West Delhi,2026-05-07,S07,
+D00116,2W delivery,Gurugram,2026-05-08,S22,
+D00117,e-rickshaw,West Delhi,2026-05-27,S07,
+D00118,e-rickshaw,South Delhi,2026-06-20,S13,
+D00119,2W delivery,East Delhi,2026-06-10,S02,
+D00120,e-rickshaw,Gurugram,2026-05-18,S22,2026-07-07
+D00121,e-rickshaw,East Delhi,2026-06-21,S04,
+D00122,e-rickshaw,Noida,2026-05-01,S17,2026-07-13
+D00123,e-rickshaw,East Delhi,2026-05-09,S02,
+D00124,e-rickshaw,North Delhi,2026-05-18,S12,
+D00125,e-rickshaw,Gurugram,2026-04-09,S21,2026-07-14
+D00126,2W delivery,East Delhi,2026-06-26,S01,
+D00127,e-rickshaw,North Delhi,2026-05-09,S10,
+D00128,e-rickshaw,Gurugram,2026-05-27,S22,
+D00129,2W delivery,North Delhi,2026-06-28,S11,
+D00130,e-rickshaw,Gurugram,2026-05-06,S22,
+D00131,2W delivery,Gurugram,2026-05-26,S21,2026-08-11
+D00132,2W delivery,South Delhi,2026-05-08,S14,
+D00133,e-rickshaw,South Delhi,2026-06-23,S14,2026-09-18
+D00134,e-rickshaw,Gurugram,2026-05-26,S22,2026-09-06
+D00135,2W delivery,Noida,2026-06-30,S17,
+D00136,e-rickshaw,Noida,2026-05-12,S18,2026-07-17
+D00137,e-rickshaw,Noida,2026-04-15,S17,2026-09-18
+D00138,e-rickshaw,North Delhi,2026-04-13,S10,
+D00139,e-rickshaw,North Delhi,2026-05-26,S09,
+D00140,e-rickshaw,Noida,2026-06-25,S18,
+D00141,2W delivery,North Delhi,2026-05-24,S11,
+D00142,2W delivery,West Delhi,2026-05-11,S05,
+D00143,2W delivery,East Delhi,2026-05-29,S02,
+D00144,e-rickshaw,South Delhi,2026-05-03,S15,
+D00145,2W delivery,South Delhi,2026-06-04,S13,
+D00146,2W delivery,Noida,2026-06-11,S17,
+D00147,2W delivery,Gurugram,2026-06-19,S21,2026-08-09
+D00148,2W delivery,Gurugram,2026-05-22,S22,
+D00149,e-rickshaw,West Delhi,2026-04-17,S05,
+D00150,2W delivery,Noida,2026-06-16,S17,
+D00151,e-rickshaw,North Delhi,2026-05-25,S10,
+D00152,e-rickshaw,Noida,2026-05-14,S18,
+D00153,2W delivery,West Delhi,2026-05-06,S06,
+D00154,e-rickshaw,Noida,2026-04-24,S17,2026-07-21
+D00155,2W delivery,South Delhi,2026-06-18,S14,2026-09-26
+D00156,e-rickshaw,Gurugram,2026-04-22,S22,
+D00157,e-rickshaw,South Delhi,2026-06-30,S13,2026-07-03
+D00158,2W delivery,Noida,2026-04-29,S17,2026-08-27
+D00159,e-rickshaw,South Delhi,2026-06-28,S15,
+D00160,2W delivery,South Delhi,2026-05-19,S13,
+D00161,e-rickshaw,North Delhi,2026-06-16,S12,
+D00162,2W delivery,South Delhi,2026-04-16,S14,
+D00163,e-rickshaw,Gurugram,2026-04-14,S22,
+D00164,2W delivery,South Delhi,2026-04-28,S15,
+D00165,2W delivery,North Delhi,2026-06-29,S09,
+D00166,e-rickshaw,South Delhi,2026-04-11,S16,2026-08-26
+D00167,e-rickshaw,Noida,2026-06-10,S17,2026-08-10
+D00168,e-rickshaw,Noida,2026-05-02,S17,
+D00169,2W delivery,West Delhi,2026-05-06,S08,
+D00170,2W delivery,East Delhi,2026-06-23,S04,
+D00171,e-rickshaw,South Delhi,2026-04-10,S15,
+D00172,e-rickshaw,North Delhi,2026-05-15,S12,2026-08-09
+D00173,e-rickshaw,South Delhi,2026-04-10,S14,2026-09-01
+D00174,e-rickshaw,East Delhi,2026-05-04,S02,
+D00175,e-rickshaw,South Delhi,2026-05-02,S15,
+D00176,e-rickshaw,South Delhi,2026-06-22,S16,
+D00177,e-rickshaw,South Delhi,2026-06-29,S14,
+D00178,e-rickshaw,Gurugram,2026-04-15,S22,
+D00179,e-rickshaw,North Delhi,2026-05-04,S10,2026-08-25
+D00180,2W delivery,East Delhi,2026-06-04,S01,
+D00181,e-rickshaw,West Delhi,2026-06-14,S08,
+D00182,2W delivery,West Delhi,2026-05-08,S06,2026-07-29
+D00183,e-rickshaw,Noida,2026-05-01,S18,
+D00184,e-rickshaw,North Delhi,2026-05-28,S10,
+D00185,e-rickshaw,West Delhi,2026-05-08,S06,
+D00186,e-rickshaw,East Delhi,2026-04-23,S03,
+D00187,2W delivery,Noida,2026-06-21,S17,
+D00188,e-rickshaw,East Delhi,2026-05-21,S01,2026-07-05
+D00189,2W delivery,West Delhi,2026-05-21,S05,
+D00190,2W delivery,Noida,2026-04-25,S17,2026-07-20
+D00191,2W delivery,North Delhi,2026-06-30,S11,
+D00192,e-rickshaw,East Delhi,2026-06-30,S03,
+D00193,e-rickshaw,North Delhi,2026-04-25,S10,
+D00194,e-rickshaw,Noida,2026-04-16,S17,
+D00195,e-rickshaw,Noida,2026-05-05,S17,2026-08-10
+D00196,e-rickshaw,North Delhi,2026-05-04,S11,
+D00197,e-rickshaw,Noida,2026-05-24,S17,2026-07-25
+D00198,e-rickshaw,North Delhi,2026-06-02,S11,
+D00199,2W delivery,North Delhi,2026-06-16,S11,
+D00200,2W delivery,Gurugram,2026-05-23,S21,2026-08-15
+D00201,2W delivery,South Delhi,2026-04-28,S16,2026-09-20
+D00202,e-rickshaw,South Delhi,2026-05-07,S13,
+D00203,e-rickshaw,South Delhi,2026-05-19,S14,
+D00204,2W delivery,South Delhi,2026-04-18,S14,
+D00205,2W delivery,South Delhi,2026-06-25,S16,
+D00206,2W delivery,South Delhi,2026-04-14,S14,
+D00207,2W delivery,South Delhi,2026-06-27,S13,
+D00208,e-rickshaw,Noida,2026-04-04,S17,2026-08-18
+D00209,2W delivery,Gurugram,2026-05-22,S21,2026-07-19
+D00210,2W delivery,Gurugram,2026-06-09,S21,
+D00211,e-rickshaw,North Delhi,2026-05-30,S09,2026-08-15
+D00212,e-rickshaw,Noida,2026-05-12,S17,
+D00213,2W delivery,East Delhi,2026-04-24,S02,2026-08-09
+D00214,e-rickshaw,East Delhi,2026-06-30,S04,
+D00215,e-rickshaw,Gurugram,2026-04-24,S22,
+D00216,2W delivery,South Delhi,2026-06-11,S13,
+D00217,2W delivery,Noida,2026-05-10,S18,2026-07-08
+D00218,2W delivery,Gurugram,2026-04-17,S22,2026-07-31
+D00219,e-rickshaw,Noida,2026-06-16,S17,2026-07-01
+D00220,2W delivery,West Delhi,2026-05-19,S05,
+D00221,e-rickshaw,Noida,2026-06-05,S18,2026-07-29
+D00222,e-rickshaw,North Delhi,2026-06-02,S09,2026-08-10
+D00223,e-rickshaw,East Delhi,2026-04-12,S03,
+D00224,e-rickshaw,East Delhi,2026-06-24,S02,2026-07-30
+D00225,e-rickshaw,East Delhi,2026-05-18,S01,
+D00226,e-rickshaw,Gurugram,2026-06-07,S22,2026-08-04
+D00227,2W delivery,Gurugram,2026-06-06,S21,
+D00228,2W delivery,Noida,2026-04-14,S18,2026-07-31
+D00229,2W delivery,Noida,2026-04-08,S17,2026-07-17
+D00230,e-rickshaw,North Delhi,2026-04-09,S12,
+D00231,e-rickshaw,South Delhi,2026-06-03,S13,
+D00232,2W delivery,South Delhi,2026-05-16,S16,
+D00233,e-rickshaw,Gurugram,2026-04-20,S21,2026-07-16
+D00234,e-rickshaw,East Delhi,2026-04-06,S04,
+D00235,e-rickshaw,South Delhi,2026-05-27,S13,
+D00236,e-rickshaw,West Delhi,2026-05-12,S06,2026-09-01
+D00237,e-rickshaw,North Delhi,2026-06-23,S12,2026-07-24
+D00238,e-rickshaw,East Delhi,2026-04-11,S01,
+D00239,e-rickshaw,West Delhi,2026-06-19,S06,2026-08-22
+D00240,e-rickshaw,Gurugram,2026-06-05,S22,
+D00241,2W delivery,Noida,2026-04-10,S18,
+D00242,2W delivery,Noida,2026-06-25,S17,
+D00243,2W delivery,North Delhi,2026-05-14,S11,
+D00244,e-rickshaw,Gurugram,2026-06-13,S21,
+D00245,2W delivery,East Delhi,2026-05-06,S04,
+D00246,e-rickshaw,West Delhi,2026-04-25,S07,
+D00247,e-rickshaw,South Delhi,2026-06-22,S16,2026-08-14
+D00248,e-rickshaw,Noida,2026-05-26,S17,2026-09-01
+D00249,e-rickshaw,Noida,2026-05-26,S18,2026-07-13
+D00250,e-rickshaw,West Delhi,2026-05-18,S05,
+D00251,e-rickshaw,Noida,2026-06-09,S17,2026-07-24
+D00252,e-rickshaw,East Delhi,2026-06-25,S04,
+D00253,e-rickshaw,Noida,2026-05-12,S18,
+D00254,e-rickshaw,South Delhi,2026-04-27,S13,2026-08-07
+D00255,2W delivery,Gurugram,2026-05-08,S22,2026-08-16
+D00256,e-rickshaw,East Delhi,2026-05-16,S02,2026-08-06
+D00257,e-rickshaw,Noida,2026-05-30,S17,
+D00258,e-rickshaw,North Delhi,2026-05-06,S09,
+D00259,e-rickshaw,Gurugram,2026-06-12,S21,2026-07-24
+D00260,2W delivery,North Delhi,2026-06-13,S10,
+D00261,2W delivery,Noida,2026-06-19,S18,2026-07-14
+D00262,2W delivery,West Delhi,2026-04-26,S05,
+D00263,2W delivery,South Delhi,2026-04-23,S15,
+D00264,e-rickshaw,East Delhi,2026-04-11,S03,2026-08-08
+D00265,e-rickshaw,Gurugram,2026-05-19,S22,
+D00266,e-rickshaw,East Delhi,2026-05-22,S01,
+D00267,e-rickshaw,North Delhi,2026-05-22,S10,
+D00268,e-rickshaw,West Delhi,2026-06-28,S07,
+D00269,e-rickshaw,Gurugram,2026-05-31,S22,2026-08-03
+D00270,e-rickshaw,East Delhi,2026-06-28,S01,2026-07-17
+D00271,2W delivery,Gurugram,2026-06-24,S22,
+D00272,2W delivery,South Delhi,2026-05-08,S13,
+D00273,e-rickshaw,Gurugram,2026-06-24,S22,2026-08-20
+D00274,2W delivery,North Delhi,2026-06-01,S10,2026-09-24
+D00275,e-rickshaw,South Delhi,2026-04-23,S15,
+D00276,e-rickshaw,South Delhi,2026-04-30,S14,
+D00277,e-rickshaw,East Delhi,2026-04-02,S04,
+D00278,e-rickshaw,Noida,2026-05-30,S18,2026-07-13
+D00279,2W delivery,West Delhi,2026-04-25,S06,2026-09-09
+D00280,e-rickshaw,West Delhi,2026-04-25,S08,
+D00281,e-rickshaw,North Delhi,2026-06-08,S12,
+D00282,e-rickshaw,North Delhi,2026-05-17,S09,2026-08-03
+D00283,e-rickshaw,Gurugram,2026-06-25,S21,2026-07-29
+D00284,e-rickshaw,North Delhi,2026-05-27,S09,2026-09-02
+D00285,2W delivery,East Delhi,2026-05-30,S03,
+D00286,2W delivery,North Delhi,2026-04-11,S09,
+D00287,e-rickshaw,Gurugram,2026-05-11,S22,
+D00288,e-rickshaw,South Delhi,2026-05-04,S13,
+D00289,e-rickshaw,North Delhi,2026-05-22,S10,
+D00290,e-rickshaw,Gurugram,2026-04-09,S21,2026-07-03
+D00291,2W delivery,Gurugram,2026-05-21,S21,
+D00292,2W delivery,East Delhi,2026-05-20,S01,2026-08-09
+D00293,e-rickshaw,South Delhi,2026-04-13,S16,
+D00294,2W delivery,West Delhi,2026-06-08,S05,
+D00295,e-rickshaw,Gurugram,2026-06-16,S21,2026-07-26
+D00296,2W delivery,North Delhi,2026-06-06,S10,
+D00297,2W delivery,Noida,2026-06-25,S18,
+D00298,e-rickshaw,Gurugram,2026-05-26,S21,2026-07-24
+D00299,e-rickshaw,South Delhi,2026-06-15,S15,
+D00300,e-rickshaw,North Delhi,2026-06-22,S11,
+D00301,2W delivery,West Delhi,2026-04-08,S06,
+D00302,e-rickshaw,Noida,2026-04-12,S17,
+D00303,e-rickshaw,West Delhi,2026-05-01,S05,
+D00304,e-rickshaw,South Delhi,2026-04-20,S13,2026-09-02
+D00305,e-rickshaw,South Delhi,2026-06-23,S14,
+D00306,2W delivery,Noida,2026-05-05,S18,2026-07-05
+D00307,e-rickshaw,Noida,2026-04-13,S17,2026-07-30
+D00308,e-rickshaw,Noida,2026-06-24,S17,
+D00309,e-rickshaw,South Delhi,2026-06-24,S16,
+D00310,e-rickshaw,Noida,2026-06-10,S18,
+D00311,e-rickshaw,Gurugram,2026-04-03,S21,
+D00312,e-rickshaw,West Delhi,2026-05-05,S07,
+D00313,2W delivery,Noida,2026-04-04,S17,
+D00314,2W delivery,Noida,2026-06-01,S18,2026-08-06
+D00315,2W delivery,South Delhi,2026-04-09,S15,
+D00316,2W delivery,Noida,2026-05-17,S17,2026-07-10
+D00317,e-rickshaw,North Delhi,2026-04-09,S12,2026-09-13
+D00318,e-rickshaw,Noida,2026-05-19,S17,2026-09-01
+D00319,2W delivery,East Delhi,2026-05-12,S04,
+D00320,e-rickshaw,South Delhi,2026-06-22,S13,2026-09-04
+D00321,2W delivery,Gurugram,2026-06-14,S21,
+D00322,2W delivery,East Delhi,2026-05-05,S04,
+D00323,e-rickshaw,Gurugram,2026-04-08,S21,2026-08-24
+D00324,2W delivery,Gurugram,2026-04-16,S21,
+D00325,e-rickshaw,West Delhi,2026-04-21,S07,
+D00326,e-rickshaw,West Delhi,2026-04-14,S07,
+D00327,2W delivery,North Delhi,2026-04-24,S09,2026-07-29
+D00328,e-rickshaw,Noida,2026-04-18,S18,2026-07-19
+D00329,e-rickshaw,North Delhi,2026-04-27,S09,2026-07-26
+D00330,e-rickshaw,West Delhi,2026-04-07,S06,
+D00331,e-rickshaw,West Delhi,2026-06-19,S08,
+D00332,e-rickshaw,Gurugram,2026-06-29,S21,2026-07-13
+D00333,e-rickshaw,North Delhi,2026-04-11,S10,
+D00334,2W delivery,South Delhi,2026-05-11,S16,
+D00335,e-rickshaw,Gurugram,2026-06-03,S22,
+D00336,e-rickshaw,West Delhi,2026-06-28,S07,
+D00337,e-rickshaw,East Delhi,2026-06-29,S01,
+D00338,2W delivery,Noida,2026-05-23,S17,2026-07-03
+D00339,2W delivery,East Delhi,2026-06-17,S01,
+D00340,e-rickshaw,Gurugram,2026-06-17,S22,
+D00341,e-rickshaw,South Delhi,2026-04-15,S13,
+D00342,2W delivery,Gurugram,2026-04-11,S21,
+D00343,e-rickshaw,Noida,2026-05-08,S18,2026-08-12
+D00344,e-rickshaw,Gurugram,2026-06-22,S22,2026-07-01
+D00345,2W delivery,Gurugram,2026-05-10,S22,2026-08-15
+D00346,e-rickshaw,East Delhi,2026-04-09,S03,
+D00347,e-rickshaw,West Delhi,2026-04-03,S06,2026-08-03
+D00348,e-rickshaw,Noida,2026-06-25,S18,2026-07-14
+D00349,e-rickshaw,East Delhi,2026-04-29,S02,
+D00350,e-rickshaw,East Delhi,2026-05-08,S02,
+D00351,2W delivery,East Delhi,2026-06-10,S01,2026-09-13
+D00352,e-rickshaw,South Delhi,2026-04-22,S14,
+D00353,e-rickshaw,East Delhi,2026-04-26,S01,2026-08-25
+D00354,2W delivery,South Delhi,2026-04-23,S14,
+D00355,e-rickshaw,Gurugram,2026-05-03,S21,2026-08-21
+D00356,e-rickshaw,North Delhi,2026-05-31,S09,2026-07-31
+D00357,e-rickshaw,Gurugram,2026-05-20,S22,
+D00358,e-rickshaw,Noida,2026-04-16,S18,
+D00359,e-rickshaw,West Delhi,2026-05-11,S06,
+D00360,2W delivery,South Delhi,2026-04-18,S16,
+D00361,2W delivery,East Delhi,2026-05-29,S02,2026-08-04
+D00362,2W delivery,North Delhi,2026-05-26,S11,
+D00363,2W delivery,West Delhi,2026-04-14,S08,
+D00364,2W delivery,South Delhi,2026-05-19,S16,2026-09-13
+D00365,e-rickshaw,Noida,2026-05-05,S17,
+D00366,2W delivery,South Delhi,2026-06-14,S15,
+D00367,e-rickshaw,Noida,2026-04-21,S18,2026-07-14
+D00368,e-rickshaw,East Delhi,2026-05-15,S01,2026-09-25
+D00369,e-rickshaw,Noida,2026-06-18,S17,2026-09-10
+D00370,2W delivery,Noida,2026-06-25,S17,
+D00371,2W delivery,Noida,2026-06-26,S17,2026-07-16
+D00372,e-rickshaw,Gurugram,2026-05-18,S21,2026-07-20
+D00373,e-rickshaw,West Delhi,2026-04-02,S05,
+D00374,e-rickshaw,Gurugram,2026-06-10,S21,
+D00375,e-rickshaw,Noida,2026-05-30,S17,2026-07-14
+D00376,e-rickshaw,East Delhi,2026-04-10,S02,
+D00377,e-rickshaw,North Delhi,2026-04-13,S11,
+D00378,e-rickshaw,East Delhi,2026-04-03,S02,
+D00379,e-rickshaw,East Delhi,2026-05-04,S02,
+D00380,2W delivery,Gurugram,2026-05-15,S21,2026-07-16
+D00381,2W delivery,South Delhi,2026-05-19,S16,2026-09-08
+D00382,2W delivery,East Delhi,2026-04-06,S01,
+D00383,2W delivery,Gurugram,2026-06-06,S22,2026-07-25
+D00384,e-rickshaw,Gurugram,2026-06-20,S22,2026-08-31
+D00385,2W delivery,West Delhi,2026-06-16,S06,
+D00386,e-rickshaw,North Delhi,2026-04-21,S12,
+D00387,e-rickshaw,East Delhi,2026-05-01,S01,
+D00388,2W delivery,Gurugram,2026-05-05,S21,
+D00389,2W delivery,West Delhi,2026-06-25,S05,2026-08-09
+D00390,2W delivery,West Delhi,2026-06-09,S06,2026-07-16
+D00391,e-rickshaw,North Delhi,2026-04-11,S09,2026-08-11
+D00392,e-rickshaw,Noida,2026-06-23,S17,2026-07-15
+D00393,e-rickshaw,North Delhi,2026-05-26,S09,2026-09-14
+D00394,2W delivery,South Delhi,2026-04-16,S13,
+D00395,e-rickshaw,Noida,2026-04-17,S17,2026-08-02
+D00396,e-rickshaw,Noida,2026-05-05,S18,2026-07-29
+D00397,e-rickshaw,North Delhi,2026-04-10,S12,
+D00398,e-rickshaw,West Delhi,2026-06-13,S05,
+D00399,2W delivery,Noida,2026-05-31,S17,2026-07-23
+D00400,2W delivery,North Delhi,2026-04-02,S10,2026-09-24
+D00401,2W delivery,Gurugram,2026-06-01,S22,2026-07-23
+D00402,e-rickshaw,Noida,2026-05-28,S18,
+D00403,2W delivery,East Delhi,2026-05-11,S02,2026-07-31
+D00404,e-rickshaw,North Delhi,2026-06-29,S10,
+D00405,e-rickshaw,West Delhi,2026-06-08,S06,2026-08-04
+D00406,e-rickshaw,East Delhi,2026-04-21,S03,
+D00407,2W delivery,Noida,2026-06-29,S17,2026-08-22
+D00408,2W delivery,Noida,2026-06-17,S17,2026-08-01
+D00409,e-rickshaw,East Delhi,2026-04-26,S01,
+D00410,2W delivery,Gurugram,2026-06-18,S22,2026-08-19
+D00411,e-rickshaw,West Delhi,2026-05-05,S06,2026-09-08
+D00412,e-rickshaw,Gurugram,2026-04-25,S21,2026-08-22
+D00413,2W delivery,West Delhi,2026-04-10,S05,
+D00414,2W delivery,Gurugram,2026-05-27,S21,
+D00415,e-rickshaw,South Delhi,2026-04-07,S13,2026-07-06
+D00416,2W delivery,Gurugram,2026-04-11,S21,
+D00417,e-rickshaw,Gurugram,2026-05-06,S22,2026-07-06
+D00418,2W delivery,Gurugram,2026-04-14,S21,2026-09-17
+D00419,2W delivery,Gurugram,2026-06-05,S21,2026-08-25
+D00420,2W delivery,Noida,2026-04-30,S17,
+D00421,2W delivery,West Delhi,2026-06-17,S06,
+D00422,2W delivery,North Delhi,2026-04-03,S12,
+D00423,e-rickshaw,Noida,2026-05-31,S17,2026-07-21
+D00424,e-rickshaw,North Delhi,2026-05-15,S09,
+D00425,2W delivery,East Delhi,2026-05-07,S01,
+D00426,2W delivery,Noida,2026-05-11,S18,2026-07-12
+D00427,e-rickshaw,Noida,2026-06-26,S18,2026-08-06
+D00428,2W delivery,South Delhi,2026-06-10,S16,2026-09-05
+D00429,2W delivery,South Delhi,2026-06-10,S14,2026-09-17
+D00430,e-rickshaw,North Delhi,2026-05-04,S12,
+D00431,2W delivery,East Delhi,2026-05-16,S01,
+D00432,2W delivery,Noida,2026-06-05,S17,
+D00433,e-rickshaw,North Delhi,2026-04-29,S09,
+D00434,2W delivery,Gurugram,2026-06-20,S22,2026-07-31
+D00435,2W delivery,Gurugram,2026-04-20,S21,2026-07-05
+D00436,e-rickshaw,Gurugram,2026-05-25,S22,
+D00437,e-rickshaw,East Delhi,2026-06-19,S03,
+D00438,e-rickshaw,North Delhi,2026-04-30,S10,
+D00439,e-rickshaw,East Delhi,2026-04-11,S02,
+D00440,2W delivery,West Delhi,2026-05-19,S08,
+D00441,2W delivery,East Delhi,2026-05-06,S01,
+D00442,e-rickshaw,West Delhi,2026-05-05,S06,
+D00443,e-rickshaw,North Delhi,2026-06-11,S12,2026-08-18
+D00444,e-rickshaw,East Delhi,2026-06-18,S03,
+D00445,e-rickshaw,Gurugram,2026-04-27,S21,2026-07-04
+D00446,e-rickshaw,West Delhi,2026-04-02,S06,2026-09-10
+D00447,e-rickshaw,Gurugram,2026-04-05,S21,2026-07-16
+D00448,e-rickshaw,South Delhi,2026-04-05,S13,
+D00449,2W delivery,North Delhi,2026-04-06,S10,
+D00450,e-rickshaw,West Delhi,2026-06-04,S07,
+D00451,2W delivery,Noida,2026-04-07,S18,2026-08-03
+D00452,2W delivery,South Delhi,2026-06-30,S16,
+D00453,2W delivery,Gurugram,2026-05-14,S21,
+D00454,e-rickshaw,South Delhi,2026-05-20,S14,
+D00455,e-rickshaw,Noida,2026-06-11,S17,2026-08-20
+D00456,2W delivery,South Delhi,2026-06-08,S15,2026-07-02
+D00457,e-rickshaw,East Delhi,2026-06-03,S04,2026-08-03
+D00458,2W delivery,West Delhi,2026-04-29,S06,
+D00459,e-rickshaw,North Delhi,2026-05-26,S12,
+D00460,e-rickshaw,East Delhi,2026-04-13,S04,
+D00461,e-rickshaw,Noida,2026-04-15,S17,2026-08-12
+D00462,e-rickshaw,Noida,2026-04-24,S18,
+D00463,e-rickshaw,Noida,2026-06-08,S18,2026-07-26
+D00464,2W delivery,Noida,2026-04-22,S18,2026-07-20
+D00465,2W delivery,Gurugram,2026-06-18,S21,2026-09-18
+D00466,e-rickshaw,Gurugram,2026-05-02,S22,2026-07-09
+D00467,2W delivery,East Delhi,2026-06-17,S01,
+D00468,2W delivery,Noida,2026-04-17,S18,2026-07-26
+D00469,e-rickshaw,Noida,2026-04-15,S17,2026-07-23
+D00470,2W delivery,Noida,2026-04-19,S18,2026-09-09
+D00471,2W delivery,West Delhi,2026-06-12,S08,2026-09-28
+D00472,e-rickshaw,Noida,2026-06-22,S18,
+D00473,e-rickshaw,South Delhi,2026-05-15,S16,
+D00474,e-rickshaw,Noida,2026-06-23,S18,
+D00475,e-rickshaw,South Delhi,2026-05-30,S13,
+D00476,2W delivery,South Delhi,2026-06-21,S14,
+D00477,2W delivery,West Delhi,2026-04-11,S05,2026-08-04
+D00478,2W delivery,Noida,2026-05-23,S17,2026-08-16
+D00479,e-rickshaw,West Delhi,2026-05-02,S06,2026-07-11
+D00480,2W delivery,East Delhi,2026-04-02,S02,2026-07-09
+D00481,e-rickshaw,Noida,2026-04-16,S18,2026-07-28
+D00482,2W delivery,Noida,2026-04-28,S18,2026-07-20
+D00483,e-rickshaw,East Delhi,2026-06-21,S03,
+D00484,e-rickshaw,East Delhi,2026-06-27,S02,
+D00485,e-rickshaw,West Delhi,2026-05-06,S07,2026-07-17
+D00486,2W delivery,North Delhi,2026-06-03,S10,
+D00487,e-rickshaw,North Delhi,2026-05-27,S11,
+D00488,e-rickshaw,West Delhi,2026-04-17,S08,
+D00489,e-rickshaw,Noida,2026-05-13,S18,
+D00490,e-rickshaw,Noida,2026-06-03,S18,2026-07-09
+D00491,e-rickshaw,South Delhi,2026-04-15,S14,
+D00492,e-rickshaw,South Delhi,2026-04-18,S16,2026-08-21
+D00493,e-rickshaw,East Delhi,2026-05-30,S02,
+D00494,2W delivery,Noida,2026-06-25,S18,2026-09-18
+D00495,2W delivery,East Delhi,2026-06-28,S01,
+D00496,2W delivery,North Delhi,2026-04-05,S09,2026-07-18
+D00497,e-rickshaw,West Delhi,2026-04-27,S06,
+D00498,e-rickshaw,East Delhi,2026-06-23,S03,
+D00499,2W delivery,North Delhi,2026-05-01,S09,
+D00500,e-rickshaw,Noida,2026-04-05,S18,2026-07-17
+D00501,e-rickshaw,Gurugram,2026-06-19,S22,2026-08-07
+D00502,2W delivery,South Delhi,2026-06-25,S15,
+D00503,2W delivery,Gurugram,2026-06-06,S21,2026-08-10
+D00504,2W delivery,West Delhi,2026-04-08,S05,2026-07-14
+D00505,2W delivery,Gurugram,2026-04-15,S22,2026-08-12
+D00506,2W delivery,North Delhi,2026-06-18,S09,
+D00507,e-rickshaw,Gurugram,2026-05-20,S22,2026-07-15
+D00508,2W delivery,East Delhi,2026-05-12,S02,
+D00509,2W delivery,Gurugram,2026-05-24,S21,2026-08-05
+D00510,2W delivery,East Delhi,2026-05-11,S02,
+D00511,2W delivery,Gurugram,2026-06-22,S22,
+D00512,2W delivery,South Delhi,2026-04-04,S13,
+D00513,e-rickshaw,East Delhi,2026-05-25,S03,
+D00514,2W delivery,North Delhi,2026-06-11,S10,2026-09-30
+D00515,e-rickshaw,South Delhi,2026-05-13,S13,
+D00516,e-rickshaw,East Delhi,2026-06-10,S03,
+D00517,2W delivery,West Delhi,2026-06-26,S05,
+D00518,e-rickshaw,East Delhi,2026-05-07,S03,2026-08-15
+D00519,e-rickshaw,Noida,2026-05-21,S17,
+D00520,2W delivery,South Delhi,2026-04-24,S13,
+D00521,e-rickshaw,North Delhi,2026-04-10,S11,
+D00522,2W delivery,Gurugram,2026-05-01,S21,
+D00523,2W delivery,East Delhi,2026-06-21,S03,
+D00524,e-rickshaw,West Delhi,2026-06-12,S05,
+D00525,e-rickshaw,South Delhi,2026-06-16,S14,2026-09-01
+D00526,e-rickshaw,West Delhi,2026-05-05,S05,2026-09-29
+D00527,e-rickshaw,Gurugram,2026-04-28,S22,2026-07-07
+D00528,e-rickshaw,Noida,2026-06-03,S18,2026-09-24
+D00529,e-rickshaw,West Delhi,2026-04-29,S05,2026-08-26
+D00530,2W delivery,North Delhi,2026-06-08,S09,2026-08-16
+D00531,2W delivery,South Delhi,2026-06-06,S13,
+D00532,e-rickshaw,Noida,2026-06-29,S17,2026-07-22
+D00533,e-rickshaw,Noida,2026-05-15,S17,2026-07-14
+D00534,2W delivery,West Delhi,2026-06-12,S08,
+D00535,e-rickshaw,Noida,2026-05-31,S17,2026-07-25
+D00536,e-rickshaw,West Delhi,2026-05-22,S08,2026-08-03
+D00537,2W delivery,Noida,2026-05-28,S17,2026-07-27
+D00538,e-rickshaw,South Delhi,2026-06-25,S13,
+D00539,e-rickshaw,Gurugram,2026-04-25,S22,
+D00540,2W delivery,South Delhi,2026-05-07,S14,2026-09-22
+D00541,e-rickshaw,West Delhi,2026-05-12,S07,
+D00542,2W delivery,East Delhi,2026-04-08,S04,
+D00543,e-rickshaw,Gurugram,2026-06-22,S21,2026-09-25
+D00544,2W delivery,Gurugram,2026-06-03,S21,2026-07-26
+D00545,e-rickshaw,West Delhi,2026-06-23,S05,2026-07-12
+D00546,e-rickshaw,Noida,2026-05-19,S18,
+D00547,e-rickshaw,West Delhi,2026-06-10,S07,
+D00548,e-rickshaw,Noida,2026-04-08,S17,2026-08-03
+D00549,2W delivery,Noida,2026-04-23,S17,
+D00550,e-rickshaw,Gurugram,2026-04-17,S22,2026-07-16
+D00551,2W delivery,Gurugram,2026-05-13,S22,2026-08-07
+D00552,2W delivery,East Delhi,2026-06-18,S03,
+D00553,e-rickshaw,South Delhi,2026-05-04,S14,
+D00554,2W delivery,East Delhi,2026-05-22,S03,
+D00555,2W delivery,Noida,2026-04-27,S17,2026-07-21
+D00556,2W delivery,East Delhi,2026-06-09,S04,
+D00557,e-rickshaw,North Delhi,2026-04-16,S12,
+D00558,2W delivery,West Delhi,2026-06-06,S07,2026-09-06
+D00559,e-rickshaw,Gurugram,2026-06-08,S21,2026-07-11
+D00560,2W delivery,Noida,2026-05-03,S17,2026-09-08
+D00561,e-rickshaw,Noida,2026-05-24,S18,
+D00562,e-rickshaw,East Delhi,2026-05-26,S02,2026-09-10
+D00563,e-rickshaw,East Delhi,2026-05-01,S01,
+D00564,2W delivery,West Delhi,2026-06-20,S06,
+D00565,2W delivery,Noida,2026-05-05,S18,
+D00566,e-rickshaw,East Delhi,2026-06-13,S04,2026-08-15
+D00567,e-rickshaw,Noida,2026-06-02,S17,2026-09-11
+D00568,2W delivery,South Delhi,2026-04-27,S13,
+D00569,2W delivery,Noida,2026-05-20,S17,2026-07-12
+D00570,e-rickshaw,Noida,2026-04-30,S18,2026-07-04
+D00571,e-rickshaw,Noida,2026-06-11,S17,
+D00572,e-rickshaw,Noida,2026-05-16,S17,2026-07-03
+D00573,e-rickshaw,West Delhi,2026-04-30,S05,
+D00574,e-rickshaw,West Delhi,2026-06-14,S08,
+D00575,2W delivery,North Delhi,2026-04-02,S09,2026-09-22
+D00576,2W delivery,East Delhi,2026-04-28,S01,2026-09-08
+D00577,e-rickshaw,West Delhi,2026-05-10,S05,
+D00578,e-rickshaw,West Delhi,2026-05-15,S05,
+D00579,2W delivery,West Delhi,2026-06-19,S05,
+D00580,e-rickshaw,Noida,2026-05-10,S18,2026-08-08
+D00581,e-rickshaw,South Delhi,2026-05-07,S14,
+D00582,2W delivery,South Delhi,2026-04-29,S13,2026-07-22
+D00583,2W delivery,Noida,2026-05-27,S18,
+D00584,2W delivery,Noida,2026-05-20,S17,2026-07-10
+D00585,e-rickshaw,West Delhi,2026-04-14,S06,
+D00586,e-rickshaw,Gurugram,2026-06-19,S21,2026-07-27
+D00587,2W delivery,East Delhi,2026-04-06,S04,
+D00588,2W delivery,South Delhi,2026-05-27,S16,
+D00589,2W delivery,West Delhi,2026-04-29,S06,
+D00590,2W delivery,East Delhi,2026-04-24,S03,
+D00591,2W delivery,East Delhi,2026-04-24,S03,
+D00592,2W delivery,Gurugram,2026-06-21,S22,
+D00593,2W delivery,East Delhi,2026-04-14,S02,2026-09-21
+D00594,2W delivery,East Delhi,2026-05-23,S01,
+D00595,2W delivery,East Delhi,2026-06-08,S03,
+D00596,2W delivery,West Delhi,2026-05-04,S07,
+D00597,e-rickshaw,Gurugram,2026-06-26,S22,2026-07-13
+D00598,e-rickshaw,South Delhi,2026-04-02,S13,2026-08-22
+D00599,e-rickshaw,North Delhi,2026-05-11,S11,
+D00600,e-rickshaw,Gurugram,2026-04-07,S22,
+D00601,2W delivery,Noida,2026-05-28,S17,2026-09-15
+D00602,2W delivery,Noida,2026-05-18,S18,2026-08-04
+D00603,2W delivery,East Delhi,2026-06-20,S01,2026-09-10
+D00604,2W delivery,Noida,2026-06-12,S18,2026-07-13
+D00605,e-rickshaw,Noida,2026-04-05,S18,2026-07-20
+D00606,2W delivery,Gurugram,2026-06-05,S21,2026-09-15
+D00607,e-rickshaw,East Delhi,2026-04-11,S04,
+D00608,2W delivery,Gurugram,2026-04-16,S21,2026-07-17
+D00609,e-rickshaw,North Delhi,2026-05-21,S12,2026-08-30
+D00610,2W delivery,East Delhi,2026-06-01,S01,
+D00611,e-rickshaw,South Delhi,2026-06-02,S15,
+D00612,e-rickshaw,North Delhi,2026-04-20,S09,
+D00613,2W delivery,Noida,2026-04-12,S18,
+D00614,2W delivery,Gurugram,2026-06-11,S21,2026-08-30
+D00615,e-rickshaw,Noida,2026-04-27,S17,2026-08-08
+D00616,2W delivery,Noida,2026-06-21,S17,
+D00617,2W delivery,East Delhi,2026-05-21,S04,
+D00618,e-rickshaw,North Delhi,2026-05-12,S10,2026-09-26
+D00619,2W delivery,Noida,2026-06-11,S17,2026-07-08
+D00620,2W delivery,South Delhi,2026-06-19,S14,
+D00621,2W delivery,Noida,2026-06-16,S17,2026-07-29
+D00622,e-rickshaw,Gurugram,2026-04-09,S21,
+D00623,e-rickshaw,West Delhi,2026-06-22,S07,
+D00624,e-rickshaw,South Delhi,2026-06-15,S13,
+D00625,e-rickshaw,East Delhi,2026-06-06,S02,2026-09-11
+D00626,2W delivery,Noida,2026-06-16,S18,2026-07-11
+D00627,2W delivery,West Delhi,2026-04-23,S08,
+D00628,e-rickshaw,East Delhi,2026-05-24,S01,
+D00629,e-rickshaw,Gurugram,2026-05-02,S21,2026-09-23
+D00630,e-rickshaw,South Delhi,2026-04-13,S13,2026-09-13
+D00631,e-rickshaw,Noida,2026-05-25,S17,2026-07-14
+D00632,e-rickshaw,Gurugram,2026-04-20,S21,2026-09-17
+D00633,e-rickshaw,West Delhi,2026-04-27,S08,
+D00634,e-rickshaw,West Delhi,2026-06-26,S06,
+D00635,2W delivery,Gurugram,2026-06-30,S22,2026-09-16
+D00636,e-rickshaw,North Delhi,2026-05-11,S09,
+D00637,e-rickshaw,East Delhi,2026-04-28,S03,
+D00638,2W delivery,East Delhi,2026-05-04,S04,
+D00639,2W delivery,Gurugram,2026-05-03,S21,2026-08-01
+D00640,e-rickshaw,Gurugram,2026-04-12,S22,
+D00641,2W delivery,Noida,2026-06-20,S17,2026-07-28
+D00642,2W delivery,Gurugram,2026-05-16,S21,
+D00643,2W delivery,Noida,2026-06-09,S17,
+D00644,e-rickshaw,Gurugram,2026-04-17,S21,2026-08-18
+D00645,2W delivery,South Delhi,2026-05-15,S13,
+D00646,e-rickshaw,East Delhi,2026-04-22,S03,
+D00647,e-rickshaw,Noida,2026-04-21,S18,
+D00648,2W delivery,West Delhi,2026-04-20,S05,
+D00649,2W delivery,West Delhi,2026-04-30,S05,
+D00650,e-rickshaw,East Delhi,2026-05-13,S02,
+D00651,2W delivery,South Delhi,2026-04-26,S13,
+D00652,2W delivery,Noida,2026-05-29,S17,2026-07-18
+D00653,2W delivery,East Delhi,2026-05-09,S04,2026-08-23
+D00654,e-rickshaw,North Delhi,2026-05-22,S10,
+D00655,2W delivery,Noida,2026-06-13,S17,2026-07-25
+D00656,e-rickshaw,East Delhi,2026-04-11,S02,
+D00657,e-rickshaw,Noida,2026-06-12,S17,2026-07-15
+D00658,e-rickshaw,Gurugram,2026-04-03,S22,2026-09-27
+D00659,2W delivery,West Delhi,2026-04-02,S08,
+D00660,e-rickshaw,West Delhi,2026-06-26,S07,
+D00661,e-rickshaw,Noida,2026-04-29,S18,
+D00662,e-rickshaw,West Delhi,2026-05-08,S06,2026-07-08
+D00663,2W delivery,East Delhi,2026-05-24,S04,
+D00664,2W delivery,South Delhi,2026-04-21,S14,
+D00665,2W delivery,Gurugram,2026-04-30,S22,2026-09-25
+D00666,2W delivery,Noida,2026-05-27,S17,2026-08-20
+D00667,2W delivery,North Delhi,2026-04-24,S09,2026-07-30
+D00668,e-rickshaw,North Delhi,2026-06-19,S11,2026-09-02
+D00669,2W delivery,Noida,2026-04-10,S17,2026-07-30
+D00670,2W delivery,East Delhi,2026-06-20,S04,
+D00671,2W delivery,Gurugram,2026-04-18,S22,
+D00672,e-rickshaw,Noida,2026-06-06,S18,2026-07-21
+D00673,2W delivery,East Delhi,2026-05-30,S02,
+D00674,e-rickshaw,West Delhi,2026-06-10,S05,
+D00675,e-rickshaw,East Delhi,2026-06-06,S02,2026-09-01
+D00676,2W delivery,Noida,2026-05-12,S18,2026-08-07
+D00677,2W delivery,Gurugram,2026-05-31,S21,2026-08-06
+D00678,2W delivery,Noida,2026-04-11,S18,
+D00679,e-rickshaw,Gurugram,2026-06-15,S22,
+D00680,e-rickshaw,North Delhi,2026-04-13,S11,
+D00681,2W delivery,North Delhi,2026-04-15,S12,
+D00682,e-rickshaw,East Delhi,2026-06-13,S04,
+D00683,e-rickshaw,East Delhi,2026-05-24,S04,
+D00684,e-rickshaw,East Delhi,2026-06-27,S01,2026-08-14
+D00685,2W delivery,South Delhi,2026-06-20,S14,
+D00686,e-rickshaw,Gurugram,2026-05-06,S21,
+D00687,e-rickshaw,Noida,2026-04-15,S18,2026-07-09
+D00688,2W delivery,North Delhi,2026-04-28,S09,
+D00689,2W delivery,West Delhi,2026-04-30,S07,
+D00690,2W delivery,West Delhi,2026-05-21,S06,
+D00691,2W delivery,South Delhi,2026-06-14,S16,2026-08-22
+D00692,2W delivery,East Delhi,2026-04-17,S01,
+D00693,e-rickshaw,South Delhi,2026-06-29,S15,
+D00694,2W delivery,North Delhi,2026-04-26,S12,
+D00695,e-rickshaw,Noida,2026-06-12,S17,2026-07-22
+D00696,2W delivery,Noida,2026-04-10,S18,
+D00697,2W delivery,South Delhi,2026-05-16,S16,
+D00698,2W delivery,North Delhi,2026-04-03,S11,
+D00699,e-rickshaw,East Delhi,2026-04-12,S01,2026-09-15
+D00700,2W delivery,South Delhi,2026-06-17,S16,
+D00701,2W delivery,East Delhi,2026-05-01,S02,
+D00702,2W delivery,Noida,2026-06-13,S17,
+D00703,e-rickshaw,South Delhi,2026-05-01,S16,
+D00704,e-rickshaw,West Delhi,2026-04-13,S06,
+D00705,2W delivery,East Delhi,2026-05-23,S01,2026-09-17
+D00706,e-rickshaw,West Delhi,2026-04-25,S07,
+D00707,e-rickshaw,West Delhi,2026-04-23,S05,
+D00708,2W delivery,West Delhi,2026-06-03,S06,2026-07-01
+D00709,e-rickshaw,North Delhi,2026-05-23,S09,
+D00710,2W delivery,Gurugram,2026-04-16,S21,2026-08-11
+D00711,2W delivery,North Delhi,2026-05-07,S12,
+D00712,2W delivery,Noida,2026-05-06,S18,
+D00713,2W delivery,Gurugram,2026-05-27,S21,
+D00714,e-rickshaw,West Delhi,2026-05-17,S07,
+D00715,e-rickshaw,South Delhi,2026-06-30,S13,
+D00716,e-rickshaw,Gurugram,2026-04-21,S22,2026-07-11
+D00717,e-rickshaw,South Delhi,2026-05-01,S13,
+D00718,e-rickshaw,West Delhi,2026-04-18,S05,
+D00719,e-rickshaw,East Delhi,2026-04-25,S04,
+D00720,2W delivery,Gurugram,2026-06-06,S22,
+D00721,2W delivery,South Delhi,2026-04-09,S13,
+D00722,e-rickshaw,Noida,2026-04-10,S17,2026-07-05
+D00723,2W delivery,South Delhi,2026-06-02,S14,
+D00724,e-rickshaw,North Delhi,2026-04-02,S12,2026-08-21
+D00725,e-rickshaw,South Delhi,2026-06-17,S16,2026-09-26
+D00726,2W delivery,South Delhi,2026-06-13,S15,
+D00727,e-rickshaw,Noida,2026-04-20,S17,2026-08-12
+D00728,e-rickshaw,Noida,2026-05-07,S18,
+D00729,e-rickshaw,North Delhi,2026-05-05,S09,2026-08-07
+D00730,e-rickshaw,South Delhi,2026-06-25,S15,
+D00731,2W delivery,Gurugram,2026-05-10,S22,2026-07-25
+D00732,e-rickshaw,Noida,2026-04-09,S18,2026-07-12
+D00733,e-rickshaw,North Delhi,2026-06-22,S11,
+D00734,2W delivery,South Delhi,2026-05-19,S16,
+D00735,e-rickshaw,Gurugram,2026-05-20,S21,2026-07-13
+D00736,e-rickshaw,Gurugram,2026-05-30,S21,2026-07-29
+D00737,2W delivery,Noida,2026-04-15,S17,2026-07-15
+D00738,e-rickshaw,South Delhi,2026-06-22,S14,
+D00739,e-rickshaw,South Delhi,2026-05-05,S13,
+D00740,2W delivery,West Delhi,2026-06-30,S06,2026-09-09
+D00741,e-rickshaw,Noida,2026-05-26,S17,2026-07-10
+D00742,2W delivery,East Delhi,2026-06-10,S02,
+D00743,e-rickshaw,West Delhi,2026-05-24,S07,
+D00744,e-rickshaw,Noida,2026-04-22,S17,
+D00745,2W delivery,East Delhi,2026-04-05,S01,
+D00746,2W delivery,East Delhi,2026-04-28,S03,
+D00747,2W delivery,East Delhi,2026-05-19,S02,
+D00748,2W delivery,West Delhi,2026-06-02,S06,
+D00749,2W delivery,East Delhi,2026-05-20,S01,
+D00750,e-rickshaw,West Delhi,2026-06-15,S05,
+D00751,e-rickshaw,South Delhi,2026-04-12,S16,2026-09-05
+D00752,e-rickshaw,Gurugram,2026-05-28,S21,
+D00753,e-rickshaw,West Delhi,2026-04-10,S06,2026-09-02
+D00754,e-rickshaw,Gurugram,2026-04-28,S21,
+D00755,e-rickshaw,Gurugram,2026-05-11,S22,2026-07-06
+D00756,2W delivery,South Delhi,2026-06-05,S16,
+D00757,e-rickshaw,South Delhi,2026-05-29,S13,
+D00758,e-rickshaw,Gurugram,2026-06-11,S21,2026-08-26
+D00759,e-rickshaw,Noida,2026-04-06,S17,2026-07-07
+D00760,e-rickshaw,Noida,2026-05-30,S17,2026-07-25
+D00761,e-rickshaw,East Delhi,2026-04-25,S01,
+D00762,2W delivery,North Delhi,2026-06-22,S09,
+D00763,2W delivery,East Delhi,2026-06-10,S03,
+D00764,2W delivery,Noida,2026-05-23,S17,2026-09-08
+D00765,2W delivery,Gurugram,2026-05-02,S21,
+D00766,2W delivery,East Delhi,2026-06-02,S04,2026-09-28
+D00767,e-rickshaw,South Delhi,2026-04-07,S14,
+D00768,2W delivery,East Delhi,2026-05-23,S03,2026-09-30
+D00769,e-rickshaw,Gurugram,2026-04-22,S21,2026-07-08
+D00770,2W delivery,Noida,2026-06-24,S18,2026-07-28
+D00771,2W delivery,Gurugram,2026-06-08,S22,
+D00772,2W delivery,Noida,2026-06-28,S17,2026-08-07
+D00773,e-rickshaw,Gurugram,2026-06-02,S22,
+D00774,e-rickshaw,North Delhi,2026-06-09,S10,
+D00775,2W delivery,Noida,2026-06-15,S18,2026-07-31
+D00776,e-rickshaw,Gurugram,2026-06-17,S22,
+D00777,2W delivery,South Delhi,2026-05-28,S14,
+D00778,e-rickshaw,East Delhi,2026-04-09,S03,2026-09-12
+D00779,2W delivery,East Delhi,2026-04-11,S04,2026-08-09
+D00780,e-rickshaw,South Delhi,2026-06-16,S14,2026-09-24
+D00781,e-rickshaw,South Delhi,2026-04-04,S14,
+D00782,2W delivery,South Delhi,2026-04-22,S15,
+D00783,2W delivery,North Delhi,2026-05-19,S10,2026-08-07
+D00784,e-rickshaw,East Delhi,2026-04-28,S01,2026-07-05
+D00785,e-rickshaw,East Delhi,2026-04-22,S01,2026-07-20
+D00786,2W delivery,Noida,2026-06-02,S17,2026-07-12
+D00787,e-rickshaw,East Delhi,2026-05-29,S01,2026-08-08
+D00788,e-rickshaw,Noida,2026-04-29,S17,
+D00789,e-rickshaw,North Delhi,2026-06-17,S10,
+D00790,e-rickshaw,South Delhi,2026-05-14,S14,2026-08-31
+D00791,e-rickshaw,North Delhi,2026-06-23,S12,
+D00792,e-rickshaw,Gurugram,2026-06-26,S22,
+D00793,e-rickshaw,South Delhi,2026-05-27,S14,
+D00794,2W delivery,Gurugram,2026-05-20,S22,
+D00795,2W delivery,West Delhi,2026-05-20,S07,
+D00796,e-rickshaw,Gurugram,2026-06-05,S21,2026-08-19
+D00797,e-rickshaw,Gurugram,2026-05-16,S21,2026-09-19
+D00798,e-rickshaw,Gurugram,2026-05-09,S22,
+D00799,e-rickshaw,East Delhi,2026-06-02,S03,
+D00800,e-rickshaw,Noida,2026-05-17,S18,
+D00801,e-rickshaw,South Delhi,2026-05-12,S13,
+D00802,2W delivery,East Delhi,2026-04-14,S01,
+D00803,e-rickshaw,West Delhi,2026-06-05,S05,
+D00804,e-rickshaw,Noida,2026-04-11,S17,2026-09-20
+D00805,e-rickshaw,East Delhi,2026-06-01,S01,
+D00806,2W delivery,Noida,2026-05-22,S18,
+D00807,2W delivery,West Delhi,2026-04-05,S07,
+D00808,2W delivery,Gurugram,2026-06-23,S21,
+D00809,e-rickshaw,South Delhi,2026-04-09,S14,
+D00810,e-rickshaw,East Delhi,2026-06-20,S01,
+D00811,e-rickshaw,North Delhi,2026-05-10,S12,2026-09-14
+D00812,e-rickshaw,Gurugram,2026-05-11,S22,
+D00813,e-rickshaw,North Delhi,2026-04-14,S11,
+D00814,e-rickshaw,East Delhi,2026-06-10,S04,
+D00815,e-rickshaw,North Delhi,2026-05-10,S10,
+D00816,e-rickshaw,Noida,2026-04-17,S18,2026-09-06
+D00817,e-rickshaw,Gurugram,2026-06-24,S21,2026-07-13
+D00818,2W delivery,Gurugram,2026-06-12,S21,2026-09-09
+D00819,e-rickshaw,Noida,2026-06-18,S17,2026-07-05
+D00820,2W delivery,West Delhi,2026-05-05,S05,
+D00821,e-rickshaw,West Delhi,2026-06-11,S08,2026-08-07
+D00822,e-rickshaw,Noida,2026-06-22,S18,2026-08-09
+D00823,e-rickshaw,Gurugram,2026-04-25,S22,2026-07-04
+D00824,2W delivery,Noida,2026-05-25,S18,
+D00825,e-rickshaw,Gurugram,2026-05-26,S21,
+D00826,2W delivery,East Delhi,2026-06-05,S01,2026-09-03
+D00827,2W delivery,Noida,2026-06-07,S18,2026-07-11
+D00828,e-rickshaw,East Delhi,2026-05-18,S03,
+D00829,e-rickshaw,Noida,2026-04-06,S18,
+D00830,e-rickshaw,Gurugram,2026-05-05,S22,2026-07-15
+D00831,2W delivery,Gurugram,2026-05-04,S21,
+D00832,2W delivery,East Delhi,2026-06-27,S02,2026-08-29
+D00833,e-rickshaw,South Delhi,2026-06-11,S14,
+D00834,2W delivery,East Delhi,2026-04-18,S01,2026-09-12
+D00835,2W delivery,South Delhi,2026-05-20,S14,
+D00836,2W delivery,South Delhi,2026-05-09,S13,
+D00837,e-rickshaw,West Delhi,2026-06-13,S05,
+D00838,e-rickshaw,Noida,2026-06-11,S18,2026-07-24
+D00839,e-rickshaw,Noida,2026-05-22,S18,
+D00840,e-rickshaw,Gurugram,2026-05-29,S22,
+D00841,2W delivery,East Delhi,2026-05-19,S04,2026-09-18
+D00842,e-rickshaw,South Delhi,2026-06-05,S13,
+D00843,e-rickshaw,Gurugram,2026-04-06,S22,2026-08-11
+D00844,2W delivery,Gurugram,2026-05-11,S22,2026-07-15
+D00845,2W delivery,North Delhi,2026-06-03,S09,
+D00846,2W delivery,Gurugram,2026-06-08,S22,
+D00847,e-rickshaw,South Delhi,2026-06-10,S13,
+D00848,e-rickshaw,East Delhi,2026-05-02,S02,
+D00849,2W delivery,Noida,2026-06-26,S18,
+D00850,e-rickshaw,West Delhi,2026-05-05,S05,
+D00851,2W delivery,South Delhi,2026-06-05,S16,
+D00852,e-rickshaw,North Delhi,2026-04-12,S10,
+D00853,2W delivery,South Delhi,2026-04-12,S13,
+D00854,2W delivery,East Delhi,2026-06-15,S02,
+D00855,e-rickshaw,Noida,2026-04-25,S18,
+D00856,e-rickshaw,South Delhi,2026-05-09,S13,
+D00857,2W delivery,Gurugram,2026-05-26,S22,
+D00858,2W delivery,East Delhi,2026-05-21,S03,
+D00859,e-rickshaw,West Delhi,2026-04-28,S05,
+D00860,e-rickshaw,Gurugram,2026-04-05,S21,2026-09-15
+D00861,e-rickshaw,Gurugram,2026-06-26,S22,2026-07-05
+D00862,e-rickshaw,South Delhi,2026-06-16,S13,
+D00863,e-rickshaw,South Delhi,2026-06-12,S14,2026-09-12
+D00864,e-rickshaw,East Delhi,2026-04-18,S01,
+D00865,e-rickshaw,South Delhi,2026-04-11,S15,2026-08-08
+D00866,e-rickshaw,East Delhi,2026-05-24,S01,2026-08-06
+D00867,2W delivery,North Delhi,2026-06-07,S12,
+D00868,2W delivery,Noida,2026-05-24,S18,2026-08-03
+D00869,e-rickshaw,East Delhi,2026-05-04,S02,
+D00870,e-rickshaw,Noida,2026-05-02,S17,2026-07-06
+D00871,2W delivery,East Delhi,2026-04-28,S03,
+D00872,e-rickshaw,North Delhi,2026-04-30,S11,
+D00873,e-rickshaw,Noida,2026-04-24,S18,2026-08-01
+D00874,e-rickshaw,Noida,2026-06-25,S17,
+D00875,e-rickshaw,East Delhi,2026-06-17,S02,
+D00876,e-rickshaw,East Delhi,2026-06-27,S02,2026-07-26
+D00877,2W delivery,South Delhi,2026-06-18,S16,2026-08-02
+D00878,2W delivery,North Delhi,2026-04-28,S11,
+D00879,e-rickshaw,North Delhi,2026-06-29,S10,
+D00880,e-rickshaw,West Delhi,2026-06-19,S07,
+D00881,2W delivery,Gurugram,2026-05-14,S22,2026-07-23
+D00882,2W delivery,South Delhi,2026-06-07,S14,2026-07-10
+D00883,e-rickshaw,North Delhi,2026-05-22,S10,2026-09-09
+D00884,e-rickshaw,Noida,2026-04-15,S17,2026-09-03
+D00885,e-rickshaw,South Delhi,2026-05-04,S14,
+D00886,e-rickshaw,East Delhi,2026-05-15,S02,
+D00887,e-rickshaw,North Delhi,2026-06-25,S09,2026-09-03
+D00888,e-rickshaw,Noida,2026-06-12,S18,
+D00889,e-rickshaw,Noida,2026-04-14,S18,
+D00890,2W delivery,South Delhi,2026-04-25,S16,2026-08-06
+D00891,2W delivery,West Delhi,2026-04-10,S08,
+D00892,2W delivery,Gurugram,2026-04-12,S22,2026-08-29
+D00893,e-rickshaw,South Delhi,2026-05-29,S13,2026-08-03
+D00894,e-rickshaw,West Delhi,2026-05-14,S06,2026-08-04
+D00895,2W delivery,South Delhi,2026-04-15,S13,
+D00896,2W delivery,Noida,2026-04-06,S18,
+D00897,2W delivery,Gurugram,2026-05-14,S22,2026-07-16
+D00898,e-rickshaw,South Delhi,2026-05-07,S16,2026-08-13
+D00899,2W delivery,South Delhi,2026-04-14,S13,
+D00900,2W delivery,West Delhi,2026-06-12,S08,
+D00901,e-rickshaw,West Delhi,2026-05-25,S06,2026-07-14
+D00902,e-rickshaw,West Delhi,2026-05-20,S06,
+D00903,2W delivery,North Delhi,2026-05-26,S10,
+D00904,e-rickshaw,East Delhi,2026-05-14,S01,
+D00905,e-rickshaw,South Delhi,2026-05-28,S15,
+D00906,2W delivery,West Delhi,2026-04-11,S07,
+D00907,2W delivery,Gurugram,2026-05-26,S22,
+D00908,2W delivery,Noida,2026-06-25,S17,
+D00909,2W delivery,East Delhi,2026-06-21,S04,2026-07-16
+D00910,e-rickshaw,North Delhi,2026-06-03,S12,
+D00911,e-rickshaw,Noida,2026-04-23,S18,
+D00912,2W delivery,West Delhi,2026-04-03,S08,2026-08-15
+D00913,e-rickshaw,East Delhi,2026-04-22,S01,2026-09-02
+D00914,e-rickshaw,Gurugram,2026-06-23,S22,2026-07-12
+D00915,2W delivery,South Delhi,2026-05-13,S16,
+D00916,2W delivery,Noida,2026-06-22,S18,
+D00917,e-rickshaw,East Delhi,2026-06-23,S02,
+D00918,2W delivery,East Delhi,2026-06-07,S03,
+D00919,2W delivery,West Delhi,2026-06-01,S05,
+D00920,2W delivery,Gurugram,2026-04-22,S21,2026-07-05
+D00921,e-rickshaw,South Delhi,2026-05-16,S15,
+D00922,2W delivery,Gurugram,2026-04-08,S21,2026-07-15
+D00923,e-rickshaw,East Delhi,2026-06-13,S03,
+D00924,e-rickshaw,South Delhi,2026-04-23,S16,
+D00925,e-rickshaw,Gurugram,2026-05-02,S22,2026-07-28
+D00926,2W delivery,South Delhi,2026-06-21,S14,
+D00927,2W delivery,South Delhi,2026-05-31,S16,
+D00928,e-rickshaw,Noida,2026-05-25,S18,
+D00929,e-rickshaw,Gurugram,2026-06-10,S21,2026-08-06
+D00930,2W delivery,South Delhi,2026-06-10,S16,2026-07-23
+D00931,e-rickshaw,Noida,2026-05-29,S17,2026-09-03
+D00932,e-rickshaw,Gurugram,2026-06-25,S21,
+D00933,2W delivery,East Delhi,2026-04-29,S04,
+D00934,2W delivery,Noida,2026-06-21,S18,2026-07-29
+D00935,2W delivery,South Delhi,2026-05-23,S13,
+D00936,e-rickshaw,West Delhi,2026-04-29,S07,
+D00937,e-rickshaw,East Delhi,2026-05-27,S04,2026-08-01
+D00938,e-rickshaw,West Delhi,2026-04-16,S07,
+D00939,e-rickshaw,West Delhi,2026-04-23,S07,2026-08-08
+D00940,e-rickshaw,East Delhi,2026-05-12,S02,
+D00941,e-rickshaw,Noida,2026-06-02,S17,
+D00942,e-rickshaw,Noida,2026-06-23,S18,2026-08-12
+D00943,2W delivery,North Delhi,2026-04-02,S12,
+D00944,2W delivery,Noida,2026-04-24,S17,
+D00945,e-rickshaw,South Delhi,2026-06-26,S13,
+D00946,e-rickshaw,North Delhi,2026-06-16,S11,
+D00947,e-rickshaw,Noida,2026-05-21,S18,2026-07-31
+D00948,e-rickshaw,North Delhi,2026-04-14,S10,
+D00949,e-rickshaw,Noida,2026-06-14,S18,
+D00950,e-rickshaw,West Delhi,2026-05-26,S07,
+D00951,e-rickshaw,Noida,2026-06-01,S17,
+D00952,e-rickshaw,West Delhi,2026-06-23,S05,
+D00953,2W delivery,West Delhi,2026-04-15,S08,
+D00954,e-rickshaw,West Delhi,2026-05-15,S05,
+D00955,2W delivery,Noida,2026-05-03,S17,2026-07-07
+D00956,e-rickshaw,North Delhi,2026-04-23,S12,
+D00957,e-rickshaw,East Delhi,2026-04-18,S04,
+D00958,e-rickshaw,Noida,2026-04-04,S18,2026-07-26
+D00959,e-rickshaw,South Delhi,2026-06-25,S13,2026-09-20
+D00960,e-rickshaw,Gurugram,2026-04-27,S21,2026-08-01
+D00961,e-rickshaw,East Delhi,2026-06-16,S01,2026-07-10
+D00962,e-rickshaw,West Delhi,2026-04-17,S06,
+D00963,2W delivery,Noida,2026-05-02,S18,2026-07-15
+D00964,e-rickshaw,Noida,2026-05-18,S17,
+D00965,e-rickshaw,Noida,2026-04-23,S18,
+D00966,2W delivery,East Delhi,2026-05-24,S04,
+D00967,2W delivery,North Delhi,2026-06-07,S09,2026-07-14
+D00968,e-rickshaw,Gurugram,2026-04-13,S21,
+D00969,e-rickshaw,Noida,2026-05-08,S17,
+D00970,2W delivery,Noida,2026-04-22,S17,
+D00971,2W delivery,Gurugram,2026-06-20,S21,2026-08-04
+D00972,2W delivery,South Delhi,2026-06-04,S15,2026-09-07
+D00973,e-rickshaw,North Delhi,2026-06-09,S09,
+D00974,2W delivery,East Delhi,2026-06-09,S01,2026-09-17
+D00975,2W delivery,East Delhi,2026-06-30,S04,
+D00976,2W delivery,South Delhi,2026-04-28,S16,2026-08-20
+D00977,2W delivery,Gurugram,2026-05-18,S22,
+D00978,2W delivery,North Delhi,2026-04-15,S10,
+D00979,e-rickshaw,East Delhi,2026-05-08,S02,2026-09-12
+D00980,2W delivery,Gurugram,2026-04-15,S22,2026-07-28
+D00981,e-rickshaw,Gurugram,2026-05-19,S22,
+D00982,e-rickshaw,Gurugram,2026-06-20,S21,
+D00983,2W delivery,Noida,2026-04-11,S17,2026-09-28
+D00984,e-rickshaw,West Delhi,2026-06-07,S08,
+D00985,e-rickshaw,North Delhi,2026-06-16,S12,2026-09-12
+D00986,e-rickshaw,Gurugram,2026-05-01,S22,2026-07-13
+D00987,e-rickshaw,West Delhi,2026-05-15,S08,
+D00988,e-rickshaw,Noida,2026-05-14,S17,2026-09-20
+D00989,e-rickshaw,East Delhi,2026-06-24,S02,2026-09-01
+D00990,2W delivery,Noida,2026-05-29,S17,
+D00991,e-rickshaw,Noida,2026-05-03,S18,2026-07-08
+D00992,2W delivery,Noida,2026-06-02,S17,2026-07-16
+D00993,e-rickshaw,North Delhi,2026-05-25,S10,2026-08-27
+D00994,2W delivery,West Delhi,2026-05-28,S06,2026-07-29
+D00995,2W delivery,Gurugram,2026-06-23,S21,2026-07-31
+D00996,2W delivery,West Delhi,2026-05-22,S08,
+D00997,e-rickshaw,South Delhi,2026-04-20,S15,
+D00998,2W delivery,Gurugram,2026-04-06,S21,
+D00999,e-rickshaw,Noida,2026-04-06,S18,2026-07-11
+D01000,e-rickshaw,Gurugram,2026-06-22,S22,2026-08-22
+D01001,e-rickshaw,Gurugram,2026-04-22,S21,2026-09-02
+D01002,2W delivery,West Delhi,2026-04-14,S07,
+D01003,e-rickshaw,West Delhi,2026-06-02,S08,
+D01004,e-rickshaw,South Delhi,2026-05-30,S14,2026-08-08
+D01005,2W delivery,Noida,2026-04-23,S17,
+D01006,2W delivery,Gurugram,2026-06-12,S22,
+D01007,2W delivery,Gurugram,2026-05-26,S21,
+D01008,2W delivery,East Delhi,2026-06-30,S01,2026-08-04
+D01009,2W delivery,East Delhi,2026-05-09,S03,
+D01010,e-rickshaw,Noida,2026-05-05,S18,2026-07-19
+D01011,e-rickshaw,North Delhi,2026-04-30,S11,
+D01012,2W delivery,West Delhi,2026-05-04,S07,
+D01013,2W delivery,East Delhi,2026-04-15,S03,
+D01014,2W delivery,East Delhi,2026-04-16,S01,
+D01015,e-rickshaw,Gurugram,2026-06-23,S21,
+D01016,2W delivery,East Delhi,2026-04-06,S01,
+D01017,e-rickshaw,Noida,2026-04-27,S17,2026-07-11
+D01018,2W delivery,Gurugram,2026-06-18,S22,2026-07-25
+D01019,e-rickshaw,North Delhi,2026-04-26,S11,
+D01020,e-rickshaw,Gurugram,2026-05-23,S21,2026-08-10
+D01021,e-rickshaw,West Delhi,2026-04-20,S07,
+D01022,e-rickshaw,West Delhi,2026-05-26,S05,
+D01023,e-rickshaw,East Delhi,2026-05-30,S01,2026-07-14
+D01024,e-rickshaw,Gurugram,2026-04-25,S21,2026-07-18
+D01025,e-rickshaw,Noida,2026-04-29,S17,2026-09-29
+D01026,2W delivery,East Delhi,2026-06-30,S01,
+D01027,e-rickshaw,Gurugram,2026-04-03,S21,
+D01028,e-rickshaw,West Delhi,2026-05-19,S08,
+D01029,e-rickshaw,South Delhi,2026-05-11,S14,
+D01030,e-rickshaw,Gurugram,2026-05-04,S21,2026-08-03
+D01031,e-rickshaw,South Delhi,2026-05-24,S14,2026-08-20
+D01032,2W delivery,North Delhi,2026-04-22,S12,
+D01033,2W delivery,North Delhi,2026-04-18,S10,
+D01034,e-rickshaw,Noida,2026-06-29,S18,
+D01035,e-rickshaw,Gurugram,2026-06-17,S22,2026-08-05
+D01036,2W delivery,Gurugram,2026-06-01,S22,2026-07-15
+D01037,2W delivery,North Delhi,2026-04-17,S09,2026-09-06
+D01038,2W delivery,West Delhi,2026-06-06,S07,
+D01039,e-rickshaw,Noida,2026-05-16,S17,2026-07-01
+D01040,e-rickshaw,Noida,2026-05-29,S18,
+D01041,2W delivery,North Delhi,2026-05-25,S09,
+D01042,e-rickshaw,South Delhi,2026-06-14,S14,2026-09-10
+D01043,2W delivery,East Delhi,2026-04-14,S03,2026-08-02
+D01044,2W delivery,South Delhi,2026-06-01,S14,
+D01045,e-rickshaw,Noida,2026-06-11,S18,2026-07-27
+D01046,e-rickshaw,West Delhi,2026-05-02,S08,2026-09-08
+D01047,e-rickshaw,Noida,2026-04-16,S18,2026-08-27
+D01048,e-rickshaw,Noida,2026-04-06,S17,2026-07-06
+D01049,2W delivery,North Delhi,2026-04-30,S11,
+D01050,2W delivery,West Delhi,2026-05-20,S08,
+D01051,e-rickshaw,Gurugram,2026-06-13,S21,2026-09-21
+D01052,2W delivery,North Delhi,2026-04-29,S10,
+D01053,2W delivery,North Delhi,2026-05-15,S09,
+D01054,2W delivery,North Delhi,2026-06-30,S09,
+D01055,e-rickshaw,North Delhi,2026-05-16,S12,
+D01056,2W delivery,North Delhi,2026-06-08,S11,2026-07-15
+D01057,e-rickshaw,Noida,2026-06-16,S18,2026-07-28
+D01058,e-rickshaw,Noida,2026-05-21,S17,2026-07-21
+D01059,e-rickshaw,West Delhi,2026-06-13,S08,
+D01060,e-rickshaw,South Delhi,2026-04-21,S14,
+D01061,e-rickshaw,North Delhi,2026-04-11,S10,2026-07-05
+D01062,2W delivery,Noida,2026-04-10,S17,
+D01063,2W delivery,West Delhi,2026-06-18,S06,
+D01064,e-rickshaw,North Delhi,2026-05-18,S09,2026-07-31
+D01065,2W delivery,West Delhi,2026-06-26,S05,
+D01066,e-rickshaw,East Delhi,2026-06-30,S04,
+D01067,2W delivery,East Delhi,2026-05-01,S02,
+D01068,2W delivery,Noida,2026-06-08,S17,2026-07-28
+D01069,2W delivery,North Delhi,2026-04-16,S10,
+D01070,e-rickshaw,West Delhi,2026-04-19,S06,2026-08-13
+D01071,e-rickshaw,Noida,2026-04-09,S17,2026-08-09
+D01072,2W delivery,West Delhi,2026-04-20,S08,
+D01073,2W delivery,Gurugram,2026-04-10,S21,2026-08-02
+D01074,e-rickshaw,Noida,2026-06-14,S17,2026-08-01
+D01075,e-rickshaw,Gurugram,2026-05-01,S22,2026-07-23
+D01076,e-rickshaw,East Delhi,2026-04-08,S02,2026-09-20
+D01077,e-rickshaw,North Delhi,2026-04-16,S11,2026-07-30
+D01078,2W delivery,South Delhi,2026-05-22,S14,
+D01079,2W delivery,Gurugram,2026-06-23,S22,
+D01080,2W delivery,South Delhi,2026-04-14,S13,
+D01081,e-rickshaw,Noida,2026-06-13,S17,
+D01082,e-rickshaw,Noida,2026-06-06,S18,
+D01083,2W delivery,West Delhi,2026-06-20,S08,
+D01084,2W delivery,Gurugram,2026-04-10,S22,
+D01085,e-rickshaw,Noida,2026-06-15,S17,
+D01086,e-rickshaw,Gurugram,2026-06-06,S21,2026-08-09
+D01087,e-rickshaw,North Delhi,2026-06-20,S09,2026-07-12
+D01088,e-rickshaw,East Delhi,2026-05-19,S01,
+D01089,2W delivery,Gurugram,2026-04-29,S21,2026-07-07
+D01090,e-rickshaw,Noida,2026-04-29,S17,
+D01091,e-rickshaw,West Delhi,2026-05-28,S07,
+D01092,e-rickshaw,Gurugram,2026-05-20,S21,2026-07-07
+D01093,2W delivery,East Delhi,2026-04-10,S01,2026-08-04
+D01094,e-rickshaw,North Delhi,2026-06-21,S09,
+D01095,2W delivery,East Delhi,2026-04-22,S01,2026-09-10
+D01096,e-rickshaw,West Delhi,2026-06-23,S06,
+D01097,2W delivery,East Delhi,2026-04-14,S01,
+D01098,e-rickshaw,South Delhi,2026-06-30,S14,2026-07-24
+D01099,e-rickshaw,South Delhi,2026-04-15,S14,2026-08-09
+D01100,e-rickshaw,Noida,2026-05-04,S17,2026-09-06
+D01101,e-rickshaw,West Delhi,2026-04-03,S05,
+D01102,e-rickshaw,Noida,2026-04-29,S17,
+D01103,e-rickshaw,East Delhi,2026-04-02,S02,2026-07-25
+D01104,e-rickshaw,Gurugram,2026-06-17,S22,2026-09-26
+D01105,e-rickshaw,Gurugram,2026-05-28,S21,2026-08-02
+D01106,2W delivery,East Delhi,2026-05-24,S04,2026-07-29
+D01107,e-rickshaw,South Delhi,2026-04-17,S15,
+D01108,e-rickshaw,Noida,2026-04-21,S17,2026-07-06
+D01109,2W delivery,West Delhi,2026-04-26,S06,
+D01110,e-rickshaw,West Delhi,2026-06-01,S08,
+D01111,e-rickshaw,South Delhi,2026-05-27,S13,
+D01112,e-rickshaw,East Delhi,2026-06-26,S04,2026-09-02
+D01113,e-rickshaw,North Delhi,2026-04-27,S12,
+D01114,e-rickshaw,North Delhi,2026-06-20,S09,
+D01115,e-rickshaw,North Delhi,2026-05-19,S09,2026-08-27
+D01116,e-rickshaw,West Delhi,2026-04-08,S07,
+D01117,e-rickshaw,East Delhi,2026-05-09,S01,
+D01118,e-rickshaw,West Delhi,2026-04-24,S06,
+D01119,e-rickshaw,South Delhi,2026-05-13,S13,
+D01120,2W delivery,East Delhi,2026-06-15,S03,
+D01121,e-rickshaw,North Delhi,2026-05-19,S12,
+D01122,2W delivery,East Delhi,2026-04-28,S01,
+D01123,2W delivery,South Delhi,2026-06-29,S15,
+D01124,e-rickshaw,East Delhi,2026-05-08,S01,
+D01125,2W delivery,West Delhi,2026-04-10,S05,
+D01126,2W delivery,Gurugram,2026-06-12,S21,2026-07-31
+D01127,e-rickshaw,Noida,2026-05-04,S18,2026-08-03
+D01128,2W delivery,Gurugram,2026-06-02,S22,2026-08-03
+D01129,2W delivery,Gurugram,2026-06-20,S21,2026-08-09
+D01130,2W delivery,East Delhi,2026-06-21,S01,
+D01131,2W delivery,Gurugram,2026-04-21,S22,
+D01132,e-rickshaw,East Delhi,2026-06-27,S03,
+D01133,e-rickshaw,West Delhi,2026-04-29,S07,
+D01134,e-rickshaw,Noida,2026-06-11,S17,2026-07-22
+D01135,2W delivery,East Delhi,2026-04-16,S04,2026-07-10
+D01136,e-rickshaw,Gurugram,2026-04-16,S21,2026-08-19
+D01137,e-rickshaw,West Delhi,2026-05-10,S06,2026-07-27
+D01138,2W delivery,North Delhi,2026-06-16,S09,
+D01139,2W delivery,South Delhi,2026-04-08,S16,
+D01140,2W delivery,West Delhi,2026-04-08,S06,2026-09-02
+D01141,2W delivery,North Delhi,2026-04-17,S11,
+D01142,2W delivery,Noida,2026-05-30,S17,2026-08-01
+D01143,e-rickshaw,Gurugram,2026-04-27,S22,2026-09-29
+D01144,2W delivery,Gurugram,2026-06-27,S21,2026-07-15
+D01145,e-rickshaw,East Delhi,2026-04-07,S01,2026-09-05
+D01146,2W delivery,East Delhi,2026-06-22,S04,
+D01147,e-rickshaw,Gurugram,2026-04-30,S21,2026-07-08
+D01148,e-rickshaw,West Delhi,2026-06-25,S06,
+D01149,2W delivery,Gurugram,2026-06-23,S22,
+D01150,2W delivery,Gurugram,2026-04-09,S22,
+D01151,e-rickshaw,East Delhi,2026-06-01,S02,
+D01152,e-rickshaw,Noida,2026-04-23,S17,
+D01153,2W delivery,West Delhi,2026-05-28,S05,
+D01154,e-rickshaw,Noida,2026-04-25,S17,2026-07-24
+D01155,2W delivery,North Delhi,2026-04-04,S11,
+D01156,e-rickshaw,Noida,2026-06-25,S18,2026-07-29
+D01157,2W delivery,East Delhi,2026-06-23,S02,
+D01158,e-rickshaw,North Delhi,2026-04-09,S10,
+D01159,e-rickshaw,West Delhi,2026-04-28,S08,
+D01160,2W delivery,North Delhi,2026-04-24,S09,
+D01161,e-rickshaw,North Delhi,2026-05-12,S11,
+D01162,2W delivery,Gurugram,2026-05-27,S22,2026-09-30
+D01163,2W delivery,South Delhi,2026-04-06,S15,2026-09-14
+D01164,e-rickshaw,East Delhi,2026-04-18,S04,
+D01165,e-rickshaw,West Delhi,2026-05-09,S07,
+D01166,2W delivery,West Delhi,2026-04-20,S07,2026-09-01
+D01167,e-rickshaw,South Delhi,2026-05-05,S16,
+D01168,e-rickshaw,North Delhi,2026-05-27,S11,
+D01169,e-rickshaw,Noida,2026-06-23,S18,2026-07-14
+D01170,2W delivery,South Delhi,2026-06-27,S15,2026-08-11
+D01171,e-rickshaw,West Delhi,2026-04-12,S05,
+D01172,e-rickshaw,Noida,2026-05-01,S17,2026-07-18
+D01173,e-rickshaw,Gurugram,2026-05-31,S21,2026-08-09
+D01174,e-rickshaw,Gurugram,2026-05-14,S21,2026-07-03
+D01175,e-rickshaw,West Delhi,2026-05-23,S08,
+D01176,2W delivery,Gurugram,2026-06-19,S21,2026-09-18
+D01177,e-rickshaw,South Delhi,2026-04-25,S16,2026-09-14
+D01178,2W delivery,Noida,2026-05-04,S17,
+D01179,2W delivery,West Delhi,2026-05-08,S06,2026-08-26
+D01180,e-rickshaw,South Delhi,2026-05-09,S13,
+D01181,e-rickshaw,West Delhi,2026-04-05,S06,
+D01182,e-rickshaw,South Delhi,2026-05-16,S13,
+D01183,e-rickshaw,South Delhi,2026-04-13,S14,
+D01184,2W delivery,South Delhi,2026-04-16,S15,
+D01185,2W delivery,Noida,2026-04-12,S17,
+D01186,e-rickshaw,North Delhi,2026-06-29,S12,
+D01187,e-rickshaw,West Delhi,2026-05-28,S07,
+D01188,e-rickshaw,East Delhi,2026-06-18,S03,2026-09-19
+D01189,2W delivery,Noida,2026-05-27,S17,2026-07-24
+D01190,2W delivery,Gurugram,2026-06-30,S21,2026-07-19
+D01191,e-rickshaw,East Delhi,2026-06-13,S04,2026-07-24
+D01192,e-rickshaw,West Delhi,2026-06-11,S06,2026-09-27
+D01193,2W delivery,Noida,2026-05-07,S17,2026-08-18
+D01194,e-rickshaw,East Delhi,2026-06-04,S04,
+D01195,e-rickshaw,South Delhi,2026-04-27,S14,
+D01196,e-rickshaw,East Delhi,2026-05-29,S04,
+D01197,2W delivery,East Delhi,2026-06-01,S03,
+D01198,e-rickshaw,Noida,2026-04-27,S18,
+D01199,2W delivery,Noida,2026-04-24,S17,2026-08-02
+D01200,e-rickshaw,South Delhi,2026-05-03,S14,
+D01201,e-rickshaw,Gurugram,2026-04-18,S21,
+D01202,e-rickshaw,West Delhi,2026-04-22,S07,2026-07-24
+D01203,e-rickshaw,West Delhi,2026-06-29,S08,2026-08-16
+D01204,e-rickshaw,West Delhi,2026-05-22,S06,
+D01205,2W delivery,Noida,2026-06-10,S18,
+D01206,2W delivery,Gurugram,2026-05-09,S22,
+D01207,e-rickshaw,North Delhi,2026-04-09,S10,
+D01208,e-rickshaw,Gurugram,2026-05-17,S22,2026-09-17
+D01209,e-rickshaw,Noida,2026-06-26,S18,2026-07-20
+D01210,2W delivery,Noida,2026-06-02,S17,2026-07-04
+D01211,2W delivery,Noida,2026-05-14,S18,2026-07-24
+D01212,2W delivery,Noida,2026-04-14,S18,2026-09-06
+D01213,e-rickshaw,North Delhi,2026-05-30,S10,2026-08-25
+D01214,e-rickshaw,Gurugram,2026-06-27,S22,2026-07-16
+D01215,e-rickshaw,Noida,2026-04-30,S17,2026-08-18
+D01216,2W delivery,North Delhi,2026-04-27,S10,2026-08-31
+D01217,e-rickshaw,East Delhi,2026-04-22,S02,
+D01218,2W delivery,South Delhi,2026-04-11,S15,
+D01219,e-rickshaw,Noida,2026-06-24,S17,2026-07-21
+D01220,2W delivery,East Delhi,2026-04-23,S01,2026-07-17
+D01221,e-rickshaw,South Delhi,2026-04-07,S16,
+D01222,2W delivery,East Delhi,2026-04-02,S02,
+D01223,2W delivery,South Delhi,2026-06-07,S15,
+D01224,e-rickshaw,South Delhi,2026-06-05,S13,
+D01225,e-rickshaw,South Delhi,2026-04-16,S13,2026-07-09
+D01226,2W delivery,East Delhi,2026-05-07,S04,
+D01227,2W delivery,Noida,2026-06-02,S18,
+D01228,e-rickshaw,East Delhi,2026-04-16,S01,2026-08-18
+D01229,2W delivery,East Delhi,2026-04-05,S03,
+D01230,e-rickshaw,Gurugram,2026-06-05,S21,2026-07-28
+D01231,2W delivery,North Delhi,2026-06-06,S10,
+D01232,e-rickshaw,Gurugram,2026-06-11,S22,2026-07-02
+D01233,2W delivery,North Delhi,2026-06-20,S09,
+D01234,e-rickshaw,Gurugram,2026-06-16,S22,2026-07-03
+D01235,e-rickshaw,South Delhi,2026-04-28,S14,
+D01236,e-rickshaw,West Delhi,2026-06-04,S07,2026-07-11
+D01237,2W delivery,Gurugram,2026-04-29,S21,2026-09-25
+D01238,2W delivery,West Delhi,2026-06-30,S05,
+D01239,e-rickshaw,Gurugram,2026-05-27,S21,2026-07-23
+D01240,2W delivery,West Delhi,2026-05-27,S05,
+D01241,2W delivery,East Delhi,2026-04-11,S02,
+D01242,2W delivery,East Delhi,2026-05-24,S03,
+D01243,2W delivery,North Delhi,2026-05-07,S09,
+D01244,2W delivery,Noida,2026-06-19,S17,2026-07-07
+D01245,e-rickshaw,South Delhi,2026-04-13,S15,
+D01246,2W delivery,East Delhi,2026-04-17,S03,
+D01247,2W delivery,East Delhi,2026-05-22,S01,2026-07-15
+D01248,2W delivery,Gurugram,2026-05-19,S21,2026-08-28
+D01249,2W delivery,South Delhi,2026-04-23,S15,
+D01250,e-rickshaw,Gurugram,2026-05-28,S21,
+D01251,2W delivery,Gurugram,2026-04-27,S21,
+D01252,e-rickshaw,Noida,2026-06-22,S18,2026-08-04
+D01253,2W delivery,Gurugram,2026-06-22,S21,
+D01254,e-rickshaw,North Delhi,2026-05-24,S12,2026-08-02
+D01255,e-rickshaw,North Delhi,2026-04-22,S10,2026-09-14
+D01256,2W delivery,East Delhi,2026-04-10,S04,2026-07-05
+D01257,e-rickshaw,Noida,2026-05-24,S17,
+D01258,e-rickshaw,South Delhi,2026-04-05,S14,
+D01259,2W delivery,Gurugram,2026-04-10,S22,2026-09-06
+D01260,e-rickshaw,South Delhi,2026-05-29,S14,
+D01261,e-rickshaw,South Delhi,2026-05-24,S16,
+D01262,e-rickshaw,Gurugram,2026-04-10,S21,
+D01263,e-rickshaw,North Delhi,2026-05-17,S09,
+D01264,e-rickshaw,East Delhi,2026-06-11,S04,
+D01265,e-rickshaw,North Delhi,2026-04-03,S09,
+D01266,2W delivery,East Delhi,2026-06-23,S01,
+D01267,2W delivery,East Delhi,2026-04-23,S03,2026-09-17
+D01268,2W delivery,North Delhi,2026-04-06,S11,2026-08-07
+D01269,2W delivery,East Delhi,2026-06-01,S02,
+D01270,2W delivery,Gurugram,2026-05-17,S22,
+D01271,2W delivery,North Delhi,2026-05-19,S09,
+D01272,2W delivery,Noida,2026-05-23,S17,2026-08-30
+D01273,e-rickshaw,East Delhi,2026-05-07,S04,
+D01274,2W delivery,Noida,2026-04-28,S17,2026-07-10
+D01275,e-rickshaw,East Delhi,2026-06-23,S02,2026-09-10
+D01276,e-rickshaw,South Delhi,2026-06-18,S14,2026-07-21
+D01277,2W delivery,East Delhi,2026-05-30,S02,
+D01278,2W delivery,North Delhi,2026-06-24,S11,2026-08-29
+D01279,e-rickshaw,East Delhi,2026-04-23,S04,2026-07-13
+D01280,2W delivery,South Delhi,2026-05-29,S16,
+D01281,e-rickshaw,Noida,2026-06-04,S17,2026-09-01
+D01282,2W delivery,East Delhi,2026-05-03,S03,
+D01283,e-rickshaw,West Delhi,2026-06-18,S05,
+D01284,e-rickshaw,West Delhi,2026-05-20,S05,
+D01285,e-rickshaw,Gurugram,2026-05-19,S21,2026-08-18
+D01286,e-rickshaw,North Delhi,2026-04-23,S10,
+D01287,e-rickshaw,West Delhi,2026-06-18,S05,
+D01288,e-rickshaw,West Delhi,2026-06-06,S08,
+D01289,e-rickshaw,Noida,2026-04-25,S17,
+D01290,e-rickshaw,East Delhi,2026-06-17,S01,2026-09-02
+D01291,e-rickshaw,Noida,2026-05-30,S17,
+D01292,e-rickshaw,South Delhi,2026-05-18,S13,
+D01293,2W delivery,Gurugram,2026-05-20,S21,2026-07-14
+D01294,e-rickshaw,Gurugram,2026-06-30,S21,2026-08-21
+D01295,2W delivery,Gurugram,2026-04-09,S22,
+D01296,e-rickshaw,Gurugram,2026-04-03,S22,2026-07-16
+D01297,e-rickshaw,East Delhi,2026-05-18,S01,2026-07-28
+D01298,e-rickshaw,Noida,2026-06-04,S18,2026-07-29
+D01299,2W delivery,South Delhi,2026-04-11,S16,
+D01300,e-rickshaw,West Delhi,2026-06-20,S07,2026-08-18
+D01301,e-rickshaw,North Delhi,2026-05-10,S11,
+D01302,e-rickshaw,Gurugram,2026-05-09,S22,2026-07-14
+D01303,2W delivery,Gurugram,2026-04-29,S21,
+D01304,2W delivery,Noida,2026-05-06,S17,2026-07-04
+D01305,e-rickshaw,Gurugram,2026-05-30,S21,2026-08-16
+D01306,e-rickshaw,Noida,2026-06-14,S17,2026-07-11
+D01307,2W delivery,South Delhi,2026-06-06,S13,
+D01308,e-rickshaw,South Delhi,2026-04-12,S15,
+D01309,e-rickshaw,South Delhi,2026-04-24,S13,
+D01310,e-rickshaw,Gurugram,2026-04-19,S21,
+D01311,e-rickshaw,Gurugram,2026-05-19,S21,2026-07-14
+D01312,2W delivery,Gurugram,2026-04-30,S22,
+D01313,2W delivery,North Delhi,2026-04-24,S09,2026-09-11
+D01314,e-rickshaw,North Delhi,2026-04-09,S09,2026-09-16
+D01315,2W delivery,Gurugram,2026-05-20,S22,2026-08-22
+D01316,2W delivery,North Delhi,2026-06-19,S09,2026-09-23
+D01317,e-rickshaw,Noida,2026-04-22,S18,2026-08-06
+D01318,2W delivery,Gurugram,2026-06-27,S22,2026-09-28
+D01319,2W delivery,North Delhi,2026-05-06,S12,
+D01320,e-rickshaw,East Delhi,2026-05-24,S02,
+D01321,e-rickshaw,South Delhi,2026-06-30,S16,
+D01322,e-rickshaw,Noida,2026-05-27,S17,2026-08-08
+D01323,e-rickshaw,Gurugram,2026-06-29,S21,
+D01324,e-rickshaw,North Delhi,2026-06-15,S09,
+D01325,2W delivery,West Delhi,2026-06-12,S05,
+D01326,e-rickshaw,Gurugram,2026-04-29,S22,
+D01327,2W delivery,South Delhi,2026-04-18,S14,
+D01328,2W delivery,Gurugram,2026-04-23,S21,2026-07-31
+D01329,e-rickshaw,Gurugram,2026-05-05,S21,2026-07-06
+D01330,e-rickshaw,West Delhi,2026-06-09,S08,
+D01331,2W delivery,Noida,2026-04-11,S17,2026-09-20
+D01332,2W delivery,Gurugram,2026-04-04,S21,2026-08-09
+D01333,e-rickshaw,North Delhi,2026-04-04,S09,2026-07-29
+D01334,2W delivery,West Delhi,2026-04-10,S05,
+D01335,2W delivery,North Delhi,2026-04-25,S09,2026-09-24
+D01336,2W delivery,Gurugram,2026-06-09,S21,2026-08-28
+D01337,2W delivery,South Delhi,2026-04-23,S16,
+D01338,2W delivery,West Delhi,2026-06-08,S06,
+D01339,2W delivery,East Delhi,2026-06-06,S02,2026-08-21
+D01340,e-rickshaw,East Delhi,2026-04-27,S02,
+D01341,e-rickshaw,North Delhi,2026-04-14,S09,2026-08-19
+D01342,e-rickshaw,West Delhi,2026-05-30,S05,
+D01343,2W delivery,Noida,2026-04-19,S17,
+D01344,2W delivery,North Delhi,2026-06-23,S09,2026-09-03
+D01345,e-rickshaw,East Delhi,2026-06-12,S01,2026-08-01
+D01346,2W delivery,West Delhi,2026-04-09,S07,
+D01347,2W delivery,North Delhi,2026-05-08,S10,2026-09-21
+D01348,e-rickshaw,South Delhi,2026-05-13,S15,
+D01349,e-rickshaw,Gurugram,2026-04-21,S22,
+D01350,e-rickshaw,Noida,2026-04-30,S17,2026-07-19
+D01351,2W delivery,East Delhi,2026-05-17,S02,
+D01352,2W delivery,South Delhi,2026-04-09,S16,2026-09-15
+D01353,e-rickshaw,East Delhi,2026-05-31,S03,
+D01354,2W delivery,Noida,2026-06-08,S17,2026-07-18
+D01355,2W delivery,West Delhi,2026-04-02,S06,
+D01356,2W delivery,Noida,2026-04-09,S18,
+D01357,e-rickshaw,East Delhi,2026-06-25,S04,2026-08-13
+D01358,2W delivery,Gurugram,2026-04-18,S21,2026-07-22
+D01359,e-rickshaw,North Delhi,2026-04-12,S09,
+D01360,e-rickshaw,South Delhi,2026-05-30,S15,
+D01361,2W delivery,Noida,2026-06-08,S17,
+D01362,2W delivery,Gurugram,2026-04-03,S22,
+D01363,2W delivery,Noida,2026-05-05,S17,2026-07-30
+D01364,e-rickshaw,Noida,2026-04-06,S18,2026-07-15
+D01365,e-rickshaw,West Delhi,2026-05-13,S05,
+D01366,e-rickshaw,Noida,2026-06-26,S18,
+D01367,2W delivery,Noida,2026-06-01,S18,
+D01368,2W delivery,South Delhi,2026-05-24,S14,
+D01369,2W delivery,Gurugram,2026-05-25,S22,
+D01370,e-rickshaw,Noida,2026-05-14,S18,2026-07-19
+D01371,e-rickshaw,South Delhi,2026-05-06,S13,
+D01372,2W delivery,North Delhi,2026-06-07,S11,
+D01373,e-rickshaw,North Delhi,2026-06-12,S09,
+D01374,e-rickshaw,South Delhi,2026-05-28,S16,2026-09-13
+D01375,e-rickshaw,Noida,2026-04-22,S18,2026-07-22
+D01376,e-rickshaw,East Delhi,2026-05-29,S01,
+D01377,2W delivery,Gurugram,2026-05-07,S21,
+D01378,e-rickshaw,Noida,2026-04-28,S18,2026-07-11
+D01379,e-rickshaw,West Delhi,2026-05-13,S06,2026-09-07
+D01380,2W delivery,West Delhi,2026-04-03,S05,
+D01381,2W delivery,Gurugram,2026-04-23,S21,2026-07-30
+D01382,2W delivery,Gurugram,2026-04-12,S21,
+D01383,2W delivery,Gurugram,2026-06-16,S21,
+D01384,e-rickshaw,East Delhi,2026-04-23,S02,2026-09-28
+D01385,e-rickshaw,East Delhi,2026-06-22,S02,
+D01386,2W delivery,Gurugram,2026-04-16,S21,
+D01387,e-rickshaw,Noida,2026-06-28,S17,2026-07-10
+D01388,e-rickshaw,Noida,2026-06-28,S17,2026-07-29
+D01389,2W delivery,Noida,2026-06-10,S18,2026-07-10
+D01390,e-rickshaw,South Delhi,2026-06-08,S13,
+D01391,e-rickshaw,Gurugram,2026-05-28,S21,2026-07-28
+D01392,2W delivery,East Delhi,2026-05-02,S01,
+D01393,2W delivery,Noida,2026-06-16,S17,2026-07-21
+D01394,e-rickshaw,Noida,2026-06-03,S17,2026-08-09
+D01395,e-rickshaw,South Delhi,2026-04-25,S13,
+D01396,e-rickshaw,South Delhi,2026-05-01,S16,2026-09-13
+D01397,e-rickshaw,East Delhi,2026-06-11,S03,2026-07-20
+D01398,2W delivery,Noida,2026-06-03,S18,2026-08-30
+D01399,e-rickshaw,West Delhi,2026-05-23,S05,
+D01400,2W delivery,East Delhi,2026-04-17,S01,
+D01401,e-rickshaw,Gurugram,2026-05-28,S22,2026-08-13
+D01402,e-rickshaw,West Delhi,2026-04-10,S05,
+D01403,2W delivery,Gurugram,2026-04-24,S21,2026-07-21
+D01404,2W delivery,West Delhi,2026-06-06,S08,2026-07-07
+D01405,2W delivery,East Delhi,2026-04-06,S02,
+D01406,e-rickshaw,Gurugram,2026-04-17,S22,2026-07-29
+D01407,e-rickshaw,North Delhi,2026-06-05,S09,2026-07-18
+D01408,2W delivery,East Delhi,2026-04-13,S01,2026-07-29
+D01409,e-rickshaw,Gurugram,2026-04-24,S22,2026-08-13
+D01410,e-rickshaw,Gurugram,2026-06-09,S21,2026-08-15
+D01411,2W delivery,Noida,2026-04-24,S18,
+D01412,e-rickshaw,East Delhi,2026-05-30,S02,
+D01413,2W delivery,East Delhi,2026-05-30,S01,
+D01414,2W delivery,South Delhi,2026-06-02,S14,
+D01415,2W delivery,North Delhi,2026-06-02,S09,
+D01416,e-rickshaw,East Delhi,2026-04-30,S01,2026-07-03
+D01417,e-rickshaw,Noida,2026-06-16,S18,
+D01418,e-rickshaw,North Delhi,2026-05-16,S12,
+D01419,e-rickshaw,Noida,2026-06-24,S17,
+D01420,e-rickshaw,Noida,2026-06-07,S17,2026-08-03
+D01421,e-rickshaw,North Delhi,2026-04-21,S11,
+D01422,2W delivery,Noida,2026-06-25,S17,2026-08-05
+D01423,2W delivery,East Delhi,2026-06-07,S01,2026-09-22
+D01424,2W delivery,Gurugram,2026-05-13,S21,
+D01425,2W delivery,Gurugram,2026-05-05,S22,2026-08-07
+D01426,2W delivery,Gurugram,2026-05-03,S21,2026-08-22
+D01427,2W delivery,South Delhi,2026-04-07,S16,
+D01428,2W delivery,West Delhi,2026-06-12,S06,2026-08-11
+D01429,e-rickshaw,East Delhi,2026-05-14,S02,
+D01430,2W delivery,West Delhi,2026-04-23,S06,
+D01431,e-rickshaw,North Delhi,2026-05-21,S10,
+D01432,2W delivery,Gurugram,2026-04-02,S21,2026-07-22
+D01433,2W delivery,Noida,2026-05-28,S17,2026-08-14
+D01434,e-rickshaw,Noida,2026-06-13,S18,2026-08-14
+D01435,e-rickshaw,Noida,2026-06-13,S18,2026-08-30
+D01436,2W delivery,East Delhi,2026-05-12,S01,2026-07-09
+D01437,2W delivery,East Delhi,2026-05-24,S01,
+D01438,e-rickshaw,Noida,2026-05-30,S18,2026-07-26
+D01439,2W delivery,Noida,2026-06-27,S18,2026-07-12
+D01440,2W delivery,North Delhi,2026-04-20,S11,
+D01441,2W delivery,North Delhi,2026-04-30,S10,2026-09-27
+D01442,e-rickshaw,East Delhi,2026-06-15,S02,
+D01443,e-rickshaw,Noida,2026-06-15,S18,2026-07-23
+D01444,e-rickshaw,South Delhi,2026-04-20,S15,2026-09-07
+D01445,2W delivery,Noida,2026-06-10,S17,2026-08-14
+D01446,2W delivery,Gurugram,2026-06-17,S21,2026-08-04
+D01447,2W delivery,South Delhi,2026-05-26,S16,
+D01448,e-rickshaw,East Delhi,2026-04-07,S01,
+D01449,e-rickshaw,Gurugram,2026-06-11,S21,2026-07-27
+D01450,e-rickshaw,South Delhi,2026-06-04,S14,
+D01451,2W delivery,West Delhi,2026-06-13,S06,
+D01452,2W delivery,Noida,2026-06-25,S17,2026-07-11
+D01453,e-rickshaw,South Delhi,2026-05-18,S16,
+D01454,2W delivery,East Delhi,2026-05-12,S03,
+D01455,2W delivery,Gurugram,2026-06-30,S22,2026-07-11
+D01456,2W delivery,Gurugram,2026-06-24,S22,
+D01457,e-rickshaw,East Delhi,2026-05-12,S04,2026-08-05
+D01458,e-rickshaw,West Delhi,2026-04-04,S08,2026-07-18
+D01459,2W delivery,Gurugram,2026-04-29,S21,
+D01460,2W delivery,West Delhi,2026-05-09,S06,2026-07-23
+D01461,e-rickshaw,Noida,2026-06-29,S18,2026-07-26
+D01462,2W delivery,West Delhi,2026-04-26,S08,
+D01463,e-rickshaw,Noida,2026-04-20,S18,2026-07-24
+D01464,e-rickshaw,East Delhi,2026-05-06,S03,2026-07-30
+D01465,2W delivery,South Delhi,2026-06-01,S16,
+D01466,2W delivery,West Delhi,2026-06-23,S06,
+D01467,2W delivery,Noida,2026-04-20,S18,2026-07-22
+D01468,2W delivery,Noida,2026-05-27,S17,
+D01469,2W delivery,Noida,2026-04-10,S17,
+D01470,2W delivery,Noida,2026-05-29,S17,
+D01471,e-rickshaw,Noida,2026-04-06,S18,2026-07-18
+D01472,e-rickshaw,Noida,2026-04-06,S17,2026-08-01
+D01473,2W delivery,West Delhi,2026-05-31,S06,2026-07-15
+D01474,e-rickshaw,East Delhi,2026-06-09,S03,
+D01475,2W delivery,East Delhi,2026-05-25,S02,
+D01476,e-rickshaw,East Delhi,2026-06-16,S04,
+D01477,e-rickshaw,East Delhi,2026-05-09,S01,
+D01478,e-rickshaw,Noida,2026-04-28,S18,2026-08-04
+D01479,2W delivery,South Delhi,2026-05-04,S14,
+D01480,e-rickshaw,West Delhi,2026-04-07,S07,2026-08-23
+D01481,e-rickshaw,North Delhi,2026-05-23,S12,2026-09-17
+D01482,2W delivery,Gurugram,2026-06-08,S22,2026-07-04
+D01483,e-rickshaw,North Delhi,2026-06-10,S09,
+D01484,e-rickshaw,East Delhi,2026-05-31,S03,2026-09-05
+D01485,2W delivery,Noida,2026-06-25,S18,2026-07-24
+D01486,2W delivery,South Delhi,2026-05-03,S16,2026-07-17
+D01487,2W delivery,Noida,2026-05-26,S18,2026-09-11
+D01488,2W delivery,East Delhi,2026-04-13,S03,
+D01489,2W delivery,South Delhi,2026-06-03,S13,
+D01490,e-rickshaw,North Delhi,2026-04-16,S10,2026-08-17
+D01491,e-rickshaw,Noida,2026-04-23,S18,2026-08-30
+D01492,2W delivery,North Delhi,2026-06-15,S12,
+D01493,2W delivery,West Delhi,2026-06-18,S05,
+D01494,e-rickshaw,South Delhi,2026-06-15,S13,2026-08-06
+D01495,2W delivery,West Delhi,2026-04-18,S07,
+D01496,2W delivery,Gurugram,2026-04-21,S21,2026-07-08
+D01497,e-rickshaw,South Delhi,2026-06-18,S16,2026-08-28
+D01498,e-rickshaw,West Delhi,2026-06-13,S06,
+D01499,e-rickshaw,West Delhi,2026-05-15,S07,
+D01500,2W delivery,Gurugram,2026-04-25,S22,
+D01501,e-rickshaw,North Delhi,2026-06-12,S09,
+D01502,2W delivery,West Delhi,2026-06-15,S06,2026-07-15
+D01503,e-rickshaw,North Delhi,2026-06-08,S10,2026-09-01
+D01504,2W delivery,East Delhi,2026-05-10,S04,
+D01505,e-rickshaw,East Delhi,2026-05-27,S01,2026-08-06
+D01506,e-rickshaw,East Delhi,2026-04-08,S01,2026-09-24
+D01507,2W delivery,North Delhi,2026-06-30,S10,
+D01508,2W delivery,East Delhi,2026-04-15,S01,
+D01509,2W delivery,North Delhi,2026-05-30,S10,
+D01510,2W delivery,Gurugram,2026-05-23,S22,2026-09-28
+D01511,e-rickshaw,West Delhi,2026-04-27,S05,
+D01512,2W delivery,Gurugram,2026-06-20,S21,2026-08-31
+D01513,2W delivery,North Delhi,2026-04-13,S10,2026-09-07
+D01514,e-rickshaw,West Delhi,2026-04-26,S08,2026-08-02
+D01515,2W delivery,Noida,2026-05-26,S17,2026-09-03
+D01516,2W delivery,West Delhi,2026-06-06,S05,
+D01517,e-rickshaw,West Delhi,2026-04-03,S07,
+D01518,2W delivery,West Delhi,2026-05-25,S06,
+D01519,e-rickshaw,South Delhi,2026-06-29,S14,
+D01520,2W delivery,North Delhi,2026-05-14,S10,
+D01521,2W delivery,North Delhi,2026-04-11,S10,
+D01522,e-rickshaw,Gurugram,2026-04-02,S21,2026-07-21
+D01523,e-rickshaw,West Delhi,2026-06-04,S05,
+D01524,2W delivery,Noida,2026-04-30,S17,
+D01525,2W delivery,Gurugram,2026-04-25,S22,2026-07-14
+D01526,e-rickshaw,Gurugram,2026-04-10,S21,2026-07-25
+D01527,e-rickshaw,South Delhi,2026-05-06,S16,
+D01528,e-rickshaw,Gurugram,2026-05-09,S22,2026-09-26
+D01529,2W delivery,East Delhi,2026-06-07,S01,2026-09-10
+D01530,e-rickshaw,Noida,2026-05-26,S18,2026-08-12
+D01531,e-rickshaw,Noida,2026-06-07,S17,2026-07-05
+D01532,2W delivery,South Delhi,2026-06-05,S16,
+D01533,e-rickshaw,Gurugram,2026-04-14,S22,
+D01534,2W delivery,West Delhi,2026-06-12,S06,2026-09-02
+D01535,e-rickshaw,Noida,2026-04-10,S18,2026-07-24
+D01536,e-rickshaw,North Delhi,2026-05-14,S10,
+D01537,2W delivery,Gurugram,2026-04-19,S21,2026-08-28
+D01538,e-rickshaw,West Delhi,2026-05-03,S07,
+D01539,2W delivery,East Delhi,2026-04-06,S01,
+D01540,e-rickshaw,South Delhi,2026-04-16,S16,
+D01541,2W delivery,North Delhi,2026-05-29,S09,2026-07-24
+D01542,e-rickshaw,Gurugram,2026-04-15,S22,
+D01543,2W delivery,Gurugram,2026-05-13,S21,
+D01544,e-rickshaw,South Delhi,2026-05-13,S14,
+D01545,2W delivery,East Delhi,2026-04-10,S01,2026-07-15
+D01546,2W delivery,West Delhi,2026-06-02,S06,
+D01547,2W delivery,Noida,2026-05-04,S18,2026-07-14
+D01548,2W delivery,West Delhi,2026-06-27,S06,
+D01549,e-rickshaw,West Delhi,2026-04-24,S08,2026-07-16
+D01550,e-rickshaw,Gurugram,2026-06-15,S21,2026-08-07
+D01551,2W delivery,North Delhi,2026-05-07,S09,2026-08-17
+D01552,2W delivery,East Delhi,2026-04-12,S03,
+D01553,e-rickshaw,Gurugram,2026-06-20,S21,2026-08-08
+D01554,2W delivery,Gurugram,2026-05-30,S22,
+D01555,e-rickshaw,Gurugram,2026-06-12,S21,2026-08-20
+D01556,2W delivery,Gurugram,2026-06-24,S22,2026-08-08
+D01557,e-rickshaw,South Delhi,2026-04-22,S13,
+D01558,e-rickshaw,Gurugram,2026-06-08,S21,
+D01559,2W delivery,Noida,2026-04-08,S18,2026-08-08
+D01560,e-rickshaw,Noida,2026-05-13,S18,
+D01561,e-rickshaw,North Delhi,2026-04-08,S10,
+D01562,2W delivery,West Delhi,2026-04-30,S06,
+D01563,e-rickshaw,North Delhi,2026-06-24,S11,
+D01564,e-rickshaw,South Delhi,2026-05-12,S14,2026-07-19
+D01565,2W delivery,East Delhi,2026-05-19,S01,
+D01566,e-rickshaw,Noida,2026-06-28,S18,
+D01567,2W delivery,East Delhi,2026-05-25,S03,
+D01568,e-rickshaw,Noida,2026-05-12,S17,2026-08-21
+D01569,e-rickshaw,East Delhi,2026-04-08,S04,
+D01570,e-rickshaw,South Delhi,2026-06-02,S13,2026-08-19
+D01571,2W delivery,South Delhi,2026-06-07,S14,2026-09-04
+D01572,e-rickshaw,Noida,2026-04-11,S18,
+D01573,2W delivery,North Delhi,2026-06-23,S10,2026-07-31
+D01574,e-rickshaw,East Delhi,2026-06-26,S03,2026-07-16
+D01575,e-rickshaw,North Delhi,2026-04-06,S12,
+D01576,2W delivery,Noida,2026-04-30,S18,2026-07-06
+D01577,2W delivery,Gurugram,2026-04-25,S22,2026-07-25
+D01578,e-rickshaw,East Delhi,2026-04-10,S03,
+D01579,2W delivery,North Delhi,2026-05-20,S09,
+D01580,e-rickshaw,East Delhi,2026-05-30,S01,
+D01581,2W delivery,North Delhi,2026-04-05,S11,2026-07-29
+D01582,2W delivery,Noida,2026-04-27,S17,
+D01583,2W delivery,Noida,2026-04-28,S17,2026-07-09
+D01584,e-rickshaw,Gurugram,2026-04-09,S21,2026-07-22
+D01585,2W delivery,South Delhi,2026-04-05,S13,
+D01586,e-rickshaw,Gurugram,2026-05-23,S22,2026-07-15
+D01587,2W delivery,East Delhi,2026-05-02,S01,2026-07-10
+D01588,2W delivery,Gurugram,2026-06-23,S22,
+D01589,2W delivery,East Delhi,2026-06-07,S01,2026-09-04
+D01590,2W delivery,East Delhi,2026-04-11,S03,2026-09-29
+D01591,2W delivery,West Delhi,2026-05-28,S05,2026-09-04
+D01592,2W delivery,Noida,2026-04-30,S18,2026-08-09
+D01593,2W delivery,East Delhi,2026-06-27,S04,
+D01594,e-rickshaw,Gurugram,2026-04-18,S21,2026-08-05
+D01595,2W delivery,Noida,2026-04-17,S18,2026-07-27
+D01596,2W delivery,East Delhi,2026-04-06,S01,2026-09-27
+D01597,2W delivery,East Delhi,2026-04-29,S03,
+D01598,2W delivery,Noida,2026-06-19,S18,2026-07-22
+D01599,2W delivery,East Delhi,2026-05-06,S01,
+D01600,e-rickshaw,Noida,2026-04-23,S17,2026-07-26
+D01601,2W delivery,South Delhi,2026-04-03,S14,2026-09-25
+D01602,e-rickshaw,South Delhi,2026-06-04,S14,2026-08-06
+D01603,e-rickshaw,Gurugram,2026-04-27,S21,2026-09-25
+D01604,2W delivery,South Delhi,2026-05-28,S14,2026-09-06
+D01605,e-rickshaw,East Delhi,2026-04-04,S03,2026-09-07
+D01606,2W delivery,North Delhi,2026-06-27,S11,2026-08-11
+D01607,e-rickshaw,Noida,2026-04-15,S17,2026-07-24
+D01608,2W delivery,West Delhi,2026-04-16,S08,
+D01609,e-rickshaw,Gurugram,2026-05-18,S21,
+D01610,e-rickshaw,Noida,2026-06-22,S18,2026-08-04
+D01611,2W delivery,Gurugram,2026-05-06,S21,
+D01612,e-rickshaw,Noida,2026-06-02,S17,2026-07-05
+D01613,e-rickshaw,Gurugram,2026-06-12,S22,
+D01614,e-rickshaw,South Delhi,2026-05-24,S15,
+D01615,e-rickshaw,West Delhi,2026-05-22,S08,
+D01616,2W delivery,East Delhi,2026-06-22,S04,
+D01617,e-rickshaw,Noida,2026-05-21,S17,2026-08-09
+D01618,e-rickshaw,West Delhi,2026-06-20,S06,
+D01619,e-rickshaw,Gurugram,2026-05-25,S21,2026-07-26
+D01620,2W delivery,North Delhi,2026-05-07,S10,2026-09-30
+D01621,2W delivery,West Delhi,2026-05-12,S08,
+D01622,2W delivery,West Delhi,2026-06-04,S07,
+D01623,e-rickshaw,East Delhi,2026-04-06,S04,
+D01624,e-rickshaw,Gurugram,2026-05-05,S21,2026-07-17
+D01625,2W delivery,Gurugram,2026-06-13,S22,2026-08-03
+D01626,e-rickshaw,Gurugram,2026-06-13,S21,
+D01627,e-rickshaw,Noida,2026-05-19,S18,2026-08-05
+D01628,e-rickshaw,South Delhi,2026-04-28,S14,
+D01629,e-rickshaw,South Delhi,2026-04-24,S14,
+D01630,e-rickshaw,East Delhi,2026-05-30,S02,2026-08-20
+D01631,e-rickshaw,Gurugram,2026-06-21,S21,
+D01632,2W delivery,West Delhi,2026-05-06,S05,2026-07-05
+D01633,2W delivery,West Delhi,2026-04-29,S06,
+D01634,2W delivery,Noida,2026-05-14,S17,
+D01635,e-rickshaw,East Delhi,2026-05-08,S01,
+D01636,e-rickshaw,South Delhi,2026-04-18,S13,2026-08-31
+D01637,e-rickshaw,West Delhi,2026-04-23,S08,
+D01638,e-rickshaw,South Delhi,2026-05-23,S14,
+D01639,2W delivery,Noida,2026-06-12,S17,2026-08-04
+D01640,2W delivery,West Delhi,2026-05-24,S05,2026-07-31
+D01641,e-rickshaw,West Delhi,2026-05-29,S06,2026-09-05
+D01642,e-rickshaw,East Delhi,2026-05-22,S03,
+D01643,2W delivery,Noida,2026-06-05,S17,2026-07-31
+D01644,e-rickshaw,West Delhi,2026-05-28,S05,
+D01645,e-rickshaw,South Delhi,2026-04-18,S13,
+D01646,2W delivery,Noida,2026-06-13,S17,2026-08-09
+D01647,e-rickshaw,Noida,2026-05-02,S17,2026-07-15
+D01648,e-rickshaw,East Delhi,2026-06-15,S02,
+D01649,e-rickshaw,South Delhi,2026-05-28,S14,
+D01650,e-rickshaw,South Delhi,2026-04-14,S14,2026-07-17
+D01651,2W delivery,East Delhi,2026-04-06,S02,
+D01652,e-rickshaw,Noida,2026-05-17,S17,
+D01653,2W delivery,Noida,2026-05-20,S18,
+D01654,2W delivery,East Delhi,2026-06-29,S02,
+D01655,2W delivery,Gurugram,2026-05-17,S22,
+D01656,2W delivery,Noida,2026-04-14,S17,
+D01657,2W delivery,North Delhi,2026-05-22,S12,
+D01658,2W delivery,East Delhi,2026-05-25,S01,
+D01659,e-rickshaw,West Delhi,2026-04-12,S08,
+D01660,2W delivery,West Delhi,2026-06-09,S07,
+D01661,e-rickshaw,West Delhi,2026-05-19,S06,
+D01662,e-rickshaw,Gurugram,2026-06-22,S21,
+D01663,e-rickshaw,South Delhi,2026-05-27,S14,2026-08-15
+D01664,2W delivery,Noida,2026-05-28,S18,
+D01665,2W delivery,Gurugram,2026-04-28,S21,2026-08-13
+D01666,e-rickshaw,North Delhi,2026-06-28,S12,
+D01667,e-rickshaw,East Delhi,2026-05-14,S02,
+D01668,e-rickshaw,South Delhi,2026-04-02,S14,2026-07-11
+D01669,e-rickshaw,Gurugram,2026-04-20,S22,2026-07-28
+D01670,2W delivery,North Delhi,2026-06-12,S09,
+D01671,e-rickshaw,West Delhi,2026-04-02,S05,
+D01672,2W delivery,Noida,2026-05-18,S18,2026-07-14
+D01673,2W delivery,East Delhi,2026-06-06,S01,2026-08-07
+D01674,e-rickshaw,Gurugram,2026-05-26,S21,2026-08-15
+D01675,e-rickshaw,Noida,2026-06-30,S18,2026-07-13
+D01676,e-rickshaw,Gurugram,2026-06-10,S22,2026-08-27
+D01677,e-rickshaw,Noida,2026-04-02,S18,2026-07-06
+D01678,2W delivery,Noida,2026-06-19,S17,2026-07-09
+D01679,2W delivery,East Delhi,2026-04-13,S01,
+D01680,e-rickshaw,South Delhi,2026-06-01,S13,2026-07-12
+D01681,e-rickshaw,Gurugram,2026-05-23,S22,2026-09-09
+D01682,e-rickshaw,West Delhi,2026-04-16,S05,
+D01683,e-rickshaw,South Delhi,2026-05-19,S14,2026-09-23
+D01684,e-rickshaw,West Delhi,2026-04-25,S07,
+D01685,e-rickshaw,Gurugram,2026-06-24,S21,2026-08-21
+D01686,2W delivery,Noida,2026-05-25,S18,2026-07-13
+D01687,2W delivery,South Delhi,2026-04-10,S15,
+D01688,2W delivery,South Delhi,2026-05-20,S13,2026-08-30
+D01689,e-rickshaw,Gurugram,2026-04-27,S22,
+D01690,2W delivery,Noida,2026-05-02,S17,2026-07-12
+D01691,e-rickshaw,West Delhi,2026-04-08,S05,
+D01692,2W delivery,Gurugram,2026-06-27,S22,
+D01693,e-rickshaw,South Delhi,2026-06-24,S16,2026-08-05
+D01694,e-rickshaw,South Delhi,2026-05-24,S16,
+D01695,e-rickshaw,Gurugram,2026-06-13,S21,
+D01696,e-rickshaw,West Delhi,2026-04-28,S05,
+D01697,2W delivery,South Delhi,2026-05-13,S15,
+D01698,e-rickshaw,Noida,2026-05-15,S17,2026-07-18
+D01699,2W delivery,West Delhi,2026-06-22,S08,
+D01700,e-rickshaw,Gurugram,2026-07-01,S22,2026-07-11
+D01701,2W delivery,South Delhi,2026-07-01,S16,
+D01702,e-rickshaw,South Delhi,2026-07-01,S16,
+D01703,e-rickshaw,East Delhi,2026-07-01,S03,
+D01704,e-rickshaw,West Delhi,2026-07-01,S06,2026-08-06
+D01705,2W delivery,East Delhi,2026-07-01,S01,
+D01706,2W delivery,North Delhi,2026-07-01,S11,
+D01707,e-rickshaw,South Delhi,2026-07-01,S13,
+D01708,e-rickshaw,Gurugram,2026-07-01,S21,2026-07-06
+D01709,2W delivery,South Delhi,2026-07-01,S14,
+D01710,2W delivery,Noida,2026-07-01,S17,
+D01711,2W delivery,Noida,2026-07-01,S17,2026-07-27
+D01712,2W delivery,East Delhi,2026-07-01,S01,
+D01713,2W delivery,Gurugram,2026-07-02,S22,2026-08-03
+D01714,e-rickshaw,Noida,2026-07-02,S18,
+D01715,e-rickshaw,Gurugram,2026-07-02,S21,2026-07-13
+D01716,2W delivery,Noida,2026-07-02,S17,
+D01717,2W delivery,West Delhi,2026-07-02,S08,
+D01718,2W delivery,Noida,2026-07-02,S18,2026-08-23
+D01719,2W delivery,Noida,2026-07-02,S17,2026-07-14
+D01720,e-rickshaw,East Delhi,2026-07-02,S04,2026-08-09
+D01721,e-rickshaw,East Delhi,2026-07-02,S01,
+D01722,2W delivery,North Delhi,2026-07-02,S10,
+D01723,e-rickshaw,North Delhi,2026-07-02,S09,2026-08-24
+D01724,2W delivery,Gurugram,2026-07-02,S22,
+D01725,e-rickshaw,East Delhi,2026-07-02,S02,
+D01726,e-rickshaw,West Delhi,2026-07-02,S08,2026-08-15
+D01727,2W delivery,Gurugram,2026-07-02,S22,2026-08-22
+D01728,e-rickshaw,North Delhi,2026-07-02,S10,
+D01729,e-rickshaw,West Delhi,2026-07-02,S06,
+D01730,2W delivery,Gurugram,2026-07-03,S21,2026-07-18
+D01731,e-rickshaw,South Delhi,2026-07-03,S16,2026-07-25
+D01732,e-rickshaw,Noida,2026-07-03,S18,2026-07-30
+D01733,e-rickshaw,East Delhi,2026-07-03,S03,
+D01734,2W delivery,East Delhi,2026-07-03,S02,2026-07-20
+D01735,e-rickshaw,South Delhi,2026-07-03,S14,
+D01736,2W delivery,Gurugram,2026-07-03,S22,2026-07-25
+D01737,2W delivery,South Delhi,2026-07-03,S14,
+D01738,2W delivery,North Delhi,2026-07-03,S09,
+D01739,2W delivery,South Delhi,2026-07-03,S16,
+D01740,e-rickshaw,West Delhi,2026-07-03,S05,
+D01741,e-rickshaw,Gurugram,2026-07-04,S21,2026-08-16
+D01742,e-rickshaw,Noida,2026-07-04,S17,2026-07-12
+D01743,e-rickshaw,West Delhi,2026-07-04,S05,2026-09-24
+D01744,2W delivery,East Delhi,2026-07-04,S01,2026-08-15
+D01745,2W delivery,North Delhi,2026-07-04,S11,
+D01746,2W delivery,East Delhi,2026-07-04,S02,
+D01747,e-rickshaw,West Delhi,2026-07-04,S07,
+D01748,e-rickshaw,Noida,2026-07-04,S18,2026-07-18
+D01749,e-rickshaw,Noida,2026-07-04,S18,2026-09-23
+D01750,e-rickshaw,South Delhi,2026-07-04,S16,2026-08-16
+D01751,2W delivery,Noida,2026-07-04,S17,2026-08-12
+D01752,2W delivery,West Delhi,2026-07-05,S06,2026-07-25
+D01753,e-rickshaw,Noida,2026-07-05,S18,
+D01754,e-rickshaw,West Delhi,2026-07-05,S07,
+D01755,e-rickshaw,North Delhi,2026-07-05,S09,2026-07-15
+D01756,2W delivery,South Delhi,2026-07-05,S16,
+D01757,2W delivery,North Delhi,2026-07-05,S09,2026-09-02
+D01758,e-rickshaw,Noida,2026-07-05,S18,
+D01759,e-rickshaw,North Delhi,2026-07-05,S12,
+D01760,e-rickshaw,Gurugram,2026-07-05,S21,2026-07-30
+D01761,e-rickshaw,South Delhi,2026-07-05,S13,
+D01762,e-rickshaw,West Delhi,2026-07-05,S06,2026-07-08
+D01763,e-rickshaw,East Delhi,2026-07-05,S04,
+D01764,2W delivery,Noida,2026-07-05,S17,2026-07-29
+D01765,e-rickshaw,Gurugram,2026-07-05,S21,2026-07-17
+D01766,e-rickshaw,East Delhi,2026-07-05,S01,2026-08-10
+D01767,e-rickshaw,Gurugram,2026-07-05,S21,
+D01768,e-rickshaw,South Delhi,2026-07-05,S14,2026-07-23
+D01769,e-rickshaw,North Delhi,2026-07-05,S10,
+D01770,2W delivery,Noida,2026-07-05,S17,
+D01771,e-rickshaw,Gurugram,2026-07-05,S22,2026-07-13
+D01772,e-rickshaw,East Delhi,2026-07-06,S02,2026-09-27
+D01773,2W delivery,Noida,2026-07-06,S17,2026-08-03
+D01774,e-rickshaw,North Delhi,2026-07-06,S09,
+D01775,2W delivery,East Delhi,2026-07-06,S04,
+D01776,e-rickshaw,West Delhi,2026-07-06,S08,
+D01777,2W delivery,West Delhi,2026-07-06,S08,
+D01778,e-rickshaw,South Delhi,2026-07-06,S13,
+D01779,e-rickshaw,Noida,2026-07-06,S18,2026-07-21
+D01780,2W delivery,Gurugram,2026-07-06,S22,2026-08-01
+D01781,2W delivery,Gurugram,2026-07-06,S21,2026-07-07
+D01782,2W delivery,Noida,2026-07-06,S17,
+D01783,e-rickshaw,West Delhi,2026-07-06,S05,
+D01784,2W delivery,Noida,2026-07-06,S17,2026-07-27
+D01785,2W delivery,Noida,2026-07-07,S18,
+D01786,2W delivery,Noida,2026-07-07,S17,2026-08-04
+D01787,e-rickshaw,Noida,2026-07-07,S18,
+D01788,2W delivery,Gurugram,2026-07-07,S22,2026-08-21
+D01789,e-rickshaw,Noida,2026-07-07,S18,
+D01790,e-rickshaw,West Delhi,2026-07-07,S08,2026-07-28
+D01791,2W delivery,Gurugram,2026-07-07,S21,2026-07-27
+D01792,e-rickshaw,North Delhi,2026-07-07,S09,
+D01793,e-rickshaw,West Delhi,2026-07-07,S06,
+D01794,2W delivery,Noida,2026-07-07,S18,
+D01795,e-rickshaw,Noida,2026-07-07,S18,2026-07-16
+D01796,2W delivery,West Delhi,2026-07-07,S08,
+D01797,e-rickshaw,North Delhi,2026-07-07,S11,
+D01798,2W delivery,West Delhi,2026-07-07,S07,
+D01799,e-rickshaw,Noida,2026-07-07,S18,2026-08-01
+D01800,2W delivery,Gurugram,2026-07-07,S21,2026-07-24
+D01801,e-rickshaw,East Delhi,2026-07-08,S01,
+D01802,e-rickshaw,East Delhi,2026-07-08,S01,
+D01803,e-rickshaw,Gurugram,2026-07-08,S21,2026-08-07
+D01804,e-rickshaw,Gurugram,2026-07-08,S21,
+D01805,e-rickshaw,Gurugram,2026-07-08,S21,
+D01806,2W delivery,Noida,2026-07-08,S18,2026-08-03
+D01807,e-rickshaw,Noida,2026-07-08,S18,2026-07-14
+D01808,e-rickshaw,South Delhi,2026-07-08,S15,
+D01809,e-rickshaw,West Delhi,2026-07-08,S05,
+D01810,e-rickshaw,South Delhi,2026-07-08,S14,
+D01811,2W delivery,North Delhi,2026-07-08,S12,
+D01812,e-rickshaw,Gurugram,2026-07-08,S21,2026-07-10
+D01813,e-rickshaw,East Delhi,2026-07-08,S04,
+D01814,e-rickshaw,Noida,2026-07-08,S17,2026-08-14
+D01815,e-rickshaw,South Delhi,2026-07-08,S16,2026-08-10
+D01816,2W delivery,East Delhi,2026-07-08,S04,
+D01817,e-rickshaw,Noida,2026-07-08,S18,2026-07-19
+D01818,2W delivery,South Delhi,2026-07-08,S16,
+D01819,e-rickshaw,South Delhi,2026-07-09,S16,
+D01820,e-rickshaw,North Delhi,2026-07-09,S10,
+D01821,e-rickshaw,South Delhi,2026-07-09,S13,
+D01822,e-rickshaw,East Delhi,2026-07-09,S04,2026-08-13
+D01823,e-rickshaw,West Delhi,2026-07-09,S07,
+D01824,e-rickshaw,Noida,2026-07-09,S17,2026-07-10
+D01825,e-rickshaw,West Delhi,2026-07-09,S08,2026-09-21
+D01826,e-rickshaw,South Delhi,2026-07-09,S16,
+D01827,e-rickshaw,East Delhi,2026-07-09,S01,2026-09-29
+D01828,2W delivery,Noida,2026-07-09,S18,2026-08-24
+D01829,e-rickshaw,Noida,2026-07-09,S18,2026-08-27
+D01830,2W delivery,North Delhi,2026-07-09,S12,
+D01831,2W delivery,West Delhi,2026-07-09,S08,
+D01832,2W delivery,East Delhi,2026-07-10,S02,
+D01833,2W delivery,West Delhi,2026-07-10,S05,
+D01834,e-rickshaw,West Delhi,2026-07-10,S05,
+D01835,2W delivery,East Delhi,2026-07-10,S01,2026-08-03
+D01836,2W delivery,Noida,2026-07-10,S17,
+D01837,e-rickshaw,Gurugram,2026-07-10,S21,2026-08-15
+D01838,e-rickshaw,West Delhi,2026-07-10,S05,
+D01839,e-rickshaw,North Delhi,2026-07-10,S12,
+D01840,e-rickshaw,North Delhi,2026-07-10,S09,
+D01841,e-rickshaw,East Delhi,2026-07-10,S02,
+D01842,2W delivery,Gurugram,2026-07-10,S21,2026-07-30
+D01843,e-rickshaw,East Delhi,2026-07-10,S02,
+D01844,e-rickshaw,Noida,2026-07-10,S17,2026-07-19
+D01845,e-rickshaw,Noida,2026-07-10,S18,
+D01846,e-rickshaw,South Delhi,2026-07-10,S14,
+D01847,e-rickshaw,West Delhi,2026-07-10,S05,
+D01848,e-rickshaw,North Delhi,2026-07-10,S11,2026-09-06
+D01849,e-rickshaw,South Delhi,2026-07-10,S14,
+D01850,2W delivery,West Delhi,2026-07-10,S07,2026-08-26
+D01851,e-rickshaw,Gurugram,2026-07-11,S22,
+D01852,2W delivery,West Delhi,2026-07-11,S06,
+D01853,e-rickshaw,West Delhi,2026-07-11,S06,
+D01854,2W delivery,West Delhi,2026-07-11,S06,
+D01855,2W delivery,South Delhi,2026-07-11,S16,2026-08-12
+D01856,2W delivery,Gurugram,2026-07-11,S21,
+D01857,2W delivery,West Delhi,2026-07-11,S05,
+D01858,2W delivery,East Delhi,2026-07-12,S01,2026-09-21
+D01859,e-rickshaw,Gurugram,2026-07-12,S21,2026-07-22
+D01860,e-rickshaw,Noida,2026-07-12,S17,2026-08-26
+D01861,2W delivery,Noida,2026-07-12,S17,
+D01862,e-rickshaw,Noida,2026-07-12,S18,2026-09-03
+D01863,e-rickshaw,South Delhi,2026-07-12,S14,
+D01864,e-rickshaw,Noida,2026-07-12,S18,2026-07-21
+D01865,2W delivery,East Delhi,2026-07-12,S01,2026-07-27
+D01866,2W delivery,South Delhi,2026-07-12,S15,
+D01867,e-rickshaw,South Delhi,2026-07-12,S14,
+D01868,e-rickshaw,East Delhi,2026-07-12,S03,
+D01869,e-rickshaw,West Delhi,2026-07-12,S07,2026-08-05
+D01870,e-rickshaw,Noida,2026-07-13,S17,2026-08-09
+D01871,e-rickshaw,North Delhi,2026-07-13,S10,
+D01872,e-rickshaw,Noida,2026-07-13,S18,
+D01873,2W delivery,East Delhi,2026-07-13,S01,
+D01874,e-rickshaw,West Delhi,2026-07-13,S08,
+D01875,e-rickshaw,East Delhi,2026-07-13,S04,2026-08-06
+D01876,2W delivery,North Delhi,2026-07-13,S12,
+D01877,e-rickshaw,West Delhi,2026-07-13,S07,
+D01878,2W delivery,East Delhi,2026-07-14,S02,2026-09-13
+D01879,2W delivery,Gurugram,2026-07-14,S22,2026-09-16
+D01880,e-rickshaw,East Delhi,2026-07-14,S01,
+D01881,e-rickshaw,Noida,2026-07-14,S17,2026-08-04
+D01882,2W delivery,Gurugram,2026-07-14,S22,
+D01883,e-rickshaw,North Delhi,2026-07-14,S11,2026-09-26
+D01884,e-rickshaw,South Delhi,2026-07-14,S14,
+D01885,2W delivery,East Delhi,2026-07-14,S01,2026-08-03
+D01886,2W delivery,South Delhi,2026-07-14,S14,
+D01887,e-rickshaw,Gurugram,2026-07-14,S21,2026-07-30
+D01888,e-rickshaw,Gurugram,2026-07-14,S22,
+D01889,2W delivery,East Delhi,2026-07-14,S04,
+D01890,2W delivery,Gurugram,2026-07-14,S22,
+D01891,e-rickshaw,East Delhi,2026-07-15,S04,2026-08-03
+D01892,2W delivery,North Delhi,2026-07-15,S11,2026-08-13
+D01893,2W delivery,Gurugram,2026-07-15,S21,
+D01894,2W delivery,South Delhi,2026-07-15,S14,
+D01895,2W delivery,West Delhi,2026-07-15,S05,
+D01896,2W delivery,Gurugram,2026-07-15,S22,
+D01897,2W delivery,Noida,2026-07-15,S17,2026-08-01
+D01898,e-rickshaw,Noida,2026-07-15,S18,
+D01899,2W delivery,Noida,2026-07-15,S17,2026-08-07
+D01900,e-rickshaw,Noida,2026-07-15,S17,2026-08-09
+D01901,e-rickshaw,South Delhi,2026-07-15,S13,
+D01902,2W delivery,North Delhi,2026-07-15,S09,
+D01903,e-rickshaw,North Delhi,2026-07-15,S10,
+D01904,e-rickshaw,West Delhi,2026-07-15,S07,2026-07-16
+D01905,e-rickshaw,Noida,2026-07-16,S18,
+D01906,e-rickshaw,Noida,2026-07-16,S18,
+D01907,e-rickshaw,North Delhi,2026-07-16,S09,2026-08-29
+D01908,2W delivery,Gurugram,2026-07-16,S22,2026-08-07
+D01909,2W delivery,North Delhi,2026-07-16,S09,
+D01910,2W delivery,Gurugram,2026-07-16,S22,
+D01911,e-rickshaw,North Delhi,2026-07-16,S10,2026-09-28
+D01912,2W delivery,East Delhi,2026-07-16,S04,2026-07-28
+D01913,e-rickshaw,Gurugram,2026-07-16,S21,2026-08-09
+D01914,e-rickshaw,South Delhi,2026-07-16,S13,
+D01915,2W delivery,East Delhi,2026-07-16,S04,2026-08-02
+D01916,2W delivery,Gurugram,2026-07-16,S22,
+D01917,2W delivery,Noida,2026-07-16,S18,
+D01918,e-rickshaw,North Delhi,2026-07-16,S11,
+D01919,e-rickshaw,Gurugram,2026-07-17,S22,2026-08-18
+D01920,2W delivery,East Delhi,2026-07-17,S04,
+D01921,e-rickshaw,Noida,2026-07-17,S17,2026-09-21
+D01922,e-rickshaw,East Delhi,2026-07-17,S04,
+D01923,e-rickshaw,Gurugram,2026-07-17,S21,2026-08-06
+D01924,e-rickshaw,West Delhi,2026-07-17,S05,
+D01925,2W delivery,South Delhi,2026-07-17,S13,2026-09-17
+D01926,e-rickshaw,South Delhi,2026-07-17,S14,
+D01927,e-rickshaw,Gurugram,2026-07-17,S22,2026-09-08
+D01928,e-rickshaw,Gurugram,2026-07-17,S21,2026-08-02
+D01929,e-rickshaw,Gurugram,2026-07-17,S21,
+D01930,e-rickshaw,Noida,2026-07-17,S17,2026-08-26
+D01931,e-rickshaw,East Delhi,2026-07-17,S04,2026-09-09
+D01932,e-rickshaw,East Delhi,2026-07-17,S02,
+D01933,2W delivery,East Delhi,2026-07-17,S02,2026-07-21
+D01934,e-rickshaw,South Delhi,2026-07-18,S16,
+D01935,2W delivery,East Delhi,2026-07-18,S04,
+D01936,2W delivery,Noida,2026-07-18,S18,2026-07-21
+D01937,e-rickshaw,Noida,2026-07-18,S17,
+D01938,2W delivery,West Delhi,2026-07-18,S08,
+D01939,e-rickshaw,Gurugram,2026-07-18,S21,
+D01940,e-rickshaw,Noida,2026-07-18,S18,2026-09-23
+D01941,2W delivery,South Delhi,2026-07-18,S16,
+D01942,2W delivery,Gurugram,2026-07-18,S21,
+D01943,e-rickshaw,Noida,2026-07-19,S18,2026-08-27
+D01944,2W delivery,Noida,2026-07-19,S18,
+D01945,e-rickshaw,East Delhi,2026-07-19,S04,2026-09-21
+D01946,e-rickshaw,East Delhi,2026-07-19,S04,2026-07-30
+D01947,e-rickshaw,East Delhi,2026-07-19,S03,2026-08-07
+D01948,e-rickshaw,East Delhi,2026-07-19,S02,
+D01949,2W delivery,South Delhi,2026-07-19,S13,
+D01950,e-rickshaw,North Delhi,2026-07-19,S12,2026-07-20
+D01951,e-rickshaw,Noida,2026-07-19,S18,
+D01952,e-rickshaw,East Delhi,2026-07-19,S04,
+D01953,2W delivery,Gurugram,2026-07-19,S21,
+D01954,e-rickshaw,Noida,2026-07-20,S18,2026-08-15
+D01955,2W delivery,West Delhi,2026-07-20,S05,
+D01956,e-rickshaw,West Delhi,2026-07-20,S06,
+D01957,e-rickshaw,South Delhi,2026-07-20,S15,
+D01958,2W delivery,East Delhi,2026-07-20,S03,
+D01959,2W delivery,East Delhi,2026-07-20,S02,
+D01960,2W delivery,Noida,2026-07-20,S18,2026-09-06
+D01961,e-rickshaw,Noida,2026-07-20,S17,2026-07-26
+D01962,2W delivery,Gurugram,2026-07-20,S21,2026-08-02
+D01963,2W delivery,West Delhi,2026-07-20,S08,
+D01964,2W delivery,South Delhi,2026-07-20,S13,
+D01965,e-rickshaw,East Delhi,2026-07-20,S04,
+D01966,2W delivery,West Delhi,2026-07-20,S07,
+D01967,e-rickshaw,North Delhi,2026-07-20,S12,
+D01968,e-rickshaw,Gurugram,2026-07-20,S22,
+D01969,e-rickshaw,Noida,2026-07-20,S18,
+D01970,e-rickshaw,East Delhi,2026-07-21,S01,
+D01971,e-rickshaw,Noida,2026-07-21,S18,2026-08-04
+D01972,2W delivery,West Delhi,2026-07-21,S05,2026-08-11
+D01973,2W delivery,South Delhi,2026-07-21,S14,2026-08-13
+D01974,e-rickshaw,West Delhi,2026-07-21,S08,
+D01975,2W delivery,Noida,2026-07-21,S17,2026-08-02
+D01976,e-rickshaw,East Delhi,2026-07-21,S01,
+D01977,e-rickshaw,North Delhi,2026-07-21,S10,
+D01978,e-rickshaw,North Delhi,2026-07-21,S11,
+D01979,e-rickshaw,West Delhi,2026-07-21,S05,2026-07-22
+D01980,2W delivery,Gurugram,2026-07-21,S22,2026-09-21
+D01981,2W delivery,Noida,2026-07-21,S18,
+D01982,e-rickshaw,West Delhi,2026-07-21,S05,
+D01983,2W delivery,West Delhi,2026-07-21,S08,
+D01984,e-rickshaw,North Delhi,2026-07-22,S09,2026-09-19
+D01985,e-rickshaw,Noida,2026-07-22,S18,2026-09-29
+D01986,2W delivery,East Delhi,2026-07-22,S04,
+D01987,e-rickshaw,North Delhi,2026-07-22,S11,
+D01988,2W delivery,Noida,2026-07-22,S18,
+D01989,e-rickshaw,Noida,2026-07-22,S17,2026-09-12
+D01990,e-rickshaw,Gurugram,2026-07-22,S21,
+D01991,e-rickshaw,West Delhi,2026-07-22,S06,
+D01992,e-rickshaw,Noida,2026-07-22,S18,
+D01993,2W delivery,East Delhi,2026-07-22,S02,
+D01994,e-rickshaw,East Delhi,2026-07-22,S03,
+D01995,e-rickshaw,Gurugram,2026-07-22,S22,
+D01996,2W delivery,South Delhi,2026-07-22,S16,
+D01997,e-rickshaw,North Delhi,2026-07-22,S10,
+D01998,e-rickshaw,South Delhi,2026-07-22,S14,2026-09-19
+D01999,e-rickshaw,Noida,2026-07-23,S17,2026-09-10
+D02000,e-rickshaw,Gurugram,2026-07-23,S21,2026-08-11
+D02001,2W delivery,West Delhi,2026-07-23,S08,
+D02002,2W delivery,North Delhi,2026-07-23,S12,
+D02003,2W delivery,North Delhi,2026-07-23,S12,
+D02004,e-rickshaw,West Delhi,2026-07-23,S08,2026-09-24
+D02005,e-rickshaw,Noida,2026-07-23,S17,
+D02006,e-rickshaw,Noida,2026-07-23,S17,
+D02007,e-rickshaw,South Delhi,2026-07-23,S14,2026-08-13
+D02008,2W delivery,South Delhi,2026-07-23,S13,
+D02009,e-rickshaw,South Delhi,2026-07-23,S13,
+D02010,2W delivery,South Delhi,2026-07-23,S13,
+D02011,2W delivery,North Delhi,2026-07-23,S10,
+D02012,2W delivery,Gurugram,2026-07-23,S21,2026-08-10
+D02013,2W delivery,East Delhi,2026-07-24,S02,
+D02014,2W delivery,Gurugram,2026-07-24,S22,
+D02015,2W delivery,North Delhi,2026-07-24,S09,
+D02016,e-rickshaw,Gurugram,2026-07-24,S22,2026-09-07
+D02017,e-rickshaw,Gurugram,2026-07-24,S22,2026-08-05
+D02018,2W delivery,West Delhi,2026-07-24,S06,
+D02019,2W delivery,East Delhi,2026-07-24,S02,
+D02020,e-rickshaw,West Delhi,2026-07-24,S08,
+D02021,2W delivery,Noida,2026-07-24,S17,
+D02022,2W delivery,North Delhi,2026-07-24,S12,
+D02023,e-rickshaw,Gurugram,2026-07-24,S22,
+D02024,e-rickshaw,Gurugram,2026-07-24,S21,2026-08-05
+D02025,2W delivery,South Delhi,2026-07-24,S13,
+D02026,e-rickshaw,Noida,2026-07-24,S17,2026-09-17
+D02027,e-rickshaw,North Delhi,2026-07-24,S12,
+D02028,2W delivery,South Delhi,2026-07-24,S14,
+D02029,e-rickshaw,Gurugram,2026-07-24,S21,
+D02030,2W delivery,Noida,2026-07-25,S17,2026-08-10
+D02031,e-rickshaw,North Delhi,2026-07-25,S09,
+D02032,e-rickshaw,East Delhi,2026-07-25,S02,
+D02033,e-rickshaw,East Delhi,2026-07-25,S02,
+D02034,e-rickshaw,North Delhi,2026-07-25,S10,2026-09-09
+D02035,2W delivery,Gurugram,2026-07-25,S22,
+D02036,e-rickshaw,South Delhi,2026-07-25,S13,
+D02037,e-rickshaw,Gurugram,2026-07-25,S22,2026-08-22
+D02038,e-rickshaw,West Delhi,2026-07-25,S05,
+D02039,e-rickshaw,Noida,2026-07-25,S17,2026-07-25
+D02040,e-rickshaw,Noida,2026-07-25,S18,2026-09-11
+D02041,2W delivery,East Delhi,2026-07-25,S04,
+D02042,e-rickshaw,Gurugram,2026-07-25,S21,2026-09-26
+D02043,e-rickshaw,West Delhi,2026-07-25,S05,
+D02044,2W delivery,South Delhi,2026-07-25,S14,
+D02045,e-rickshaw,Gurugram,2026-07-25,S21,2026-09-11
+D02046,e-rickshaw,Gurugram,2026-07-25,S21,2026-08-21
+D02047,2W delivery,West Delhi,2026-07-25,S08,
+D02048,2W delivery,East Delhi,2026-07-26,S01,2026-09-10
+D02049,e-rickshaw,South Delhi,2026-07-26,S15,
+D02050,e-rickshaw,West Delhi,2026-07-26,S06,2026-08-10
+D02051,2W delivery,West Delhi,2026-07-26,S05,
+D02052,e-rickshaw,Gurugram,2026-07-26,S21,2026-08-29
+D02053,e-rickshaw,South Delhi,2026-07-26,S13,2026-09-10
+D02054,2W delivery,East Delhi,2026-07-26,S01,
+D02055,2W delivery,East Delhi,2026-07-26,S04,
+D02056,2W delivery,East Delhi,2026-07-26,S02,
+D02057,2W delivery,Noida,2026-07-26,S17,
+D02058,e-rickshaw,South Delhi,2026-07-27,S13,2026-09-26
+D02059,e-rickshaw,North Delhi,2026-07-27,S09,
+D02060,e-rickshaw,East Delhi,2026-07-27,S01,2026-08-15
+D02061,e-rickshaw,Noida,2026-07-27,S17,
+D02062,e-rickshaw,South Delhi,2026-07-27,S16,2026-08-03
+D02063,e-rickshaw,North Delhi,2026-07-27,S10,2026-09-24
+D02064,2W delivery,South Delhi,2026-07-27,S16,
+D02065,2W delivery,East Delhi,2026-07-27,S03,
+D02066,2W delivery,South Delhi,2026-07-27,S14,
+D02067,e-rickshaw,Gurugram,2026-07-27,S21,2026-09-01
+D02068,e-rickshaw,North Delhi,2026-07-27,S09,
+D02069,2W delivery,Gurugram,2026-07-27,S22,
+D02070,e-rickshaw,East Delhi,2026-07-27,S02,
+D02071,e-rickshaw,North Delhi,2026-07-28,S12,2026-08-28
+D02072,e-rickshaw,Gurugram,2026-07-28,S22,
+D02073,e-rickshaw,South Delhi,2026-07-28,S13,
+D02074,e-rickshaw,Gurugram,2026-07-28,S21,
+D02075,2W delivery,Noida,2026-07-28,S17,
+D02076,2W delivery,North Delhi,2026-07-28,S11,
+D02077,2W delivery,Gurugram,2026-07-28,S22,
+D02078,e-rickshaw,West Delhi,2026-07-28,S05,
+D02079,2W delivery,Noida,2026-07-29,S17,2026-08-15
+D02080,2W delivery,North Delhi,2026-07-29,S09,
+D02081,e-rickshaw,North Delhi,2026-07-29,S09,
+D02082,2W delivery,South Delhi,2026-07-29,S16,2026-09-06
+D02083,e-rickshaw,South Delhi,2026-07-29,S16,
+D02084,e-rickshaw,Gurugram,2026-07-29,S21,2026-09-16
+D02085,e-rickshaw,Noida,2026-07-29,S18,2026-09-06
+D02086,e-rickshaw,North Delhi,2026-07-29,S12,
+D02087,e-rickshaw,East Delhi,2026-07-29,S01,
+D02088,2W delivery,East Delhi,2026-07-29,S04,
+D02089,2W delivery,South Delhi,2026-07-29,S16,
+D02090,2W delivery,Noida,2026-07-29,S17,2026-09-27
+D02091,e-rickshaw,South Delhi,2026-07-29,S14,2026-09-07
+D02092,e-rickshaw,Gurugram,2026-07-29,S21,2026-09-01
+D02093,2W delivery,South Delhi,2026-07-29,S13,
+D02094,e-rickshaw,Noida,2026-07-29,S18,
+D02095,e-rickshaw,East Delhi,2026-07-29,S04,
+D02096,2W delivery,Gurugram,2026-07-30,S22,
+D02097,2W delivery,North Delhi,2026-07-30,S10,2026-09-09
+D02098,e-rickshaw,North Delhi,2026-07-30,S12,
+D02099,e-rickshaw,Noida,2026-07-30,S18,
+D02100,2W delivery,South Delhi,2026-07-30,S13,
+D02101,2W delivery,Gurugram,2026-07-30,S21,2026-08-04
+D02102,e-rickshaw,East Delhi,2026-07-30,S01,2026-08-12
+D02103,e-rickshaw,South Delhi,2026-07-30,S14,
+D02104,e-rickshaw,South Delhi,2026-07-30,S14,
+D02105,e-rickshaw,Noida,2026-07-30,S18,
+D02106,e-rickshaw,North Delhi,2026-07-30,S09,
+D02107,e-rickshaw,Noida,2026-07-30,S17,
+D02108,2W delivery,Noida,2026-07-31,S18,
+D02109,e-rickshaw,North Delhi,2026-07-31,S10,2026-09-07
+D02110,e-rickshaw,East Delhi,2026-07-31,S01,
+D02111,e-rickshaw,Noida,2026-07-31,S17,
+D02112,2W delivery,Noida,2026-07-31,S17,
+D02113,e-rickshaw,West Delhi,2026-07-31,S06,
+D02114,e-rickshaw,West Delhi,2026-07-31,S06,
+D02115,e-rickshaw,Noida,2026-07-31,S17,2026-08-21
+D02116,e-rickshaw,Gurugram,2026-07-31,S21,2026-09-11
+D02117,2W delivery,Noida,2026-07-31,S18,
+D02118,2W delivery,Gurugram,2026-07-31,S22,2026-09-08
+D02119,2W delivery,Noida,2026-07-31,S17,
+D02120,2W delivery,East Delhi,2026-07-31,S02,
+D02121,e-rickshaw,Gurugram,2026-07-31,S21,
+D02122,2W delivery,Gurugram,2026-07-31,S22,2026-08-29
+D02123,e-rickshaw,Gurugram,2026-08-01,S21,2026-09-06
+D02124,2W delivery,West Delhi,2026-08-01,S08,2026-08-14
+D02125,e-rickshaw,North Delhi,2026-08-01,S10,
+D02126,e-rickshaw,Gurugram,2026-08-01,S22,2026-08-12
+D02127,e-rickshaw,West Delhi,2026-08-01,S05,
+D02128,e-rickshaw,South Delhi,2026-08-01,S16,2026-08-08
+D02129,e-rickshaw,East Delhi,2026-08-01,S01,
+D02130,e-rickshaw,Gurugram,2026-08-01,S21,
+D02131,e-rickshaw,West Delhi,2026-08-01,S08,2026-08-13
+D02132,2W delivery,Noida,2026-08-01,S19,
+D02133,e-rickshaw,West Delhi,2026-08-01,S08,
+D02134,e-rickshaw,South Delhi,2026-08-01,S16,
+D02135,2W delivery,Gurugram,2026-08-01,S21,2026-09-04
+D02136,e-rickshaw,North Delhi,2026-08-01,S12,
+D02137,e-rickshaw,Noida,2026-08-02,S18,
+D02138,2W delivery,Gurugram,2026-08-02,S21,2026-08-17
+D02139,e-rickshaw,Noida,2026-08-02,S19,
+D02140,e-rickshaw,West Delhi,2026-08-02,S05,
+D02141,2W delivery,Gurugram,2026-08-02,S22,
+D02142,e-rickshaw,Noida,2026-08-02,S18,
+D02143,e-rickshaw,West Delhi,2026-08-02,S06,2026-09-17
+D02144,e-rickshaw,Noida,2026-08-02,S18,2026-08-20
+D02145,e-rickshaw,South Delhi,2026-08-02,S14,
+D02146,e-rickshaw,Noida,2026-08-02,S17,2026-09-12
+D02147,2W delivery,Gurugram,2026-08-02,S21,2026-09-14
+D02148,e-rickshaw,Gurugram,2026-08-02,S22,2026-08-09
+D02149,e-rickshaw,Noida,2026-08-03,S17,2026-08-16
+D02150,2W delivery,West Delhi,2026-08-03,S05,
+D02151,2W delivery,West Delhi,2026-08-03,S08,
+D02152,2W delivery,South Delhi,2026-08-03,S16,
+D02153,2W delivery,South Delhi,2026-08-03,S16,
+D02154,e-rickshaw,East Delhi,2026-08-03,S01,2026-08-16
+D02155,e-rickshaw,Gurugram,2026-08-03,S22,2026-08-20
+D02156,e-rickshaw,Noida,2026-08-03,S17,
+D02157,2W delivery,Gurugram,2026-08-03,S21,
+D02158,e-rickshaw,South Delhi,2026-08-03,S13,
+D02159,2W delivery,Gurugram,2026-08-03,S21,2026-09-04
+D02160,e-rickshaw,Gurugram,2026-08-03,S22,
+D02161,e-rickshaw,West Delhi,2026-08-03,S05,
+D02162,2W delivery,Noida,2026-08-03,S17,
+D02163,e-rickshaw,Gurugram,2026-08-03,S22,2026-08-23
+D02164,e-rickshaw,Gurugram,2026-08-03,S22,
+D02165,2W delivery,West Delhi,2026-08-04,S05,
+D02166,e-rickshaw,West Delhi,2026-08-04,S08,
+D02167,e-rickshaw,North Delhi,2026-08-04,S11,
+D02168,e-rickshaw,North Delhi,2026-08-04,S09,2026-08-30
+D02169,e-rickshaw,Noida,2026-08-04,S18,
+D02170,e-rickshaw,Gurugram,2026-08-04,S21,2026-08-31
+D02171,e-rickshaw,North Delhi,2026-08-04,S09,
+D02172,2W delivery,Noida,2026-08-04,S17,2026-09-14
+D02173,2W delivery,Noida,2026-08-04,S18,2026-08-21
+D02174,e-rickshaw,North Delhi,2026-08-04,S12,
+D02175,e-rickshaw,East Delhi,2026-08-04,S02,
+D02176,e-rickshaw,East Delhi,2026-08-04,S01,
+D02177,e-rickshaw,Noida,2026-08-04,S18,
+D02178,e-rickshaw,East Delhi,2026-08-04,S04,2026-09-26
+D02179,2W delivery,Noida,2026-08-04,S17,
+D02180,2W delivery,Noida,2026-08-04,S18,
+D02181,2W delivery,South Delhi,2026-08-05,S16,
+D02182,2W delivery,North Delhi,2026-08-05,S10,
+D02183,e-rickshaw,West Delhi,2026-08-05,S05,
+D02184,2W delivery,Noida,2026-08-05,S18,
+D02185,2W delivery,Noida,2026-08-05,S17,2026-09-13
+D02186,e-rickshaw,Gurugram,2026-08-05,S22,
+D02187,2W delivery,Gurugram,2026-08-05,S21,2026-08-16
+D02188,e-rickshaw,Gurugram,2026-08-05,S21,
+D02189,e-rickshaw,Noida,2026-08-05,S17,
+D02190,e-rickshaw,West Delhi,2026-08-05,S08,2026-09-07
+D02191,e-rickshaw,South Delhi,2026-08-05,S13,2026-08-30
+D02192,e-rickshaw,Gurugram,2026-08-05,S21,
+D02193,e-rickshaw,Gurugram,2026-08-06,S21,
+D02194,e-rickshaw,North Delhi,2026-08-06,S09,
+D02195,2W delivery,Noida,2026-08-06,S17,
+D02196,2W delivery,West Delhi,2026-08-06,S06,
+D02197,2W delivery,West Delhi,2026-08-06,S07,
+D02198,2W delivery,Gurugram,2026-08-06,S21,2026-09-11
+D02199,2W delivery,West Delhi,2026-08-07,S05,
+D02200,e-rickshaw,East Delhi,2026-08-07,S03,
+D02201,e-rickshaw,North Delhi,2026-08-07,S10,
+D02202,2W delivery,West Delhi,2026-08-07,S07,
+D02203,2W delivery,South Delhi,2026-08-07,S14,
+D02204,2W delivery,West Delhi,2026-08-07,S06,2026-09-16
+D02205,e-rickshaw,East Delhi,2026-08-07,S03,
+D02206,e-rickshaw,East Delhi,2026-08-07,S03,
+D02207,2W delivery,Gurugram,2026-08-07,S22,
+D02208,e-rickshaw,South Delhi,2026-08-07,S16,
+D02209,2W delivery,South Delhi,2026-08-07,S15,
+D02210,2W delivery,West Delhi,2026-08-07,S07,
+D02211,e-rickshaw,West Delhi,2026-08-07,S05,2026-08-29
+D02212,e-rickshaw,South Delhi,2026-08-07,S15,
+D02213,2W delivery,North Delhi,2026-08-07,S09,2026-09-14
+D02214,2W delivery,Gurugram,2026-08-07,S21,
+D02215,2W delivery,North Delhi,2026-08-07,S10,2026-08-16
+D02216,e-rickshaw,Noida,2026-08-07,S18,2026-08-29
+D02217,2W delivery,Gurugram,2026-08-08,S22,2026-09-15
+D02218,2W delivery,Noida,2026-08-08,S18,
+D02219,2W delivery,Noida,2026-08-08,S18,2026-09-17
+D02220,e-rickshaw,East Delhi,2026-08-08,S02,
+D02221,e-rickshaw,East Delhi,2026-08-08,S02,
+D02222,e-rickshaw,West Delhi,2026-08-08,S05,
+D02223,e-rickshaw,North Delhi,2026-08-08,S10,
+D02224,e-rickshaw,Noida,2026-08-08,S17,
+D02225,2W delivery,Gurugram,2026-08-08,S21,2026-08-11
+D02226,e-rickshaw,East Delhi,2026-08-08,S02,
+D02227,2W delivery,East Delhi,2026-08-08,S02,
+D02228,e-rickshaw,Gurugram,2026-08-08,S21,2026-09-21
+D02229,e-rickshaw,South Delhi,2026-08-08,S13,2026-09-24
+D02230,e-rickshaw,North Delhi,2026-08-08,S10,2026-09-05
+D02231,2W delivery,East Delhi,2026-08-08,S04,
+D02232,2W delivery,East Delhi,2026-08-08,S04,
+D02233,e-rickshaw,Noida,2026-08-08,S19,2026-08-20
+D02234,e-rickshaw,North Delhi,2026-08-08,S10,
+D02235,e-rickshaw,Noida,2026-08-08,S17,
+D02236,e-rickshaw,Gurugram,2026-08-08,S21,
+D02237,e-rickshaw,South Delhi,2026-08-09,S13,
+D02238,e-rickshaw,West Delhi,2026-08-09,S06,
+D02239,2W delivery,North Delhi,2026-08-09,S09,
+D02240,e-rickshaw,West Delhi,2026-08-09,S06,
+D02241,2W delivery,South Delhi,2026-08-09,S15,
+D02242,e-rickshaw,North Delhi,2026-08-09,S12,
+D02243,2W delivery,Noida,2026-08-09,S19,
+D02244,e-rickshaw,North Delhi,2026-08-09,S12,
+D02245,e-rickshaw,West Delhi,2026-08-09,S08,
+D02246,e-rickshaw,South Delhi,2026-08-10,S13,2026-09-14
+D02247,e-rickshaw,West Delhi,2026-08-10,S07,2026-09-23
+D02248,2W delivery,Gurugram,2026-08-10,S22,
+D02249,e-rickshaw,Noida,2026-08-10,S17,2026-09-05
+D02250,2W delivery,South Delhi,2026-08-10,S16,
+D02251,2W delivery,South Delhi,2026-08-10,S14,
+D02252,e-rickshaw,South Delhi,2026-08-10,S14,
+D02253,e-rickshaw,East Delhi,2026-08-10,S02,2026-08-20
+D02254,e-rickshaw,East Delhi,2026-08-10,S01,2026-09-10
+D02255,e-rickshaw,West Delhi,2026-08-10,S05,
+D02256,e-rickshaw,East Delhi,2026-08-11,S01,
+D02257,e-rickshaw,Gurugram,2026-08-11,S22,
+D02258,2W delivery,Noida,2026-08-11,S19,
+D02259,e-rickshaw,North Delhi,2026-08-11,S11,2026-08-19
+D02260,2W delivery,Noida,2026-08-11,S18,
+D02261,e-rickshaw,North Delhi,2026-08-11,S09,
+D02262,e-rickshaw,Gurugram,2026-08-11,S22,2026-09-10
+D02263,e-rickshaw,Gurugram,2026-08-11,S22,2026-09-24
+D02264,e-rickshaw,Noida,2026-08-11,S19,2026-09-09
+D02265,2W delivery,Noida,2026-08-11,S17,
+D02266,e-rickshaw,Noida,2026-08-11,S19,
+D02267,2W delivery,West Delhi,2026-08-11,S06,
+D02268,e-rickshaw,Noida,2026-08-11,S18,
+D02269,2W delivery,South Delhi,2026-08-11,S14,2026-09-04
+D02270,2W delivery,East Delhi,2026-08-11,S03,
+D02271,2W delivery,West Delhi,2026-08-12,S08,
+D02272,e-rickshaw,West Delhi,2026-08-12,S05,
+D02273,e-rickshaw,South Delhi,2026-08-12,S13,
+D02274,2W delivery,North Delhi,2026-08-12,S11,
+D02275,e-rickshaw,Noida,2026-08-12,S19,
+D02276,2W delivery,Gurugram,2026-08-12,S22,
+D02277,e-rickshaw,East Delhi,2026-08-12,S04,
+D02278,e-rickshaw,South Delhi,2026-08-12,S14,
+D02279,2W delivery,North Delhi,2026-08-12,S11,
+D02280,e-rickshaw,South Delhi,2026-08-12,S16,
+D02281,2W delivery,East Delhi,2026-08-12,S01,
+D02282,2W delivery,East Delhi,2026-08-12,S04,2026-09-18
+D02283,e-rickshaw,Noida,2026-08-12,S18,
+D02284,e-rickshaw,West Delhi,2026-08-12,S05,
+D02285,e-rickshaw,East Delhi,2026-08-12,S03,
+D02286,2W delivery,Gurugram,2026-08-12,S21,2026-09-03
+D02287,e-rickshaw,North Delhi,2026-08-12,S10,
+D02288,e-rickshaw,East Delhi,2026-08-13,S01,
+D02289,e-rickshaw,South Delhi,2026-08-13,S14,
+D02290,2W delivery,East Delhi,2026-08-13,S03,
+D02291,e-rickshaw,West Delhi,2026-08-13,S05,
+D02292,e-rickshaw,South Delhi,2026-08-13,S16,
+D02293,e-rickshaw,South Delhi,2026-08-13,S14,
+D02294,e-rickshaw,Noida,2026-08-13,S19,
+D02295,e-rickshaw,Gurugram,2026-08-13,S21,
+D02296,e-rickshaw,North Delhi,2026-08-13,S09,2026-09-03
+D02297,e-rickshaw,East Delhi,2026-08-14,S04,
+D02298,2W delivery,Noida,2026-08-14,S18,
+D02299,e-rickshaw,Noida,2026-08-14,S19,
+D02300,2W delivery,North Delhi,2026-08-14,S09,2026-09-24
+D02301,e-rickshaw,South Delhi,2026-08-14,S16,2026-09-06
+D02302,e-rickshaw,East Delhi,2026-08-14,S04,
+D02303,2W delivery,Noida,2026-08-14,S17,
+D02304,2W delivery,Noida,2026-08-14,S18,
+D02305,e-rickshaw,East Delhi,2026-08-14,S02,2026-09-10
+D02306,e-rickshaw,West Delhi,2026-08-14,S05,
+D02307,2W delivery,Noida,2026-08-14,S19,2026-09-28
+D02308,2W delivery,Noida,2026-08-14,S17,
+D02309,e-rickshaw,East Delhi,2026-08-14,S02,
+D02310,2W delivery,West Delhi,2026-08-14,S07,
+D02311,2W delivery,Gurugram,2026-08-15,S21,
+D02312,2W delivery,Gurugram,2026-08-15,S22,
+D02313,2W delivery,North Delhi,2026-08-15,S10,
+D02314,e-rickshaw,Gurugram,2026-08-15,S21,
+D02315,e-rickshaw,Gurugram,2026-08-15,S21,2026-09-01
+D02316,2W delivery,West Delhi,2026-08-15,S06,
+D02317,2W delivery,North Delhi,2026-08-15,S09,
+D02318,2W delivery,South Delhi,2026-08-15,S13,
+D02319,2W delivery,East Delhi,2026-08-15,S02,2026-08-23
+D02320,e-rickshaw,South Delhi,2026-08-15,S13,
+D02321,2W delivery,West Delhi,2026-08-16,S08,
+D02322,e-rickshaw,North Delhi,2026-08-16,S12,
+D02323,e-rickshaw,South Delhi,2026-08-16,S14,2026-08-24
+D02324,e-rickshaw,East Delhi,2026-08-16,S01,2026-09-17
+D02325,e-rickshaw,Noida,2026-08-16,S17,
+D02326,e-rickshaw,Noida,2026-08-16,S17,2026-08-18
+D02327,e-rickshaw,Gurugram,2026-08-16,S22,
+D02328,e-rickshaw,West Delhi,2026-08-16,S05,
+D02329,2W delivery,Noida,2026-08-16,S17,
+D02330,e-rickshaw,North Delhi,2026-08-16,S10,
+D02331,2W delivery,West Delhi,2026-08-16,S06,2026-08-30
+D02332,2W delivery,East Delhi,2026-08-16,S02,
+D02333,2W delivery,South Delhi,2026-08-16,S16,
+D02334,e-rickshaw,South Delhi,2026-08-16,S15,
+D02335,e-rickshaw,Noida,2026-08-16,S17,2026-09-12
+D02336,e-rickshaw,Noida,2026-08-17,S17,2026-09-24
+D02337,e-rickshaw,East Delhi,2026-08-17,S04,
+D02338,e-rickshaw,East Delhi,2026-08-17,S02,2026-09-22
+D02339,e-rickshaw,South Delhi,2026-08-17,S13,
+D02340,2W delivery,West Delhi,2026-08-17,S06,
+D02341,e-rickshaw,North Delhi,2026-08-17,S09,
+D02342,2W delivery,Gurugram,2026-08-17,S22,
+D02343,e-rickshaw,Gurugram,2026-08-17,S23,
+D02344,e-rickshaw,Noida,2026-08-17,S18,
+D02345,e-rickshaw,East Delhi,2026-08-17,S01,
+D02346,2W delivery,Noida,2026-08-17,S17,2026-09-01
+D02347,2W delivery,South Delhi,2026-08-17,S16,
+D02348,e-rickshaw,Noida,2026-08-17,S18,
+D02349,e-rickshaw,East Delhi,2026-08-17,S02,2026-09-06
+D02350,2W delivery,East Delhi,2026-08-17,S02,2026-09-07
+D02351,e-rickshaw,Noida,2026-08-17,S19,
+D02352,2W delivery,Noida,2026-08-17,S19,
+D02353,e-rickshaw,Gurugram,2026-08-17,S21,
+D02354,e-rickshaw,East Delhi,2026-08-17,S02,
+D02355,e-rickshaw,North Delhi,2026-08-17,S12,
+D02356,2W delivery,Gurugram,2026-08-17,S21,2026-09-09
+D02357,e-rickshaw,Noida,2026-08-18,S17,2026-08-28
+D02358,2W delivery,Noida,2026-08-18,S18,
+D02359,2W delivery,South Delhi,2026-08-18,S13,
+D02360,e-rickshaw,South Delhi,2026-08-18,S14,
+D02361,e-rickshaw,Gurugram,2026-08-18,S22,
+D02362,2W delivery,South Delhi,2026-08-18,S13,
+D02363,2W delivery,South Delhi,2026-08-18,S14,
+D02364,e-rickshaw,West Delhi,2026-08-18,S05,
+D02365,2W delivery,East Delhi,2026-08-18,S02,
+D02366,2W delivery,East Delhi,2026-08-18,S02,
+D02367,e-rickshaw,Gurugram,2026-08-18,S21,
+D02368,2W delivery,East Delhi,2026-08-18,S01,
+D02369,e-rickshaw,North Delhi,2026-08-18,S10,
+D02370,2W delivery,East Delhi,2026-08-19,S01,
+D02371,2W delivery,South Delhi,2026-08-19,S13,
+D02372,e-rickshaw,South Delhi,2026-08-19,S15,
+D02373,e-rickshaw,West Delhi,2026-08-19,S08,2026-09-22
+D02374,2W delivery,East Delhi,2026-08-19,S02,
+D02375,e-rickshaw,Noida,2026-08-19,S18,
+D02376,2W delivery,North Delhi,2026-08-19,S10,2026-08-27
+D02377,e-rickshaw,Gurugram,2026-08-19,S21,
+D02378,2W delivery,Gurugram,2026-08-19,S22,
+D02379,e-rickshaw,Gurugram,2026-08-19,S23,
+D02380,e-rickshaw,West Delhi,2026-08-19,S05,
+D02381,e-rickshaw,East Delhi,2026-08-19,S04,
+D02382,e-rickshaw,Gurugram,2026-08-19,S22,2026-09-22
+D02383,e-rickshaw,Gurugram,2026-08-20,S22,
+D02384,e-rickshaw,South Delhi,2026-08-20,S13,2026-09-22
+D02385,2W delivery,South Delhi,2026-08-20,S15,
+D02386,2W delivery,Noida,2026-08-20,S17,
+D02387,e-rickshaw,North Delhi,2026-08-20,S09,2026-09-07
+D02388,e-rickshaw,West Delhi,2026-08-20,S05,
+D02389,2W delivery,North Delhi,2026-08-20,S09,
+D02390,e-rickshaw,Noida,2026-08-20,S17,
+D02391,2W delivery,East Delhi,2026-08-20,S01,2026-09-12
+D02392,e-rickshaw,Gurugram,2026-08-20,S23,
+D02393,e-rickshaw,Gurugram,2026-08-21,S21,
+D02394,e-rickshaw,Noida,2026-08-21,S18,2026-09-28
+D02395,2W delivery,East Delhi,2026-08-21,S02,
+D02396,e-rickshaw,Noida,2026-08-21,S19,2026-09-12
+D02397,e-rickshaw,East Delhi,2026-08-21,S04,
+D02398,e-rickshaw,South Delhi,2026-08-21,S13,
+D02399,e-rickshaw,Noida,2026-08-21,S18,
+D02400,e-rickshaw,Noida,2026-08-21,S17,
+D02401,2W delivery,Noida,2026-08-21,S18,2026-08-21
+D02402,e-rickshaw,South Delhi,2026-08-21,S13,
+D02403,e-rickshaw,South Delhi,2026-08-21,S13,
+D02404,e-rickshaw,East Delhi,2026-08-21,S02,2026-09-25
+D02405,e-rickshaw,West Delhi,2026-08-22,S08,
+D02406,e-rickshaw,North Delhi,2026-08-22,S12,2026-09-01
+D02407,e-rickshaw,East Delhi,2026-08-22,S02,
+D02408,e-rickshaw,Noida,2026-08-22,S17,
+D02409,e-rickshaw,West Delhi,2026-08-22,S06,
+D02410,2W delivery,Gurugram,2026-08-22,S22,2026-08-29
+D02411,e-rickshaw,South Delhi,2026-08-22,S13,
+D02412,e-rickshaw,East Delhi,2026-08-22,S02,
+D02413,e-rickshaw,North Delhi,2026-08-22,S10,
+D02414,2W delivery,East Delhi,2026-08-22,S01,
+D02415,e-rickshaw,Noida,2026-08-23,S18,
+D02416,e-rickshaw,Gurugram,2026-08-23,S22,2026-09-11
+D02417,e-rickshaw,East Delhi,2026-08-23,S01,2026-08-31
+D02418,e-rickshaw,South Delhi,2026-08-23,S13,
+D02419,e-rickshaw,West Delhi,2026-08-23,S06,
+D02420,e-rickshaw,Noida,2026-08-23,S18,2026-08-26
+D02421,e-rickshaw,East Delhi,2026-08-23,S04,2026-08-28
+D02422,2W delivery,East Delhi,2026-08-23,S04,2026-08-25
+D02423,e-rickshaw,East Delhi,2026-08-23,S04,
+D02424,2W delivery,Gurugram,2026-08-23,S22,
+D02425,e-rickshaw,Gurugram,2026-08-23,S22,
+D02426,e-rickshaw,South Delhi,2026-08-23,S16,
+D02427,e-rickshaw,Noida,2026-08-23,S18,
+D02428,2W delivery,Gurugram,2026-08-23,S21,2026-09-14
+D02429,e-rickshaw,East Delhi,2026-08-24,S01,2026-09-02
+D02430,e-rickshaw,Gurugram,2026-08-24,S23,
+D02431,e-rickshaw,East Delhi,2026-08-24,S02,
+D02432,2W delivery,South Delhi,2026-08-24,S13,
+D02433,e-rickshaw,Gurugram,2026-08-24,S21,2026-09-30
+D02434,e-rickshaw,South Delhi,2026-08-24,S16,
+D02435,2W delivery,South Delhi,2026-08-24,S13,
+D02436,e-rickshaw,Gurugram,2026-08-24,S22,
+D02437,2W delivery,Gurugram,2026-08-24,S23,
+D02438,e-rickshaw,West Delhi,2026-08-24,S06,
+D02439,e-rickshaw,Noida,2026-08-24,S19,
+D02440,e-rickshaw,East Delhi,2026-08-24,S01,2026-09-14
+D02441,2W delivery,North Delhi,2026-08-24,S10,
+D02442,2W delivery,West Delhi,2026-08-24,S05,
+D02443,2W delivery,East Delhi,2026-08-24,S01,2026-09-17
+D02444,e-rickshaw,Gurugram,2026-08-24,S22,
+D02445,e-rickshaw,Gurugram,2026-08-25,S23,
+D02446,2W delivery,South Delhi,2026-08-25,S15,
+D02447,e-rickshaw,Gurugram,2026-08-25,S22,
+D02448,e-rickshaw,Gurugram,2026-08-25,S22,
+D02449,e-rickshaw,North Delhi,2026-08-25,S12,
+D02450,e-rickshaw,Noida,2026-08-25,S19,
+D02451,2W delivery,North Delhi,2026-08-25,S11,
+D02452,2W delivery,East Delhi,2026-08-25,S02,
+D02453,e-rickshaw,West Delhi,2026-08-25,S05,
+D02454,2W delivery,Noida,2026-08-25,S19,
+D02455,e-rickshaw,West Delhi,2026-08-25,S06,
+D02456,2W delivery,North Delhi,2026-08-25,S12,
+D02457,2W delivery,North Delhi,2026-08-26,S12,
+D02458,e-rickshaw,Noida,2026-08-26,S19,
+D02459,e-rickshaw,East Delhi,2026-08-26,S04,
+D02460,e-rickshaw,South Delhi,2026-08-26,S14,2026-09-05
+D02461,e-rickshaw,South Delhi,2026-08-26,S13,
+D02462,e-rickshaw,Gurugram,2026-08-26,S21,
+D02463,e-rickshaw,West Delhi,2026-08-26,S06,
+D02464,2W delivery,Noida,2026-08-26,S19,
+D02465,2W delivery,Gurugram,2026-08-26,S22,
+D02466,2W delivery,Noida,2026-08-26,S17,
+D02467,2W delivery,North Delhi,2026-08-26,S09,
+D02468,2W delivery,Noida,2026-08-26,S17,
+D02469,e-rickshaw,South Delhi,2026-08-26,S14,
+D02470,2W delivery,North Delhi,2026-08-26,S10,
+D02471,2W delivery,North Delhi,2026-08-26,S11,
+D02472,2W delivery,Gurugram,2026-08-26,S23,
+D02473,e-rickshaw,West Delhi,2026-08-26,S05,
+D02474,e-rickshaw,South Delhi,2026-08-26,S15,
+D02475,2W delivery,Noida,2026-08-26,S17,
+D02476,2W delivery,East Delhi,2026-08-26,S04,2026-08-29
+D02477,2W delivery,Gurugram,2026-08-26,S22,
+D02478,2W delivery,West Delhi,2026-08-27,S05,2026-09-23
+D02479,2W delivery,North Delhi,2026-08-27,S10,
+D02480,e-rickshaw,Gurugram,2026-08-27,S22,
+D02481,2W delivery,East Delhi,2026-08-27,S01,2026-09-19
+D02482,2W delivery,North Delhi,2026-08-27,S10,
+D02483,e-rickshaw,South Delhi,2026-08-27,S14,
+D02484,2W delivery,South Delhi,2026-08-27,S14,
+D02485,e-rickshaw,Noida,2026-08-27,S17,
+D02486,2W delivery,South Delhi,2026-08-27,S16,
+D02487,2W delivery,Gurugram,2026-08-27,S21,
+D02488,2W delivery,West Delhi,2026-08-27,S07,
+D02489,2W delivery,Gurugram,2026-08-27,S21,
+D02490,2W delivery,Noida,2026-08-28,S17,
+D02491,2W delivery,West Delhi,2026-08-28,S08,2026-09-19
+D02492,e-rickshaw,Noida,2026-08-28,S18,2026-09-28
+D02493,2W delivery,Gurugram,2026-08-28,S21,2026-09-10
+D02494,e-rickshaw,West Delhi,2026-08-28,S07,
+D02495,e-rickshaw,West Delhi,2026-08-28,S05,
+D02496,2W delivery,South Delhi,2026-08-28,S16,
+D02497,e-rickshaw,Gurugram,2026-08-28,S21,
+D02498,2W delivery,Noida,2026-08-28,S19,
+D02499,2W delivery,Noida,2026-08-28,S17,
+D02500,e-rickshaw,East Delhi,2026-08-28,S01,
+D02501,2W delivery,South Delhi,2026-08-28,S16,2026-09-29
+D02502,2W delivery,West Delhi,2026-08-28,S05,
+D02503,2W delivery,Gurugram,2026-08-28,S22,
+D02504,e-rickshaw,Gurugram,2026-08-28,S22,2026-09-23
+D02505,e-rickshaw,East Delhi,2026-08-28,S04,
+D02506,e-rickshaw,South Delhi,2026-08-29,S14,
+D02507,2W delivery,East Delhi,2026-08-29,S02,
+D02508,2W delivery,East Delhi,2026-08-29,S03,
+D02509,e-rickshaw,Noida,2026-08-29,S18,
+D02510,e-rickshaw,North Delhi,2026-08-29,S12,
+D02511,e-rickshaw,Noida,2026-08-29,S17,
+D02512,2W delivery,North Delhi,2026-08-29,S09,
+D02513,2W delivery,East Delhi,2026-08-29,S02,
+D02514,2W delivery,Gurugram,2026-08-29,S22,
+D02515,e-rickshaw,Noida,2026-08-29,S17,
+D02516,2W delivery,North Delhi,2026-08-29,S11,
+D02517,2W delivery,East Delhi,2026-08-29,S03,
+D02518,e-rickshaw,East Delhi,2026-08-29,S04,2026-09-24
+D02519,e-rickshaw,West Delhi,2026-08-29,S07,
+D02520,e-rickshaw,South Delhi,2026-08-29,S13,
+D02521,e-rickshaw,South Delhi,2026-08-29,S13,
+D02522,e-rickshaw,Noida,2026-08-29,S17,
+D02523,2W delivery,North Delhi,2026-08-29,S10,
+D02524,e-rickshaw,East Delhi,2026-08-30,S01,
+D02525,e-rickshaw,Gurugram,2026-08-30,S22,
+D02526,e-rickshaw,South Delhi,2026-08-30,S16,
+D02527,e-rickshaw,East Delhi,2026-08-30,S02,
+D02528,2W delivery,East Delhi,2026-08-30,S03,
+D02529,2W delivery,West Delhi,2026-08-30,S05,
+D02530,e-rickshaw,North Delhi,2026-08-30,S11,2026-09-13
+D02531,e-rickshaw,North Delhi,2026-08-30,S10,
+D02532,e-rickshaw,South Delhi,2026-08-30,S15,
+D02533,2W delivery,Gurugram,2026-08-30,S21,
+D02534,e-rickshaw,Noida,2026-08-30,S19,
+D02535,2W delivery,West Delhi,2026-08-30,S07,2026-09-23
+D02536,2W delivery,North Delhi,2026-08-30,S09,
+D02537,e-rickshaw,Noida,2026-08-30,S17,2026-09-13
+D02538,2W delivery,East Delhi,2026-08-30,S01,
+D02539,e-rickshaw,Noida,2026-08-30,S19,2026-09-23
+D02540,e-rickshaw,Noida,2026-08-30,S18,
+D02541,2W delivery,Gurugram,2026-08-30,S22,
+D02542,2W delivery,Gurugram,2026-08-30,S21,
+D02543,e-rickshaw,Gurugram,2026-08-30,S21,
+D02544,e-rickshaw,North Delhi,2026-08-30,S10,
+D02545,e-rickshaw,Gurugram,2026-08-30,S21,2026-09-30
+D02546,e-rickshaw,Noida,2026-08-31,S19,2026-09-23
+D02547,2W delivery,West Delhi,2026-08-31,S08,
+D02548,e-rickshaw,South Delhi,2026-08-31,S14,2026-09-28
+D02549,e-rickshaw,South Delhi,2026-08-31,S15,
+D02550,e-rickshaw,West Delhi,2026-08-31,S05,
+D02551,e-rickshaw,South Delhi,2026-08-31,S13,
+D02552,e-rickshaw,Gurugram,2026-08-31,S21,
+D02553,e-rickshaw,South Delhi,2026-08-31,S15,
+D02554,e-rickshaw,East Delhi,2026-08-31,S04,
+D02555,e-rickshaw,Gurugram,2026-08-31,S23,
+D02556,e-rickshaw,East Delhi,2026-08-31,S01,
+D02557,2W delivery,Noida,2026-08-31,S18,
+D02558,e-rickshaw,Noida,2026-08-31,S17,
+D02559,e-rickshaw,North Delhi,2026-08-31,S10,
+D02560,2W delivery,West Delhi,2026-09-01,S08,
+D02561,e-rickshaw,Noida,2026-09-01,S20,
+D02562,2W delivery,Gurugram,2026-09-01,S22,
+D02563,e-rickshaw,East Delhi,2026-09-01,S01,2026-09-16
+D02564,e-rickshaw,East Delhi,2026-09-01,S01,2026-09-17
+D02565,2W delivery,East Delhi,2026-09-01,S02,2026-09-28
+D02566,2W delivery,Noida,2026-09-01,S19,
+D02567,e-rickshaw,Gurugram,2026-09-01,S21,
+D02568,e-rickshaw,East Delhi,2026-09-01,S03,
+D02569,2W delivery,Noida,2026-09-02,S18,
+D02570,2W delivery,Gurugram,2026-09-02,S23,
+D02571,2W delivery,Gurugram,2026-09-02,S21,
+D02572,e-rickshaw,West Delhi,2026-09-02,S05,
+D02573,2W delivery,East Delhi,2026-09-02,S03,
+D02574,2W delivery,Gurugram,2026-09-02,S23,
+D02575,e-rickshaw,East Delhi,2026-09-02,S02,
+D02576,e-rickshaw,North Delhi,2026-09-02,S09,
+D02577,e-rickshaw,Gurugram,2026-09-03,S21,
+D02578,2W delivery,East Delhi,2026-09-03,S01,2026-09-26
+D02579,e-rickshaw,South Delhi,2026-09-03,S13,2026-09-03
+D02580,2W delivery,Noida,2026-09-03,S18,
+D02581,e-rickshaw,South Delhi,2026-09-03,S13,
+D02582,2W delivery,West Delhi,2026-09-03,S08,
+D02583,e-rickshaw,Noida,2026-09-03,S17,
+D02584,e-rickshaw,East Delhi,2026-09-03,S04,2026-09-15
+D02585,e-rickshaw,Gurugram,2026-09-03,S23,
+D02586,2W delivery,Gurugram,2026-09-03,S21,
+D02587,2W delivery,North Delhi,2026-09-03,S10,
+D02588,2W delivery,South Delhi,2026-09-03,S13,
+D02589,2W delivery,North Delhi,2026-09-03,S10,
+D02590,e-rickshaw,South Delhi,2026-09-04,S13,
+D02591,e-rickshaw,North Delhi,2026-09-04,S11,
+D02592,2W delivery,South Delhi,2026-09-04,S16,
+D02593,e-rickshaw,West Delhi,2026-09-04,S05,
+D02594,e-rickshaw,West Delhi,2026-09-04,S05,
+D02595,e-rickshaw,West Delhi,2026-09-04,S08,
+D02596,e-rickshaw,North Delhi,2026-09-04,S12,
+D02597,2W delivery,Noida,2026-09-04,S17,
+D02598,e-rickshaw,East Delhi,2026-09-04,S02,
+D02599,e-rickshaw,South Delhi,2026-09-04,S15,
+D02600,2W delivery,East Delhi,2026-09-04,S04,
+D02601,e-rickshaw,South Delhi,2026-09-05,S13,
+D02602,e-rickshaw,West Delhi,2026-09-05,S05,
+D02603,e-rickshaw,West Delhi,2026-09-05,S07,2026-09-25
+D02604,e-rickshaw,South Delhi,2026-09-05,S13,
+D02605,2W delivery,West Delhi,2026-09-05,S05,
+D02606,2W delivery,South Delhi,2026-09-05,S14,
+D02607,e-rickshaw,West Delhi,2026-09-05,S07,
+D02608,e-rickshaw,East Delhi,2026-09-05,S04,
+D02609,2W delivery,East Delhi,2026-09-05,S02,
+D02610,2W delivery,West Delhi,2026-09-05,S08,
+D02611,e-rickshaw,North Delhi,2026-09-05,S10,
+D02612,e-rickshaw,Gurugram,2026-09-05,S21,
+D02613,e-rickshaw,Noida,2026-09-05,S18,
+D02614,e-rickshaw,East Delhi,2026-09-05,S03,
+D02615,2W delivery,North Delhi,2026-09-05,S10,
+D02616,2W delivery,North Delhi,2026-09-05,S12,
+D02617,2W delivery,West Delhi,2026-09-06,S05,
+D02618,e-rickshaw,Gurugram,2026-09-06,S21,2026-09-18
+D02619,e-rickshaw,South Delhi,2026-09-06,S13,
+D02620,e-rickshaw,North Delhi,2026-09-06,S11,
+D02621,e-rickshaw,Noida,2026-09-06,S17,
+D02622,2W delivery,East Delhi,2026-09-06,S03,2026-09-23
+D02623,2W delivery,Noida,2026-09-06,S17,
+D02624,2W delivery,Gurugram,2026-09-06,S21,
+D02625,e-rickshaw,East Delhi,2026-09-06,S04,
+D02626,2W delivery,East Delhi,2026-09-06,S02,
+D02627,2W delivery,South Delhi,2026-09-06,S16,
+D02628,e-rickshaw,West Delhi,2026-09-06,S05,
+D02629,2W delivery,East Delhi,2026-09-06,S02,
+D02630,e-rickshaw,Gurugram,2026-09-06,S21,
+D02631,e-rickshaw,North Delhi,2026-09-06,S10,
+D02632,2W delivery,West Delhi,2026-09-07,S06,
+D02633,e-rickshaw,North Delhi,2026-09-07,S09,
+D02634,2W delivery,South Delhi,2026-09-07,S13,
+D02635,e-rickshaw,Gurugram,2026-09-07,S21,2026-09-26
+D02636,e-rickshaw,South Delhi,2026-09-07,S13,
+D02637,e-rickshaw,West Delhi,2026-09-07,S05,
+D02638,e-rickshaw,Gurugram,2026-09-07,S22,
+D02639,e-rickshaw,Gurugram,2026-09-07,S21,2026-09-29
+D02640,e-rickshaw,Gurugram,2026-09-08,S22,
+D02641,2W delivery,East Delhi,2026-09-08,S01,
+D02642,2W delivery,West Delhi,2026-09-08,S07,
+D02643,e-rickshaw,North Delhi,2026-09-08,S12,
+D02644,2W delivery,South Delhi,2026-09-08,S14,2026-09-13
+D02645,2W delivery,Noida,2026-09-08,S20,
+D02646,2W delivery,Gurugram,2026-09-08,S22,
+D02647,e-rickshaw,Gurugram,2026-09-08,S23,
+D02648,e-rickshaw,Noida,2026-09-08,S18,
+D02649,e-rickshaw,Noida,2026-09-08,S18,
+D02650,2W delivery,West Delhi,2026-09-08,S08,
+D02651,2W delivery,Noida,2026-09-08,S19,
+D02652,e-rickshaw,Gurugram,2026-09-08,S22,2026-09-19
+D02653,2W delivery,West Delhi,2026-09-08,S05,
+D02654,e-rickshaw,North Delhi,2026-09-08,S09,
+D02655,e-rickshaw,South Delhi,2026-09-08,S13,
+D02656,e-rickshaw,East Delhi,2026-09-09,S04,
+D02657,2W delivery,South Delhi,2026-09-09,S14,
+D02658,2W delivery,West Delhi,2026-09-09,S06,
+D02659,2W delivery,East Delhi,2026-09-09,S03,
+D02660,e-rickshaw,Noida,2026-09-09,S19,
+D02661,2W delivery,Gurugram,2026-09-09,S22,
+D02662,e-rickshaw,West Delhi,2026-09-09,S07,
+D02663,2W delivery,West Delhi,2026-09-09,S06,
+D02664,2W delivery,West Delhi,2026-09-09,S05,
+D02665,e-rickshaw,West Delhi,2026-09-09,S08,
+D02666,e-rickshaw,East Delhi,2026-09-09,S01,
+D02667,2W delivery,East Delhi,2026-09-09,S01,
+D02668,e-rickshaw,West Delhi,2026-09-09,S07,
+D02669,e-rickshaw,West Delhi,2026-09-10,S08,
+D02670,e-rickshaw,Noida,2026-09-10,S18,
+D02671,2W delivery,East Delhi,2026-09-10,S01,
+D02672,2W delivery,North Delhi,2026-09-10,S12,
+D02673,2W delivery,Noida,2026-09-10,S20,
+D02674,2W delivery,Gurugram,2026-09-10,S21,
+D02675,2W delivery,North Delhi,2026-09-10,S09,
+D02676,e-rickshaw,Noida,2026-09-10,S19,2026-09-15
+D02677,e-rickshaw,North Delhi,2026-09-10,S09,
+D02678,2W delivery,East Delhi,2026-09-10,S01,
+D02679,e-rickshaw,Noida,2026-09-10,S18,
+D02680,2W delivery,North Delhi,2026-09-10,S09,
+D02681,e-rickshaw,West Delhi,2026-09-10,S06,
+D02682,2W delivery,West Delhi,2026-09-10,S08,2026-09-23
+D02683,2W delivery,West Delhi,2026-09-10,S05,
+D02684,2W delivery,Gurugram,2026-09-10,S21,
+D02685,2W delivery,West Delhi,2026-09-10,S08,
+D02686,2W delivery,South Delhi,2026-09-11,S16,
+D02687,e-rickshaw,North Delhi,2026-09-11,S09,2026-09-30
+D02688,e-rickshaw,West Delhi,2026-09-11,S08,
+D02689,2W delivery,Gurugram,2026-09-11,S21,
+D02690,2W delivery,Noida,2026-09-11,S18,
+D02691,e-rickshaw,West Delhi,2026-09-11,S05,
+D02692,2W delivery,South Delhi,2026-09-11,S15,
+D02693,e-rickshaw,Gurugram,2026-09-12,S22,
+D02694,2W delivery,Noida,2026-09-12,S18,
+D02695,2W delivery,Noida,2026-09-12,S18,
+D02696,e-rickshaw,Noida,2026-09-12,S17,
+D02697,2W delivery,Gurugram,2026-09-12,S21,
+D02698,e-rickshaw,Gurugram,2026-09-12,S21,
+D02699,e-rickshaw,West Delhi,2026-09-12,S08,2026-09-25
+D02700,2W delivery,Noida,2026-09-12,S17,
+D02701,2W delivery,East Delhi,2026-09-12,S02,
+D02702,e-rickshaw,South Delhi,2026-09-12,S13,
+D02703,2W delivery,South Delhi,2026-09-12,S16,
+D02704,e-rickshaw,South Delhi,2026-09-12,S16,
+D02705,e-rickshaw,South Delhi,2026-09-12,S16,
+D02706,2W delivery,South Delhi,2026-09-13,S16,
+D02707,2W delivery,Gurugram,2026-09-13,S21,
+D02708,e-rickshaw,South Delhi,2026-09-13,S15,
+D02709,e-rickshaw,Noida,2026-09-13,S20,
+D02710,e-rickshaw,East Delhi,2026-09-13,S04,
+D02711,2W delivery,West Delhi,2026-09-13,S06,
+D02712,2W delivery,South Delhi,2026-09-13,S13,
+D02713,2W delivery,West Delhi,2026-09-13,S05,
+D02714,2W delivery,Noida,2026-09-13,S17,
+D02715,2W delivery,Gurugram,2026-09-13,S21,
+D02716,2W delivery,Gurugram,2026-09-14,S22,
+D02717,e-rickshaw,Noida,2026-09-14,S19,
+D02718,e-rickshaw,Noida,2026-09-14,S19,
+D02719,2W delivery,Noida,2026-09-14,S18,
+D02720,2W delivery,Noida,2026-09-14,S17,
+D02721,2W delivery,South Delhi,2026-09-14,S13,
+D02722,2W delivery,East Delhi,2026-09-14,S01,
+D02723,e-rickshaw,East Delhi,2026-09-14,S02,
+D02724,2W delivery,North Delhi,2026-09-14,S10,
+D02725,2W delivery,North Delhi,2026-09-14,S09,
+D02726,e-rickshaw,Gurugram,2026-09-14,S23,
+D02727,e-rickshaw,Gurugram,2026-09-14,S21,
+D02728,2W delivery,Noida,2026-09-14,S18,
+D02729,2W delivery,East Delhi,2026-09-14,S03,
+D02730,2W delivery,North Delhi,2026-09-14,S09,
+D02731,e-rickshaw,South Delhi,2026-09-14,S14,
+D02732,2W delivery,North Delhi,2026-09-14,S12,
+D02733,2W delivery,Gurugram,2026-09-14,S21,
+D02734,2W delivery,Gurugram,2026-09-14,S21,
+D02735,2W delivery,East Delhi,2026-09-15,S04,
+D02736,e-rickshaw,South Delhi,2026-09-15,S14,
+D02737,2W delivery,South Delhi,2026-09-15,S14,
+D02738,e-rickshaw,Gurugram,2026-09-15,S22,
+D02739,e-rickshaw,Noida,2026-09-15,S19,
+D02740,e-rickshaw,East Delhi,2026-09-15,S01,
+D02741,2W delivery,West Delhi,2026-09-15,S06,2026-09-19
+D02742,e-rickshaw,Gurugram,2026-09-15,S23,
+D02743,e-rickshaw,North Delhi,2026-09-15,S10,
+D02744,e-rickshaw,East Delhi,2026-09-15,S01,
+D02745,e-rickshaw,West Delhi,2026-09-16,S07,
+D02746,e-rickshaw,North Delhi,2026-09-16,S11,
+D02747,e-rickshaw,South Delhi,2026-09-16,S14,
+D02748,e-rickshaw,Gurugram,2026-09-16,S22,
+D02749,2W delivery,South Delhi,2026-09-16,S14,
+D02750,e-rickshaw,Gurugram,2026-09-16,S23,
+D02751,2W delivery,Gurugram,2026-09-16,S21,
+D02752,e-rickshaw,South Delhi,2026-09-16,S13,
+D02753,2W delivery,South Delhi,2026-09-16,S16,
+D02754,e-rickshaw,East Delhi,2026-09-16,S03,
+D02755,e-rickshaw,Noida,2026-09-16,S17,
+D02756,2W delivery,East Delhi,2026-09-16,S01,
+D02757,2W delivery,Noida,2026-09-16,S19,
+D02758,e-rickshaw,South Delhi,2026-09-17,S13,
+D02759,e-rickshaw,Gurugram,2026-09-17,S22,2026-09-20
+D02760,e-rickshaw,Noida,2026-09-17,S17,
+D02761,2W delivery,West Delhi,2026-09-17,S05,
+D02762,2W delivery,East Delhi,2026-09-17,S01,
+D02763,e-rickshaw,North Delhi,2026-09-17,S10,
+D02764,e-rickshaw,South Delhi,2026-09-17,S14,
+D02765,2W delivery,West Delhi,2026-09-18,S08,
+D02766,e-rickshaw,South Delhi,2026-09-18,S14,
+D02767,2W delivery,Gurugram,2026-09-18,S23,
+D02768,2W delivery,West Delhi,2026-09-18,S08,
+D02769,2W delivery,West Delhi,2026-09-18,S05,
+D02770,2W delivery,West Delhi,2026-09-18,S06,
+D02771,e-rickshaw,Noida,2026-09-18,S18,
+D02772,e-rickshaw,South Delhi,2026-09-18,S14,
+D02773,2W delivery,West Delhi,2026-09-18,S05,
+D02774,e-rickshaw,Gurugram,2026-09-18,S23,
+D02775,e-rickshaw,West Delhi,2026-09-18,S08,
+D02776,e-rickshaw,East Delhi,2026-09-18,S04,
+D02777,e-rickshaw,South Delhi,2026-09-18,S13,
+D02778,e-rickshaw,West Delhi,2026-09-18,S05,
+D02779,e-rickshaw,Gurugram,2026-09-18,S24,
+D02780,2W delivery,Noida,2026-09-18,S17,
+D02781,e-rickshaw,Noida,2026-09-18,S17,
+D02782,e-rickshaw,North Delhi,2026-09-18,S10,
+D02783,2W delivery,South Delhi,2026-09-18,S15,
+D02784,2W delivery,East Delhi,2026-09-18,S04,
+D02785,e-rickshaw,West Delhi,2026-09-18,S05,
+D02786,2W delivery,Noida,2026-09-18,S17,
+D02787,2W delivery,East Delhi,2026-09-18,S02,
+D02788,e-rickshaw,South Delhi,2026-09-18,S15,
+D02789,e-rickshaw,Gurugram,2026-09-18,S22,
+D02790,e-rickshaw,Noida,2026-09-19,S17,
+D02791,e-rickshaw,North Delhi,2026-09-19,S09,
+D02792,e-rickshaw,Gurugram,2026-09-19,S21,
+D02793,2W delivery,Gurugram,2026-09-19,S21,
+D02794,2W delivery,Gurugram,2026-09-19,S22,
+D02795,2W delivery,Noida,2026-09-19,S18,2026-09-24
+D02796,e-rickshaw,Gurugram,2026-09-19,S21,
+D02797,e-rickshaw,East Delhi,2026-09-19,S02,
+D02798,e-rickshaw,West Delhi,2026-09-19,S05,
+D02799,e-rickshaw,West Delhi,2026-09-19,S05,
+D02800,e-rickshaw,Gurugram,2026-09-20,S24,
+D02801,2W delivery,Gurugram,2026-09-20,S24,
+D02802,e-rickshaw,West Delhi,2026-09-20,S06,
+D02803,e-rickshaw,Noida,2026-09-20,S19,
+D02804,e-rickshaw,Noida,2026-09-20,S18,
+D02805,2W delivery,Noida,2026-09-20,S19,
+D02806,e-rickshaw,Gurugram,2026-09-20,S22,
+D02807,e-rickshaw,Noida,2026-09-20,S17,
+D02808,e-rickshaw,South Delhi,2026-09-20,S14,
+D02809,2W delivery,West Delhi,2026-09-20,S06,
+D02810,2W delivery,Gurugram,2026-09-20,S21,
+D02811,e-rickshaw,Noida,2026-09-20,S18,
+D02812,2W delivery,South Delhi,2026-09-20,S13,
+D02813,2W delivery,Noida,2026-09-21,S18,2026-09-26
+D02814,2W delivery,North Delhi,2026-09-21,S09,
+D02815,e-rickshaw,Gurugram,2026-09-21,S23,
+D02816,2W delivery,Gurugram,2026-09-21,S21,
+D02817,2W delivery,East Delhi,2026-09-21,S02,
+D02818,2W delivery,South Delhi,2026-09-21,S13,
+D02819,2W delivery,West Delhi,2026-09-21,S05,
+D02820,e-rickshaw,Noida,2026-09-21,S18,
+D02821,e-rickshaw,Noida,2026-09-21,S18,
+D02822,e-rickshaw,Gurugram,2026-09-21,S24,
+D02823,2W delivery,Noida,2026-09-21,S18,
+D02824,2W delivery,South Delhi,2026-09-21,S16,
+D02825,2W delivery,East Delhi,2026-09-21,S02,
+D02826,2W delivery,North Delhi,2026-09-21,S09,
+D02827,2W delivery,Gurugram,2026-09-21,S21,
+D02828,e-rickshaw,South Delhi,2026-09-21,S16,
+D02829,e-rickshaw,East Delhi,2026-09-21,S01,
+D02830,e-rickshaw,South Delhi,2026-09-21,S14,
+D02831,2W delivery,Noida,2026-09-21,S17,
+D02832,e-rickshaw,North Delhi,2026-09-21,S11,2026-09-24
+D02833,2W delivery,Noida,2026-09-21,S17,
+D02834,2W delivery,West Delhi,2026-09-21,S07,
+D02835,e-rickshaw,Gurugram,2026-09-21,S21,
+D02836,e-rickshaw,Noida,2026-09-22,S20,
+D02837,2W delivery,West Delhi,2026-09-22,S07,
+D02838,e-rickshaw,Noida,2026-09-22,S17,
+D02839,e-rickshaw,East Delhi,2026-09-22,S02,
+D02840,e-rickshaw,West Delhi,2026-09-22,S05,
+D02841,2W delivery,Gurugram,2026-09-22,S21,
+D02842,e-rickshaw,East Delhi,2026-09-22,S01,
+D02843,2W delivery,East Delhi,2026-09-22,S03,
+D02844,2W delivery,Noida,2026-09-22,S19,
+D02845,e-rickshaw,Noida,2026-09-22,S18,
+D02846,e-rickshaw,Noida,2026-09-22,S17,
+D02847,2W delivery,Gurugram,2026-09-22,S24,
+D02848,2W delivery,West Delhi,2026-09-22,S06,
+D02849,e-rickshaw,Noida,2026-09-23,S20,
+D02850,2W delivery,North Delhi,2026-09-23,S09,
+D02851,e-rickshaw,West Delhi,2026-09-23,S05,
+D02852,e-rickshaw,East Delhi,2026-09-23,S03,
+D02853,2W delivery,North Delhi,2026-09-23,S11,
+D02854,2W delivery,Gurugram,2026-09-23,S24,
+D02855,2W delivery,West Delhi,2026-09-23,S05,
+D02856,2W delivery,East Delhi,2026-09-23,S01,
+D02857,e-rickshaw,Noida,2026-09-23,S19,
+D02858,2W delivery,South Delhi,2026-09-23,S13,
+D02859,e-rickshaw,South Delhi,2026-09-23,S14,
+D02860,e-rickshaw,Noida,2026-09-23,S18,
+D02861,2W delivery,South Delhi,2026-09-23,S13,
+D02862,e-rickshaw,East Delhi,2026-09-23,S03,
+D02863,2W delivery,West Delhi,2026-09-23,S08,
+D02864,2W delivery,West Delhi,2026-09-24,S06,
+D02865,2W delivery,West Delhi,2026-09-24,S08,
+D02866,e-rickshaw,Gurugram,2026-09-24,S21,
+D02867,e-rickshaw,West Delhi,2026-09-24,S07,
+D02868,2W delivery,South Delhi,2026-09-24,S15,
+D02869,2W delivery,Noida,2026-09-24,S17,
+D02870,2W delivery,West Delhi,2026-09-24,S05,
+D02871,e-rickshaw,North Delhi,2026-09-24,S09,
+D02872,e-rickshaw,West Delhi,2026-09-24,S08,
+D02873,e-rickshaw,Noida,2026-09-24,S19,
+D02874,e-rickshaw,South Delhi,2026-09-24,S13,
+D02875,2W delivery,North Delhi,2026-09-24,S09,
+D02876,2W delivery,North Delhi,2026-09-24,S12,
+D02877,e-rickshaw,Noida,2026-09-25,S18,
+D02878,2W delivery,North Delhi,2026-09-25,S09,
+D02879,e-rickshaw,Noida,2026-09-25,S19,
+D02880,e-rickshaw,South Delhi,2026-09-25,S15,
+D02881,e-rickshaw,Noida,2026-09-25,S17,
+D02882,2W delivery,Noida,2026-09-25,S19,
+D02883,2W delivery,South Delhi,2026-09-25,S16,
+D02884,2W delivery,West Delhi,2026-09-25,S08,
+D02885,e-rickshaw,South Delhi,2026-09-25,S14,
+D02886,2W delivery,Gurugram,2026-09-25,S24,
+D02887,e-rickshaw,East Delhi,2026-09-25,S02,
+D02888,e-rickshaw,South Delhi,2026-09-25,S16,
+D02889,e-rickshaw,North Delhi,2026-09-26,S10,
+D02890,e-rickshaw,North Delhi,2026-09-26,S12,
+D02891,e-rickshaw,South Delhi,2026-09-26,S16,
+D02892,e-rickshaw,South Delhi,2026-09-26,S15,
+D02893,e-rickshaw,Noida,2026-09-26,S17,
+D02894,2W delivery,Noida,2026-09-26,S17,
+D02895,e-rickshaw,North Delhi,2026-09-26,S11,
+D02896,2W delivery,East Delhi,2026-09-26,S01,
+D02897,2W delivery,East Delhi,2026-09-26,S02,
+D02898,e-rickshaw,Gurugram,2026-09-26,S24,
+D02899,e-rickshaw,West Delhi,2026-09-27,S05,
+D02900,e-rickshaw,West Delhi,2026-09-27,S08,
+D02901,e-rickshaw,Gurugram,2026-09-27,S23,
+D02902,e-rickshaw,South Delhi,2026-09-27,S16,
+D02903,e-rickshaw,Noida,2026-09-27,S18,
+D02904,e-rickshaw,North Delhi,2026-09-27,S09,
+D02905,2W delivery,North Delhi,2026-09-27,S12,
+D02906,2W delivery,Gurugram,2026-09-27,S24,
+D02907,e-rickshaw,Gurugram,2026-09-27,S21,
+D02908,e-rickshaw,Gurugram,2026-09-27,S24,
+D02909,e-rickshaw,North Delhi,2026-09-27,S11,
+D02910,e-rickshaw,East Delhi,2026-09-27,S01,
+D02911,e-rickshaw,West Delhi,2026-09-27,S06,
+D02912,e-rickshaw,South Delhi,2026-09-27,S16,
+D02913,2W delivery,Noida,2026-09-27,S19,
+D02914,2W delivery,East Delhi,2026-09-27,S01,2026-09-28
+D02915,2W delivery,Gurugram,2026-09-27,S22,
+D02916,e-rickshaw,East Delhi,2026-09-27,S01,
+D02917,e-rickshaw,Noida,2026-09-27,S17,
+D02918,2W delivery,Gurugram,2026-09-27,S22,
+D02919,e-rickshaw,North Delhi,2026-09-28,S09,
+D02920,2W delivery,South Delhi,2026-09-28,S16,
+D02921,e-rickshaw,East Delhi,2026-09-28,S04,
+D02922,e-rickshaw,North Delhi,2026-09-28,S09,
+D02923,2W delivery,East Delhi,2026-09-28,S04,
+D02924,2W delivery,South Delhi,2026-09-28,S15,
+D02925,2W delivery,North Delhi,2026-09-28,S09,
+D02926,e-rickshaw,South Delhi,2026-09-28,S13,
+D02927,e-rickshaw,South Delhi,2026-09-28,S13,
+D02928,2W delivery,East Delhi,2026-09-28,S01,
+D02929,2W delivery,West Delhi,2026-09-28,S05,
+D02930,e-rickshaw,East Delhi,2026-09-28,S03,
+D02931,2W delivery,Noida,2026-09-28,S18,
+D02932,2W delivery,East Delhi,2026-09-29,S01,
+D02933,e-rickshaw,South Delhi,2026-09-29,S13,
+D02934,e-rickshaw,West Delhi,2026-09-29,S06,
+D02935,e-rickshaw,South Delhi,2026-09-29,S14,
+D02936,e-rickshaw,Gurugram,2026-09-29,S23,
+D02937,e-rickshaw,West Delhi,2026-09-29,S08,
+D02938,e-rickshaw,East Delhi,2026-09-29,S01,
+D02939,e-rickshaw,West Delhi,2026-09-29,S07,
+D02940,e-rickshaw,West Delhi,2026-09-29,S06,
+D02941,2W delivery,Noida,2026-09-30,S18,
+D02942,2W delivery,South Delhi,2026-09-30,S14,
+D02943,e-rickshaw,South Delhi,2026-09-30,S14,
+D02944,2W delivery,Noida,2026-09-30,S17,
+D02945,2W delivery,South Delhi,2026-09-30,S14,
+D02946,e-rickshaw,West Delhi,2026-09-30,S05,
+D02947,2W delivery,Gurugram,2026-09-30,S24,
+D02948,2W delivery,East Delhi,2026-09-30,S01,
+D02949,2W delivery,West Delhi,2026-09-30,S07,
+D02950,2W delivery,North Delhi,2026-09-30,S11,
+D02951,2W delivery,South Delhi,2026-09-30,S14,
+D02952,2W delivery,West Delhi,2026-09-30,S05,

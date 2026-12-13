@@ -1,0 +1,25 @@
+station_id,zone,area_type,batteries,swaps_per_day,capacity_per_day,utilisation_pct,stockout_pct,busiest_rank
+S21,Gurugram,transit hub,20,148.3,170.0,87.2,19.2,1
+S17,Noida,transit hub,20,148.2,170.0,87.2,19.6,2
+S18,Noida,market,24,163.3,204.0,80.0,11.6,3
+S22,Gurugram,market,24,161.1,204.0,79.0,7.4,4
+S01,East Delhi,transit hub,20,127.1,170.0,74.8,5.5,5
+S09,North Delhi,transit hub,16,101.5,136.0,74.7,6.3,6
+S14,South Delhi,market,20,120.6,170.0,71.0,4.7,7
+S16,South Delhi,industrial,16,96.1,136.0,70.7,4.5,8
+S04,East Delhi,industrial,16,96.1,136.0,70.6,5.3,9
+S06,West Delhi,market,16,95.4,136.0,70.1,4.7,10
+S13,South Delhi,transit hub,24,128.5,204.0,63.0,1.6,11
+S10,North Delhi,market,20,101.5,170.0,59.7,1.7,12
+S02,East Delhi,market,24,121.2,204.0,59.4,1.0,13
+S08,West Delhi,industrial,20,87.8,170.0,51.6,0.5,14
+S05,West Delhi,transit hub,30,129.2,255.0,50.7,0.5,15
+S07,West Delhi,residential,24,78.8,204.0,38.6,0.0,16
+S12,North Delhi,industrial,24,71.1,204.0,34.9,0.0,17
+S03,East Delhi,residential,30,88.6,255.0,34.7,0.0,18
+S19,Noida,industrial,16,41.8,136.0,30.7,0.0,19
+S11,North Delhi,residential,30,67.0,255.0,26.3,0.0,20
+S23,Gurugram,industrial,16,34.5,136.0,25.4,0.0,21
+S15,South Delhi,residential,30,64.0,255.0,25.1,0.0,22
+S20,Noida,residential,20,36.6,170.0,21.5,0.0,23
+S24,Gurugram,residential,20,34.7,170.0,20.4,0.0,24

@@ -1,0 +1,7 @@
+metric,current,after_rebalance,change
+requests,221210,233274,12064
+completed,207728,223678,15950
+stockouts,13482,9596,-3886
+revenue,22849630,24575040,1725410
+active_drivers_end,1908,2066,158
+stockout_rate,0.0609,0.0411,-0.0198

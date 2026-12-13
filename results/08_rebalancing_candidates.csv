@@ -1,0 +1,11 @@
+suggestion,station_id,zone,batteries,utilisation_pct,stockouts
+give batteries,S03,East Delhi,30,34.7,0
+give batteries,S07,West Delhi,24,38.6,0
+give batteries,S11,North Delhi,30,26.3,0
+give batteries,S12,North Delhi,24,34.9,0
+give batteries,S15,South Delhi,30,25.1,0
+receive batteries,S17,Noida,20,87.2,3332
+receive batteries,S21,Gurugram,20,87.2,3237
+receive batteries,S18,Noida,24,80.0,1968
+receive batteries,S22,Gurugram,24,79.0,1189
+receive batteries,S01,East Delhi,20,74.8,681

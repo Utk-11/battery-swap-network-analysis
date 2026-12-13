@@ -1,0 +1,7 @@
+zone,stations,requests_per_day,capacity_per_day,demand_vs_capacity_pct,stockouts_per_day
+East Delhi,4,477.0,765.0,62.3,17.1
+Gurugram,4,367.0,601.0,61.1,21.4
+South Delhi,4,462.0,765.0,60.4,18.4
+West Delhi,4,443.0,765.0,58.0,7.9
+Noida,4,388.0,680.0,57.1,20.9
+North Delhi,4,371.0,765.0,48.4,9.6

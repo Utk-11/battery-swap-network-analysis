@@ -1,0 +1,25 @@
+station_id,zone,area_type,batteries,monthly_rent,open_date
+S01,East Delhi,transit hub,20,42000,2026-07-01
+S02,East Delhi,market,24,36000,2026-07-01
+S03,East Delhi,residential,30,19000,2026-07-01
+S04,East Delhi,industrial,16,24000,2026-07-01
+S05,West Delhi,transit hub,30,42000,2026-07-01
+S06,West Delhi,market,16,36000,2026-07-01
+S07,West Delhi,residential,24,19000,2026-07-01
+S08,West Delhi,industrial,20,24000,2026-07-01
+S09,North Delhi,transit hub,16,42000,2026-07-01
+S10,North Delhi,market,20,36000,2026-07-01
+S11,North Delhi,residential,30,19000,2026-07-01
+S12,North Delhi,industrial,24,24000,2026-07-01
+S13,South Delhi,transit hub,24,42000,2026-07-01
+S14,South Delhi,market,20,36000,2026-07-01
+S15,South Delhi,residential,30,19000,2026-07-01
+S16,South Delhi,industrial,16,24000,2026-07-01
+S17,Noida,transit hub,20,42000,2026-07-01
+S18,Noida,market,24,36000,2026-07-01
+S19,Noida,industrial,16,24000,2026-08-01
+S20,Noida,residential,20,19000,2026-09-01
+S21,Gurugram,transit hub,20,42000,2026-07-01
+S22,Gurugram,market,24,36000,2026-07-01
+S23,Gurugram,industrial,16,24000,2026-08-17
+S24,Gurugram,residential,20,19000,2026-09-15

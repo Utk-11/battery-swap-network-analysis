@@ -1,0 +1,5 @@
+data/swaps.csv
+data/swap_network.db
+__pycache__/
+.DS_Store
+~$*.xlsx

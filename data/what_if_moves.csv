@@ -1,0 +1,6 @@
+from_station,to_station,batteries
+S03,S17,6
+S07,S21,6
+S11,S18,6
+S12,S22,6
+S15,S01,6

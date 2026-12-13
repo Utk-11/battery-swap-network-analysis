@@ -1,0 +1,24 @@
+station_id,zone,area_type,batteries,revenue_rs,total_cost_rs,contribution_rs,margin_pct,breakeven_swaps_per_day,actual_swaps_per_day
+S20,Noida,residential,20,118830,108680.0,10150.0,8.5,32.0,37.0
+S23,Gurugram,industrial,16,128125,112092.0,16033.0,12.5,31.0,38.0
+S19,Noida,industrial,16,150650,118654.0,31996.0,21.2,32.0,45.0
+S11,North Delhi,residential,30,239730,155200.0,84530.0,35.3,35.0,71.0
+S15,South Delhi,residential,30,247520,157454.0,90066.0,36.4,36.0,73.0
+S12,North Delhi,industrial,24,262910,160414.0,102496.0,39.0,35.0,77.0
+S03,East Delhi,residential,30,291860,169840.0,122020.0,41.8,39.0,95.0
+S07,West Delhi,residential,24,288540,162930.0,125610.0,43.5,32.0,84.0
+S09,North Delhi,transit hub,16,322965,186684.0,136281.0,42.2,41.0,102.0
+S08,West Delhi,industrial,20,306525,168228.0,138297.0,45.1,35.0,98.0
+S06,West Delhi,market,16,319500,179884.0,139616.0,43.7,37.0,98.0
+S16,South Delhi,industrial,16,306285,163772.0,142513.0,46.5,33.0,97.0
+S04,East Delhi,industrial,16,339450,173848.0,165602.0,48.8,32.0,102.0
+S10,North Delhi,market,20,375210,200802.0,174408.0,46.5,38.0,111.0
+S01,East Delhi,transit hub,20,401360,213782.0,187578.0,46.7,44.0,128.0
+S17,Noida,transit hub,20,427665,221634.0,206031.0,48.2,43.0,134.0
+S14,South Delhi,market,20,424430,215154.0,209276.0,49.3,38.0,127.0
+S02,East Delhi,market,24,438780,223486.0,215294.0,49.1,41.0,135.0
+S21,Gurugram,transit hub,20,447635,227648.0,219987.0,49.1,42.0,138.0
+S22,Gurugram,market,24,486265,237198.0,249067.0,51.2,42.0,151.0
+S13,South Delhi,transit hub,24,498465,247416.0,251049.0,50.4,42.0,146.0
+S18,Noida,market,24,518505,247316.0,271189.0,52.3,39.0,152.0
+S05,West Delhi,transit hub,30,540025,266388.0,273637.0,50.7,44.0,156.0
